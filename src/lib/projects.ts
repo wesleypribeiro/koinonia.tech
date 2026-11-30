@@ -16,4 +16,12 @@ export const projects: Project[] = [
     image: "/projetos/cultura-americana-school.png",
     url: "https://culturaamericanaschool.com.br/",
   },
+  {
+    title: "Eduardo Silva Pisos de Madeira",
+    category: "Site Institucional & Negócio Local",
+    description:
+      "Site de uma página para restauração de pisos de madeira em São José dos Campos, com comparador interativo de antes e depois, galerias de trabalhos e vídeos do serviço, SEO local e orçamento direto pelo WhatsApp.",
+    image: "/projetos/es-restauracao.png",
+    url: "https://www.esrestauracao.com.br/",
+  },
 ];
