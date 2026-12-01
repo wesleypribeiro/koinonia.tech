@@ -4,24 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>MVR Soluções Hidráulicas | Encanador no Centro de Jacareí</title>
-<meta name="description" content="Encanador na R. Santa Cecília, 326, Centro de Jacareí. Nota 5,0 com 45 avaliações no Google. Peça seu orçamento pelo WhatsApp.">
+<title>MVR Soluções Hidráulicas | Encanador e desentupidora em Jacareí</title>
+<meta name="description" content="Encanador e desentupidora no Centro de Jacareí: manutenção hidráulica, instalação de gás, filtro e desentupimento de esgoto. Nota 5,0 em 45 avaliações.">
+<meta name="theme-color" content="#F4F8FB">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="MVR Soluções Hidráulicas | Encanador em Jacareí">
-<meta property="og:description" content="Encanador no Centro de Jacareí. Nota 5,0 com 45 avaliações no Google.">
-<meta property="og:image" content="https://www.koinoniadev.com.br/mvr-solucoes-hidraulicas-jacarei/assets/instalacao-boia-caixa-dagua.jpg">
-<meta name="theme-color" content="#FAF5EC">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23203a57'/%3E%3Cpath d='M32 12c-8 11-13 18-13 25a13 13 0 0 0 26 0c0-7-5-14-13-25z' fill='%23FAF5EC'/%3E%3C/svg%3E">
+<meta property="og:title" content="MVR Soluções Hidráulicas, encanador em Jacareí">
+<meta property="og:description" content="Manutenção hidráulica, instalação de gás, filtro e desentupimento de esgoto no Centro de Jacareí. Nota 5,0 no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/mvr-solucoes-hidraulicas-jacarei/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/mvr-solucoes-hidraulicas-jacarei/assets/simbolo-mvr.svg">
+<link rel="apple-touch-icon" href="/mvr-solucoes-hidraulicas-jacarei/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/mvr-solucoes-hidraulicas-jacarei/assets/caixa-dagua-boia.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Plumber",
   "name": "MVR Soluções Hidráulicas",
-  "image": "assets/instalacao-boia-caixa-dagua.jpg",
+  "image": "assets/share.jpg",
+  "logo": "assets/logo-mvr.svg",
   "telephone": "+55 12 97401-7809",
   "address": {
     "@type": "PostalAddress",
@@ -34,318 +38,579 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5.0",
-    "reviewCount": "45"
+    "reviewCount": "45",
+    "bestRating": "5"
   }
 }
 </script>
 <style>
 :root{
-  --H:212;
-  --papel:#FAF5EC; --papel-2:#F3EBDD; --tinta:#1B1714; --cinza:#5F574F;
-  --escura:hsl(var(--H) 32% 18%); --escura-2:hsl(var(--H) 30% 25%); --destaque:hsl(var(--H) 48% 38%);
-  --ouro:#C9A25C; --linha:rgba(27,23,20,.09); --mola:cubic-bezier(.32,.72,0,1);
-  --serif:"Fraunces",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
-  --borda:clamp(20px,5vw,64px);
+  /* Sistema de cor tirado do logo do cliente (perfil do WhatsApp): #253B5A e #2BBCE4 */
+  --marinho:#253B5A;      /* tinta principal, títulos */
+  --marinho-2:#1A2B43;    /* rodapé e faixas fundas */
+  --marinho-3:#10243D;    /* texto sobre ciano */
+  --ciano:#2BBCE4;        /* cor da marca: preenchimentos, botão, gráficos */
+  --ciano-claro:#6FD3EE;  /* hover do botão */
+  --ciano-texto:#0A6A88;  /* ciano escurecido para texto sobre claro (AA) */
+  --gelo:#E4F3F9;         /* superfície de apoio */
+  --papel:#F4F8FB;        /* fundo frio */
+  --branco:#FFFFFF;
+  --cinza:#52627A;        /* texto de apoio, 5.6:1 sobre --papel */
+  --linha:rgba(37,59,90,.12);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --sans:"Instrument Sans",ui-sans-serif,system-ui,sans-serif;
+  --r:14px;
+  --wrap:1200px;
+  --gutter:clamp(20px,5vw,56px);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-x:hidden}
-img{max-width:100%;display:block}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+body{margin:0;background:var(--papel);color:var(--marinho);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--destaque);outline-offset:3px;border-radius:6px}
-h1,h2,h3{margin:0;font-weight:350}
-h1{font-family:var(--serif);font-size:clamp(44px,6.2vw,94px);line-height:1;letter-spacing:-.025em;font-variation-settings:"opsz" 144}
-h2{font-family:var(--serif);font-size:clamp(34px,4.3vw,62px);line-height:1.04;letter-spacing:-.02em}
-h3{font-family:var(--serif);font-size:24px;line-height:1.2}
-em{font-style:italic;color:var(--destaque)}
-p{margin:0 0 1em}
-.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--borda)}
-.rotulo{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--destaque);margin:0 0 18px}
-section{padding:clamp(72px,10vw,128px) 0}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(34px,4.4vw,58px);line-height:1.02;font-variation-settings:"opsz" 96}
+h3{font-size:22px;line-height:1.2;font-variation-settings:"opsz" 24}
+p{margin:0;text-wrap:pretty}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ciano-texto);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--marinho);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip:focus{top:16px}
 
-/* botões */
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--escura);color:var(--papel);font-weight:600;font-size:16px;text-decoration:none;transition:transform .35s var(--mola),opacity .35s var(--mola)}
-.btn:hover{transform:translateY(-2px)}
-.btn:active{transform:translateY(0) scale(.98)}
+::selection{background:var(--ciano);color:var(--marinho-3)}
+html{scrollbar-color:var(--marinho) var(--gelo);accent-color:var(--ciano-texto)}
+a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:rgba(43,188,228,.18)}
+.aval-titulo{margin-bottom:clamp(36px,5vw,60px);max-width:16ch}
+
+/* Botões */
+.btn{--h:54px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 26px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--mola),background-color .25s ease,box-shadow .35s var(--mola);will-change:transform}
 .btn svg{width:20px;height:20px;flex:none}
-.btn-linha{background:transparent;color:var(--tinta);border:1px solid rgba(27,23,20,.25)}
+.btn-zap{background:var(--ciano);color:var(--marinho-3);box-shadow:0 1px 0 rgba(16,36,61,.08),0 10px 24px -12px rgba(43,188,228,.9)}
+.btn-zap:hover{background:var(--ciano-claro);transform:translateY(-2px);box-shadow:0 1px 0 rgba(16,36,61,.08),0 16px 30px -14px rgba(43,188,228,1)}
+.btn-zap:active{transform:translateY(0) scale(.98)}
+.btn-linha{background:transparent;color:var(--marinho);box-shadow:inset 0 0 0 1.5px var(--linha)}
+.btn-linha:hover{box-shadow:inset 0 0 0 1.5px var(--marinho);transform:translateY(-2px)}
+.btn-linha:active{transform:translateY(0) scale(.98)}
+.escuro .btn-linha{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.28)}
+.escuro .btn-linha:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.rodape .link{color:var(--ciano);display:inline-flex;align-items:center;min-height:44px;background-position:left calc(100% - 10px)}
+.link{color:var(--ciano-texto);font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) left bottom/0 1.5px no-repeat;transition:background-size .35s var(--mola);padding-bottom:2px}
+.link:hover{background-size:100% 1.5px}
 
-/* menu pílula */
-.menu{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;width:min(1120px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 22px;border-radius:999px;background:rgba(250,245,236,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--linha);box-shadow:0 10px 30px -18px rgba(27,23,20,.4)}
-.menu .marca{font-family:var(--serif);font-size:19px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.menu nav{display:flex;gap:26px;font-size:15px}
-.menu nav a{text-decoration:none;color:var(--cinza)}
-.menu nav a:hover{color:var(--tinta)}
-.menu .btn{min-height:44px;padding:0 18px;font-size:15px}
-@media (max-width:860px){.menu nav{display:none}}
-@media (max-width:420px){.menu .btn span{display:none}.menu .btn{padding:0 13px}}
+/* Topo: pílula flutuante */
+.topo{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.topo .barra{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--linha);border-radius:999px;padding:8px 8px 8px 14px;box-shadow:0 12px 32px -20px rgba(37,59,90,.45)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.marca img{width:30px;height:auto}
+.marca b{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1}
+.marca small{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ciano-texto);margin-top:3px}
+.menu{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;color:var(--cinza);transition:color .2s,background-color .2s}
+.menu a:hover{color:var(--marinho);background:var(--gelo)}
+.topo .btn{--h:44px;padding:0 18px;font-size:15px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--gelo);color:var(--marinho);cursor:pointer;place-items:center;transition:background-color .2s,transform .3s var(--mola)}
+.menu-btn:hover{background:#d3ecf6}
+.menu-btn:active{transform:scale(.95)}
+.menu-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none;transition:transform .35s var(--mola)}
+.menu-btn[aria-expanded="true"] svg{transform:rotate(90deg)}
 
-/* abertura */
-.abertura{padding-top:clamp(120px,14vw,170px);padding-bottom:clamp(64px,8vw,104px)}
-.abertura .grade{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,6vw,88px);align-items:center}
-.sub{font-size:15px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-bottom:24px}
-.abertura h1{margin-bottom:28px}
-.abertura .lead{font-size:19px;max-width:34em;color:#3d3630;margin-bottom:34px}
-.acoes{display:flex;flex-wrap:wrap;gap:12px}
-.moldura{position:relative;padding:14px;border:1px solid rgba(27,23,20,.18);border-radius:28px;max-width:460px;justify-self:end;width:100%}
-.moldura img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%;background:var(--papel-2)}
-.moldura figcaption{font-size:14px;color:var(--cinza);margin-top:12px;padding-left:4px}
-@media (max-width:860px){.abertura .grade{grid-template-columns:1fr}.moldura{justify-self:start;max-width:420px}}
+/* Abertura */
+.abertura{padding:clamp(120px,15vh,150px) 0 clamp(56px,8vh,88px);min-height:min(100svh,980px);display:flex;align-items:center;position:relative;overflow:hidden;isolation:isolate}
+.abertura::after{content:"";position:absolute;right:-12vw;top:-10vw;width:58vw;height:58vw;border-radius:50%;border:clamp(18px,2.4vw,34px) solid var(--gelo);z-index:-1}
+.abertura .grade{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(32px,6vw,88px);align-items:center}
+.sub{font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ciano-texto);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+/* Trecho de cano com duas luvas, igual às junções do anel do logo */
+.sub::before{content:"";width:44px;height:10px;flex:none;background:
+  linear-gradient(90deg,transparent 14px,var(--marinho) 14px 19px,transparent 19px 25px,var(--marinho) 25px 30px,transparent 30px),
+  linear-gradient(var(--ciano),var(--ciano)) center/100% 4px no-repeat;border-radius:2px}
+.sub i{width:5px;height:5px;border-radius:50%;background:var(--ciano);display:inline-block}
+.abertura h1{font-size:clamp(44px,6vw,88px);line-height:.92;letter-spacing:-.035em;font-weight:800;margin:22px 0 26px;font-variation-settings:"opsz" 96}
+.abertura h1 span{display:block;color:var(--ciano-texto)}
+.chamada{font-family:var(--display);font-size:clamp(22px,2.2vw,30px);line-height:1.2;font-weight:600;letter-spacing:-.015em;max-width:22ch;margin-bottom:18px}
+.intro{color:var(--cinza);max-width:52ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.foto-capa{position:relative;margin:0}
+.foto-capa .moldura{position:relative;border-radius:22px;padding:12px;box-shadow:inset 0 0 0 1px var(--linha);background:rgba(255,255,255,.5)}
+.foto-capa .moldura div{overflow:hidden;border-radius:14px;aspect-ratio:4/5;background:var(--gelo)}
+.foto-capa img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--mola)}
+.foto-capa:hover img{transform:scale(1.025)}
+.selo{position:absolute;left:-28px;bottom:36px;display:flex;align-items:center;gap:14px;background:var(--marinho);color:#fff;padding:14px 20px 14px 16px;border-radius:16px;box-shadow:0 20px 40px -18px rgba(16,36,61,.6)}
+.selo strong{font-family:var(--display);font-size:34px;line-height:1;font-weight:800;color:var(--ciano)}
+.selo span{font-size:14px;line-height:1.3}
+.estrelas{display:flex;gap:2px;color:var(--ciano)}
+.estrelas svg{width:14px;height:14px}
 
-/* prova */
-.prova{padding:0}
-.prova .faixa{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
-.prova .item{padding:30px 24px 30px 0}
-.prova .item+.item{padding-left:24px;border-left:1px solid var(--linha)}
-.prova strong{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.1}
-.prova span{font-size:15px;color:var(--cinza)}
-.prova .estrelas{display:inline-block;width:96px;height:18px;color:#9A7630;vertical-align:middle;margin-left:6px}
-@media (max-width:700px){.prova .faixa{grid-template-columns:1fr}.prova .item,.prova .item+.item{padding:22px 0;border-left:0}.prova .item+.item{border-top:1px solid var(--linha)}}
+/* Entrada da abertura (uma vez, ao carregar) */
+[data-enter] > *{animation:entra .9s var(--mola) both}
+[data-enter] > *:nth-child(2){animation-delay:.08s}
+[data-enter] > *:nth-child(3){animation-delay:.16s}
+[data-enter] > *:nth-child(4){animation-delay:.24s}
+[data-enter] > *:nth-child(5){animation-delay:.32s}
+.foto-capa{animation:entra-foto 1.1s .15s var(--mola) both}
+@keyframes entra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes entra-foto{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
 
-/* sobre */
-.sobre .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px)}
-.sobre .texto p{font-size:18px;max-width:36em}
-.sobre a.tel{font-weight:600;color:var(--destaque);text-decoration-thickness:1px;text-underline-offset:4px}
-@media (max-width:860px){.sobre .grade{grid-template-columns:1fr}}
+/* Faixa de prova: a nota que se enche de água */
+.prova{background:var(--marinho);color:#fff;padding:clamp(64px,10vw,120px) 0;position:relative;overflow:hidden}
+.prova .grade{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,7vw,110px);align-items:center}
+.nota{position:relative;font-family:var(--display);font-weight:800;font-size:clamp(132px,19vw,260px);line-height:.8;letter-spacing:-.04em;font-variation-settings:"opsz" 96}
+.nota .contorno{color:transparent;-webkit-text-stroke:2px rgba(43,188,228,.55)}
+.nota .contorno{display:block}
+.nota .nivel{position:absolute;inset:0;overflow:hidden;color:var(--ciano);transform:translateY(0);transition:transform 1.8s var(--mola)}
+.nota .nivel > span{display:block;transition:transform 1.8s var(--mola)}
+.js .nota .nivel{transform:translateY(100%)}
+.js .nota .nivel > span{transform:translateY(-100%)}
+.js .nota.cheia .nivel,.js .nota.cheia .nivel > span{transform:none}
+.prova h2{font-size:clamp(30px,3.4vw,46px);color:#fff;max-width:18ch}
+.prova p.apoio{color:rgba(255,255,255,.78);margin-top:16px;max-width:46ch}
+.palavras{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+.palavras li{font-size:15px;font-weight:500;padding:9px 16px;border-radius:999px;background:rgba(43,188,228,.12);color:#DDF4FB;box-shadow:inset 0 0 0 1px rgba(43,188,228,.32)}
 
-/* o que esperar */
-.esperar{background:var(--papel-2)}
-.esperar h2{max-width:14em;margin-bottom:48px}
-.cartoes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:22px;padding:28px 24px}
-.cartao svg{width:28px;height:28px;color:var(--destaque);margin-bottom:22px}
-.cartao h3{margin-bottom:10px}
-.cartao p{margin:0;color:var(--cinza);font-size:16px}
-@media (max-width:1000px){.cartoes{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.cartoes{grid-template-columns:1fr}}
+/* Seções claras */
+.secao{padding:clamp(80px,11vw,140px) 0 clamp(92px,12.5vw,160px)}
+.secao.branca{background:var(--branco)}
+.topo-secao{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(40px,6vw,72px)}
+.topo-secao p{color:var(--cinza);max-width:48ch}
 
-/* avaliações */
-.avaliacoes blockquote{margin:0}
-.destaque-citacao{max-width:20em}
-.destaque-citacao p{font-family:var(--serif);font-weight:350;font-size:clamp(30px,3.8vw,54px);line-height:1.15;letter-spacing:-.015em;margin-bottom:24px}
-.autor{margin:0;font-size:15px;color:var(--cinza)}
-.autor b{color:var(--tinta);font-weight:600}
-.outra{margin-top:56px;padding-top:32px;border-top:1px solid var(--linha);max-width:36em}
-.outra p{font-size:19px}
-.fonte{margin-top:40px;font-size:15px;color:var(--cinza)}
+/* Sobre */
+.sobre .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.sobre .texto{display:grid;gap:20px;font-size:18px}
+.sobre .texto p:first-child{font-family:var(--display);font-size:clamp(22px,2vw,27px);line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.sobre .texto p + p{color:var(--cinza)}
+.sobre .texto a.tel{color:var(--marinho);font-weight:600;white-space:nowrap}
 
-/* onde fica */
-.onde{background:var(--escura);color:var(--papel)}
-.onde .rotulo{color:var(--ouro)}
-.onde .grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,72px);align-items:start}
-.onde address{font-style:normal;font-size:19px;margin:24px 0 32px;color:rgba(250,245,236,.85)}
-.onde .btn{background:var(--papel);color:var(--escura)}
-.onde .btn-linha{background:transparent;color:var(--papel);border-color:rgba(250,245,236,.35)}
-.mapa{border-radius:24px;overflow:hidden;border:1px solid rgba(250,245,236,.15);aspect-ratio:4/3;background:var(--escura-2)}
-.mapa iframe{width:100%;height:100%;border:0;display:block}
-@media (max-width:860px){.onde .grade{grid-template-columns:1fr}}
+/* Serviços */
+.servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.servico{background:var(--papel);border-radius:var(--r);padding:28px 24px 30px;display:flex;flex-direction:column;gap:14px;min-height:260px;box-shadow:inset 0 0 0 1px var(--linha);transition:transform .45s var(--mola),box-shadow .45s var(--mola),background-color .3s}
+.servico:hover{transform:translateY(-2px);background:#fff;box-shadow:inset 0 0 0 1.5px rgba(43,188,228,.7)}
+.icone{width:52px;height:52px;border-radius:14px;background:var(--marinho);display:grid;place-items:center;margin-bottom:auto}
+.icone svg{width:28px;height:28px;stroke:var(--ciano);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.servico h3{margin-top:28px}
+.servico p{color:var(--cinza);font-size:16px;line-height:1.55}
 
-/* dúvidas */
-.duvidas .grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
-details{border-bottom:1px solid var(--linha);padding:24px 0}
-details:first-child{border-top:1px solid var(--linha)}
-summary{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:28px;color:var(--destaque);transition:transform .35s var(--mola)}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin:14px 0 0;color:var(--cinza);max-width:34em}
-@media (max-width:860px){.duvidas .grade{grid-template-columns:1fr}}
+/* Fotos */
+.galeria{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px;margin:0;padding:0;list-style:none}
+.galeria figure{margin:0}
+.galeria .quadro{overflow:hidden;border-radius:var(--r);aspect-ratio:3/4;background:var(--gelo)}
+.galeria li:first-child .quadro{aspect-ratio:auto;height:100%}
+.galeria li:first-child figure{height:100%;display:flex;flex-direction:column}
+.galeria li:first-child .quadro{flex:1;min-height:0}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--mola)}
+.galeria figure:hover img{transform:scale(1.03)}
+.galeria figcaption{font-size:15px;color:var(--cinza);padding-top:12px;display:flex;gap:10px;align-items:baseline}
+.galeria figcaption::before{content:"";width:14px;height:2px;background:var(--ciano);flex:none;transform:translateY(-4px)}
 
-/* fecho */
-.fecho{text-align:left;padding-bottom:clamp(96px,10vw,128px)}
-.fecho h2{max-width:13em;margin-bottom:28px}
-.fecho p{font-size:19px;color:#3d3630;max-width:32em;margin-bottom:32px}
-footer{border-top:1px solid var(--linha);padding:32px 0 110px;font-size:14px;color:var(--cinza)}
-footer .linha{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
-footer p{margin:0}
-.aviso{margin-top:14px;font-size:13px}
+/* Avaliações */
+.citacao{margin:0 0 clamp(40px,6vw,64px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,48px)}
+.citacao .aspas{font-family:var(--display);font-size:clamp(90px,11vw,160px);line-height:.7;color:var(--ciano);font-weight:800}
+.citacao blockquote{margin:0;font-family:var(--display);font-size:clamp(26px,3.1vw,42px);line-height:1.18;font-weight:600;letter-spacing:-.02em;max-width:30ch}
+.citacao .autor{margin-top:22px;font-size:16px;color:var(--cinza);display:flex;align-items:center;gap:12px}
+.citacao .autor b{color:var(--marinho)}
+.outras{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:stretch}
+.aval{background:var(--papel);border-radius:var(--r);padding:26px 26px 24px;box-shadow:inset 0 0 0 1px var(--linha);display:flex;flex-direction:column;gap:16px}
+.aval p{font-size:18px;line-height:1.5}
+.aval footer{margin-top:auto;font-size:15px;color:var(--cinza);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.aval footer b{color:var(--marinho);font-weight:600}
+.ver-google{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:26px;border-radius:var(--r);background:var(--marinho);color:#fff;text-decoration:none;min-width:240px;transition:transform .45s var(--mola),box-shadow .45s var(--mola)}
+.ver-google:hover{transform:translateY(-2px);box-shadow:0 18px 36px -20px rgba(16,36,61,.7)}
+.ver-google strong{font-family:var(--display);font-size:44px;line-height:1;color:var(--ciano)}
+.ver-google span{font-size:15px;color:rgba(255,255,255,.82)}
+.ver-google em{font-style:normal;font-weight:600;display:flex;align-items:center;gap:8px}
+.ver-google em svg{width:18px;height:18px;transition:transform .35s var(--mola)}
+.ver-google:hover em svg{transform:translateX(4px)}
 
-/* WhatsApp flutuante no celular */
-.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:30;display:none;width:60px;height:60px;border-radius:50%;background:#1f7a4d;color:#fff;align-items:center;justify-content:center;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);transition:transform .35s var(--mola)}
-.zap-fixo svg{width:28px;height:28px}
-.zap-fixo:active{transform:scale(.94)}
-@media (max-width:860px){.zap-fixo{display:flex}}
+/* Como funciona */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;list-style:none;margin:0;padding:0;counter-reset:p;position:relative}
+.passos::before{content:"";position:absolute;left:28px;right:28px;top:27px;height:4px;background:var(--ciano);border-radius:2px;opacity:.5}
+.passo{position:relative;padding-right:32px}
+.passo .n{width:58px;height:58px;border-radius:50%;background:var(--marinho);color:var(--ciano);font-family:var(--display);font-weight:800;font-size:24px;display:grid;place-items:center;position:relative;box-shadow:0 0 0 8px var(--papel)}
+.passo h3{margin:26px 0 10px}
+.passo p{color:var(--cinza);max-width:30ch}
 
-/* entrada */
-.sobe{animation:sobe .9s var(--mola) both}
-.sobe.d2{animation-delay:.12s}.sobe.d3{animation-delay:.24s}
-@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* Onde fica: o endereço em tipografia grande */
+.onde .rua{font-family:var(--display);font-weight:800;font-size:clamp(40px,7vw,96px);line-height:.94;letter-spacing:-.035em;max-width:14ch;margin-bottom:clamp(36px,5vw,56px);font-variation-settings:"opsz" 96}
+.onde .rua span{color:var(--ciano-texto)}
+.onde .grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.dados{display:flex;flex-direction:column;gap:22px}
+.dados dl{display:flex;flex-direction:column;gap:22px;margin:0}
+.dados dl div{border-top:1px solid var(--linha);padding-top:16px}
+.dados dt{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ciano-texto);margin-bottom:6px}
+.dados dd{margin:0;font-size:18px}
+.dados dd a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.dados dd a:hover{color:var(--ciano-texto)}
+.dados .acoes{margin-top:auto;padding-top:8px}
+.mapa{border-radius:var(--r);overflow:hidden;min-height:400px;background:var(--gelo);box-shadow:inset 0 0 0 1px var(--linha)}
+.mapa iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+
+/* Dúvidas */
+.duvidas .grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,80px)}
+.faq{border-top:1px solid var(--linha)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--display);font-size:clamp(21px,2vw,26px);font-weight:600;letter-spacing:-.01em;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--gelo);transition:transform .4s var(--mola),background-color .25s}
+.faq summary:hover .mais{background:var(--ciano)}
+.faq summary .mais svg{width:16px;height:16px;stroke:var(--marinho);stroke-width:2;fill:none}
+.faq details[open] .mais{transform:rotate(45deg)}
+.faq .resp{padding:0 56px 26px 0;color:var(--cinza);font-size:17px}
+
+/* Fecho */
+.fecho{background:var(--marinho);color:#fff;padding:clamp(88px,12vw,150px) 0;position:relative;overflow:hidden}
+.fecho::after{content:"";position:absolute;right:-140px;bottom:-220px;width:560px;height:560px;border-radius:50%;border:34px solid rgba(43,188,228,.16)}
+.fecho .wrap{position:relative;z-index:1}
+.fecho h2{color:#fff;font-size:clamp(40px,6vw,84px);max-width:14ch;line-height:.98}
+.fecho h2 span{color:var(--ciano)}
+.fecho p{color:rgba(255,255,255,.8);margin-top:22px;font-size:19px;max-width:44ch}
+.fecho .tel-grande{display:inline-block;margin-top:6px;font-family:var(--display);font-weight:700;font-size:clamp(26px,3vw,36px);color:#fff;text-decoration:none;letter-spacing:-.01em}
+.fecho .tel-grande:hover{color:var(--ciano)}
+
+/* Rodapé */
+.rodape{background:var(--marinho-2);color:rgba(255,255,255,.78);padding:56px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
+.rodape .grade{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+.rodape .logo-fundo{background:#fff;border-radius:18px;padding:16px 18px;width:150px}
+.rodape address{font-style:normal;line-height:1.7}
+.rodape address a{text-decoration:none;color:#fff;font-weight:600}
+.rodape address a:hover{color:var(--ciano)}
+.rodape .aviso{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:13px;color:rgba(255,255,255,.62)}
+
+/* Barra fixa do celular */
+.barra-zap{display:none}
+
+@media (max-width:1024px){
+  .topo .barra{position:relative;flex-wrap:nowrap}
+  .menu-btn{display:grid;margin-left:auto}
+  .menu{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;align-items:stretch;gap:2px;padding:10px;background:#fff;border:1px solid var(--linha);border-radius:20px;box-shadow:0 24px 48px -24px rgba(37,59,90,.5)}
+  .menu.aberto{display:flex;animation:entra .4s var(--mola) both}
+  .menu a{min-height:52px;padding:0 18px;font-size:18px;color:var(--marinho);border-radius:12px}
+  .servicos{grid-template-columns:repeat(2,1fr)}
+  .outras{grid-template-columns:1fr 1fr}
+  .ver-google{grid-column:1/-1;flex-direction:row;align-items:center}
+}
+@media (max-width:860px){
+  .abertura{min-height:auto}
+  .abertura .grade,.sobre .grade,.onde .grade,.duvidas .grade,.topo-secao{grid-template-columns:1fr}
+  .foto-capa{max-width:520px}
+  .selo{left:16px;bottom:-22px}
+  .abertura{padding-bottom:72px}
+  .prova .grade{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria li:first-child{grid-column:1/-1}
+  .galeria li:first-child .quadro{aspect-ratio:4/3;height:auto;flex:none}
+  .passos{grid-template-columns:1fr;gap:36px}
+  .passos::before{left:27px;right:auto;top:28px;bottom:28px;width:4px;height:auto}
+  .passo{display:grid;grid-template-columns:58px 1fr;column-gap:22px;padding:0}
+  .passo h3{margin:12px 0 6px}
+  .passo p{grid-column:2}
+  .rodape .grade{grid-template-columns:1fr;gap:24px}
+}
+@media (max-width:640px){
+  html{scroll-padding-bottom:96px}
+  body{font-size:16px;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .topo{top:10px}
+  .topo .btn{display:none}
+  .topo .barra{padding:6px 16px 6px 12px}
+  .acoes .btn{width:100%}
+  .servicos,.outras,.galeria{grid-template-columns:1fr}
+  .galeria li:first-child .quadro,.galeria .quadro{aspect-ratio:4/3}
+  .servico{min-height:0}
+  .servico h3{margin-top:20px}
+  .citacao{grid-template-columns:1fr;gap:0}
+  .citacao .aspas{font-size:90px;height:52px}
+  .ver-google{flex-direction:column;align-items:flex-start}
+  .faq .resp{padding-right:0}
+  .mapa,.mapa iframe{min-height:320px}
+  .barra-zap{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60}
+  .barra-zap .btn{width:100%;--h:56px;box-shadow:0 14px 30px -12px rgba(16,36,61,.55)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .nota .nivel,.js .nota .nivel > span{transform:none}
+}
 </style>
 </head>
 <body>
+<!-- Página de demonstração. Tipo: serviço local (encanador). Cores e logo: perfil comercial do WhatsApp do cliente. -->
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="menu">
-  <a class="marca" href="#inicio">MVR Soluções Hidráulicas</a>
-  <nav aria-label="Seções">
-    <a href="#sobre">Sobre</a>
-    <a href="#avaliacoes">Avaliações</a>
-    <a href="#onde">Onde fica</a>
-    <a href="#duvidas">Dúvidas</a>
-  </nav>
-  <a class="btn" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5z"/><path d="M8.8 8.6c.3 2.9 3.1 5.7 6 6l1.2-1.3-1.8-1-1 .8a4.5 4.5 0 0 1-2.9-2.9l.8-1-1-1.8z"/></svg>
-    <span>WhatsApp</span>
-  </a>
+<header class="topo">
+  <div class="wrap">
+    <nav class="barra" aria-label="Principal">
+      <a class="marca" href="#inicio" aria-label="MVR Soluções Hidráulicas, início">
+        <img src="/mvr-solucoes-hidraulicas-jacarei/assets/simbolo-mvr.svg" alt="" width="30" height="43">
+        <span><b translate="no">MVR Soluções</b><small>Hidráulicas e Desentupidora</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Abrir menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+      <ul class="menu" id="menu">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#onde-fica">Onde fica</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+      <a class="btn btn-zap" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Pedir orçamento
+      </a>
+    </nav>
+  </div>
 </header>
 
-<main id="inicio">
+<main id="conteudo">
 
-<section class="abertura">
-  <div class="wrap grade">
-    <div>
-      <p class="sub sobe">Encanador · Centro, Jacareí</p>
-      <h1 class="sobe d2">Encanador pontual, que <em>explica tudo com clareza.</em></h1>
-      <p class="lead sobe d3">Na R. Santa Cecília, 326, no Centro de Jacareí. A MVR Soluções Hidráulicas faz serviço de encanador e atende pelo WhatsApp. São 45 avaliações no Google, com média 5,0.</p>
-      <div class="acoes sobe d3">
-        <a class="btn" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5z"/><path d="M8.8 8.6c.3 2.9 3.1 5.7 6 6l1.2-1.3-1.8-1-1 .8a4.5 4.5 0 0 1-2.9-2.9l.8-1-1-1.8z"/></svg>
-          Pedir orçamento
+  <section class="abertura" id="inicio" aria-labelledby="titulo">
+    <div class="wrap grade">
+      <div data-enter>
+        <p class="sub">Encanador e desentupidora <i aria-hidden="true"></i> Centro, Jacareí</p>
+        <h1 id="titulo">MVR Soluções <span>Hidráulicas</span></h1>
+        <p class="chamada">Pontual, explica tudo e deixa o local limpo.</p>
+        <p class="intro">Na Rua Santa Cecília, 326, no Centro de Jacareí. Manutenção hidráulica, instalação de gás, instalação e troca de filtro e desentupimento de esgoto. São 45 avaliações no Google, com média 5,0.</p>
+        <div class="acoes">
+          <a class="btn btn-zap" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn btn-linha" href="#servicos">Ver os serviços</a>
+        </div>
+      </div>
+      <figure class="foto-capa">
+        <div class="moldura"><div><img src="/mvr-solucoes-hidraulicas-jacarei/assets/caixa-dagua-boia.jpg" alt="Caixa d'água azul por dentro, com boia, registro e mangueira trançada instalados" width="1200" height="1600" fetchpriority="high"></div></div>
+        <div class="selo">
+          <strong>5,0</strong>
+          <span><span class="estrelas" aria-hidden="true"><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg></span>45 avaliações no Google</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="prova escuro" aria-labelledby="prova-titulo">
+    <div class="wrap grade">
+      <div class="nota" id="nota" aria-hidden="true">
+        <span class="contorno">5,0</span>
+        <span class="nivel"><span>5,0</span></span>
+      </div>
+      <div>
+        <h2 id="prova-titulo">Média 5,0 em 45 avaliações no Google.</h2>
+        <p class="apoio">Palavras de quem avaliou a MVR no Google:</p>
+        <ul class="palavras">
+          <li>pontual</li>
+          <li>profissional capacitado</li>
+          <li>educado</li>
+          <li>explicou tudo com clareza</li>
+          <li>local limpo e organizado</li>
+          <li>serviço impecável</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao branca sobre" aria-labelledby="sobre-titulo">
+    <div class="wrap grade">
+      <div>
+        <h2 id="sobre-titulo">Hidráulica, gás e esgoto no Centro de Jacareí.</h2>
+      </div>
+      <div class="texto">
+        <p>A MVR Soluções Hidráulicas fica na Rua Santa Cecília, 326, no Centro de Jacareí. Você chama no WhatsApp, conta o que está acontecendo e combina o atendimento.</p>
+        <p>O trabalho vai da manutenção hidráulica à instalação de gás, passando pela instalação e troca de filtro e pelo desentupimento de esgoto. Nas avaliações, quem chamou fala de pontualidade, de um profissional educado que explica tudo com clareza e do local limpo e organizado no fim do serviço.</p>
+        <p>Precisa de um desses serviços? É só chamar no WhatsApp: <a class="tel" href="tel:+5512974017809">(12) 97401-7809</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="servicos" aria-labelledby="servicos-titulo">
+    <div class="wrap">
+      <div class="topo-secao">
+        <div>
+          <h2 id="servicos-titulo">Quatro serviços, um só contato.</h2>
+        </div>
+        <p>São os serviços que a própria MVR lista no perfil do WhatsApp. Para saber se o seu caso entra, mande uma mensagem contando o que precisa.</p>
+      </div>
+      <ul class="servicos">
+        <li class="servico">
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M20.5 4.5a6 6 0 0 0-5.7 7.9L5.4 21.8a2.8 2.8 0 0 0 4 4l9.4-9.4a6 6 0 0 0 7.9-5.7l-3.4 3.4-3.6-.9-.9-3.6 3.4-3.4a6 6 0 0 0-1.7-1.7Z"/></svg></span>
+          <h3>Manutenção hidráulica</h3>
+          <p>Conserto e ajuste na parte hidráulica do imóvel, de torneira a tubulação.</p>
+        </li>
+        <li class="servico">
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3.5c1 4.2 6.5 7.6 6.5 13.6a6.5 6.5 0 0 1-13 0c0-3 1.6-5 3.2-6.6.3 2 1.2 3.3 2.6 3.8-.6-4 .2-7.6.7-10.8Z"/><path d="M16 28.5v-4.6"/></svg></span>
+          <h3>Instalação de gás</h3>
+          <p>Instalação de gás no imóvel. Conte pelo WhatsApp onde vai ser o ponto.</p>
+        </li>
+        <li class="servico">
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="10" y="4" width="12" height="18" rx="4"/><path d="M10 10h12M10 16h12M16 22v3.5"/><path d="M16 28.5c-1.1 0-2-.9-2-2 0-1.3 2-3.5 2-3.5s2 2.2 2 3.5c0 1.1-.9 2-2 2Z"/></svg></span>
+          <h3>Instalação e troca de filtro</h3>
+          <p>Instalação de filtro novo ou troca do filtro que você já tem.</p>
+        </li>
+        <li class="servico">
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11.5"/><circle cx="16" cy="16" r="4.5"/><path d="M16 4.5v7M16 20.5v7M4.5 16h7M20.5 16h7"/></svg></span>
+          <h3>Desentupimento de esgoto</h3>
+          <p>A MVR também é desentupidora. Diga onde está entupido e combine a visita.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao branca" aria-labelledby="fotos-titulo">
+    <div class="wrap">
+      <div class="topo-secao">
+        <div>
+          <h2 id="fotos-titulo">Serviço feito, do jeito que ficou.</h2>
+        </div>
+        <p>Fotos publicadas na ficha da MVR no Google.</p>
+      </div>
+      <ul class="galeria">
+        <li><figure><div class="quadro"><img src="/mvr-solucoes-hidraulicas-jacarei/assets/bomba-pressurizadora.jpg" alt="Bomba d'água azul com pressurizador amarelo ligada à tubulação marrom, com dois registros laranja na parede" width="1050" height="1400" loading="lazy" decoding="async"></div><figcaption>Bomba com pressurizador ligada na tubulação</figcaption></figure></li>
+        <li><figure><div class="quadro"><img src="/mvr-solucoes-hidraulicas-jacarei/assets/torneira-cozinha.jpg" alt="Torneira cromada de bica alta sobre pia dupla de inox, com bancada de granito escuro" width="1050" height="1400" loading="lazy" decoding="async"></div><figcaption>Torneira da cozinha</figcaption></figure></li>
+        <li><figure><div class="quadro"><img src="/mvr-solucoes-hidraulicas-jacarei/assets/vedacao-tubulacao.jpg" alt="Saída de tubulação na base de uma parede azul, com vedação branca nova em volta do cano" width="1050" height="1400" loading="lazy" decoding="async"></div><figcaption>Vedação na saída da tubulação</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao" id="avaliacoes" aria-labelledby="aval-titulo">
+    <div class="wrap">
+      <h2 id="aval-titulo" class="aval-titulo">O que escreveram no Google.</h2>
+      <figure class="citacao">
+        <span class="aspas" aria-hidden="true">"</span>
+        <div>
+          <blockquote>Excelente profissional! Muito pontual, educado e competente. Resolveu o problema rapidamente, explicou tudo com clareza e deixou o local limpo e organizado.</blockquote>
+          <p class="autor"><b>Veronica Gusmao</b> no Google <span class="estrelas" aria-label="5 estrelas" role="img"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8L10 1.5Z"/></svg></span></p>
+        </div>
+      </figure>
+      <div class="outras">
+        <article class="aval">
+          <p>"Ótimo atendimento, serviço de primeira, pontual e profissional super capacitado."</p>
+          <footer><b>Marcos Roberto</b><span>5 de 5 no Google</span></footer>
+        </article>
+        <article class="aval">
+          <p>"Fui muito bem atendido. Serviço de qualidade recomendo. Se alguém precisar pode chamar essa empresa."</p>
+          <footer><b>Luciano Souza</b><span>5 de 5 no Google</span></footer>
+        </article>
+        <a class="ver-google" href="https://www.google.com/maps/place/MVR+Solu%C3%A7%C3%B5es+Hidr%C3%A1ulicas/data=!4m7!3m6!1s0x217cdd2766392db9:0x954c22541a8723ad!8m2!3d-23.2968938!4d-45.9623716!16s%2Fg%2F11npylc_h_!19sChIJuS05ZifdfCERrSOHGlQiTJU?hl=pt-BR" target="_blank" rel="noopener">
+          <strong>45</strong>
+          <span>avaliações na ficha do Google, com média 5,0.</span>
+          <em>Ler no Google <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></em>
         </a>
-        <a class="btn btn-linha" href="tel:+5512974017809">Ligar (12) 97401-7809</a>
       </div>
     </div>
-    <figure class="moldura sobe d2">
-      <img src="/mvr-solucoes-hidraulicas-jacarei/assets/instalacao-boia-caixa-dagua.jpg" width="1200" height="1600" alt="Interior de uma caixa d'água azul com registro, mangueira trançada e boia azul instalados na borda">
-      <figcaption>Boia e registro em caixa d'água.</figcaption>
-    </figure>
-  </div>
-</section>
+  </section>
 
-<section class="prova" aria-label="Avaliação no Google">
-  <div class="wrap">
-    <div class="faixa">
-      <div class="item"><strong>5,0 <svg class="estrelas" viewBox="0 0 120 22" aria-hidden="true"><g fill="currentColor"><path id="e" d="M11 1.5l2.8 6 6.5.7-4.9 4.4 1.4 6.4L11 15.7 5.2 19l1.4-6.4L1.7 8.2l6.5-.7z"/><use href="#e" x="24"/><use href="#e" x="48"/><use href="#e" x="72"/><use href="#e" x="96"/></g></svg></strong><span>Nota média no Google</span></div>
-      <div class="item"><strong>45</strong><span>Avaliações no Google</span></div>
-      <div class="item"><strong>Centro</strong><span>R. Santa Cecília, 326, Jacareí</span></div>
+  <section class="secao branca" aria-labelledby="como-titulo">
+    <div class="wrap">
+      <div class="topo-secao">
+        <div>
+          <h2 id="como-titulo">Do WhatsApp ao serviço feito.</h2>
+        </div>
+        <p>O primeiro passo é uma mensagem. O resto você combina direto com a MVR.</p>
+      </div>
+      <ol class="passos">
+        <li class="passo"><span class="n" aria-hidden="true">1</span><h3>Chame no WhatsApp</h3><p>Mande uma mensagem para (12) 97401-7809.</p></li>
+        <li class="passo"><span class="n" aria-hidden="true">2</span><h3>Conte o que precisa</h3><p>Hidráulica, gás, filtro ou esgoto. Uma foto do local ajuda a entender o caso.</p></li>
+        <li class="passo"><span class="n" aria-hidden="true">3</span><h3>Combine o atendimento</h3><p>Acerte com a MVR o orçamento e o melhor momento para o serviço.</p></li>
+      </ol>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sobre" id="sobre">
-  <div class="wrap grade">
-    <div>
-      <p class="rotulo">Sobre</p>
-      <h2>Encanador no <em>Centro de Jacareí.</em></h2>
-    </div>
-    <div class="texto">
-      <p>A MVR Soluções Hidráulicas fica na R. Santa Cecília, 326, no Centro de Jacareí. O primeiro contato é pelo WhatsApp: você conta o que está acontecendo e pede o seu orçamento.</p>
-      <p>O trabalho é de encanador. Nas avaliações do Google, os clientes falam de pontualidade, educação e problema resolvido rápido, com tudo explicado com clareza e o local limpo e organizado no fim.</p>
-      <p>Precisa de encanador em Jacareí? É só chamar no WhatsApp: <a class="tel" href="tel:+5512974017809">(12) 97401-7809</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="esperar" aria-labelledby="esperar-titulo">
-  <div class="wrap">
-    <p class="rotulo">O que as avaliações contam</p>
-    <h2 id="esperar-titulo">O que você pode esperar do atendimento.</h2>
-    <div class="cartoes">
-      <div class="cartao">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
-        <h3>Pontualidade</h3>
-        <p>É o elogio que mais se repete entre as avaliações.</p>
-      </div>
-      <div class="cartao">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 5.5h16v10H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
-        <h3>Explicação clara</h3>
-        <p>Uma cliente conta que tudo foi explicado com clareza.</p>
-      </div>
-      <div class="cartao">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3.5c-4.5 6-7 9.6-7 12.5a7 7 0 0 0 14 0c0-2.9-2.5-6.5-7-12.5z"/><path d="M9 16a3 3 0 0 0 3 3"/></svg>
-        <h3>Problema resolvido</h3>
-        <p>"Resolveu o problema rapidamente", diz uma das avaliações.</p>
-      </div>
-      <div class="cartao">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 20h14M7 20l1.5-9h7L17 20M10 11V4h4v7"/></svg>
-        <h3>Local limpo</h3>
-        <p>O lugar do serviço fica limpo e organizado no fim.</p>
+  <section class="secao onde" id="onde-fica" aria-labelledby="onde-titulo">
+    <div class="wrap">
+      <h2 id="onde-titulo" class="rua">Rua Santa Cecília, 326. <span>Centro, Jacareí.</span></h2>
+      <div class="grade">
+        <div class="dados">
+          <dl>
+            <div><dt>Endereço</dt><dd>R. Santa Cecília, 326, Centro<br>Jacareí, SP, 12308-150</dd></div>
+            <div><dt>WhatsApp e telefone</dt><dd><a href="tel:+5512974017809">(12) 97401-7809</a></dd></div>
+          </dl>
+          <div class="acoes">
+            <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Santa%20Cec%C3%ADlia%2C%20326%20-%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012308-150" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa com a localização da MVR Soluções Hidráulicas na Rua Santa Cecília, 326, Centro, Jacareí" src="https://www.google.com/maps?q=R.%20Santa%20Cec%C3%ADlia%2C%20326%20-%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012308-150&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="avaliacoes" id="avaliacoes">
-  <div class="wrap">
-    <p class="rotulo">Avaliações no Google</p>
-    <blockquote class="destaque-citacao">
-      <p>"Ótimo atendimento, serviço de primeira, pontual e profissional super capacitado."</p>
-      <p class="autor"><b>Marcos Roberto</b> · 5 estrelas</p>
-    </blockquote>
-    <blockquote class="outra">
-      <p>"Fui muito bem atendido. Serviço de qualidade recomendo. Se alguém precisar pode chamar essa empresa."</p>
-      <p class="autor"><b>Luciano Souza</b> · 5 estrelas</p>
-    </blockquote>
-    <p class="fonte">Nota 5,0 com 45 avaliações na ficha do Google.</p>
-  </div>
-</section>
+  <section class="secao branca duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+    <div class="wrap grade">
+      <div>
+        <h2 id="duvidas-titulo">Antes de chamar.</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Onde fica? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></span></summary>
+          <p class="resp">Na R. Santa Cecília, 326, no Centro de Jacareí, SP. CEP 12308-150.</p>
+        </details>
+        <details>
+          <summary>Quais serviços a MVR faz? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></span></summary>
+          <p class="resp">Manutenção hidráulica, instalação de gás, instalação e troca de filtro e desentupimento de esgoto.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></span></summary>
+          <p class="resp">Pelo WhatsApp (12) 97401-7809. Conte o que está acontecendo e, se puder, mande uma foto do local.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-<section class="onde" id="onde">
-  <div class="wrap grade">
-    <div>
-      <p class="rotulo">Onde fica</p>
-      <h2>No Centro de Jacareí.</h2>
-      <address>R. Santa Cecília, 326 - Centro, Jacareí - SP, 12308-150<br>Telefone e WhatsApp: (12) 97401-7809</address>
+  <section class="fecho escuro" aria-labelledby="fecho-titulo">
+    <div class="wrap">
+      <h2 id="fecho-titulo">Cano, gás, filtro ou esgoto? <span>Chame a MVR.</span></h2>
+      <p>Mande uma mensagem contando o que precisa.<br><a class="tel-grande" href="tel:+5512974017809">(12) 97401-7809</a></p>
       <div class="acoes">
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Santa%20Cec%C3%ADlia%2C%20326%2C%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012308-150" target="_blank" rel="noopener">Como chegar</a>
-        <a class="btn btn-linha" href="tel:+5512974017809">Ligar agora</a>
+        <a class="btn btn-zap" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Chamar no WhatsApp
+        </a>
       </div>
     </div>
-    <div class="mapa">
-      <iframe src="https://maps.google.com/maps?q=R.%20Santa%20Cec%C3%ADlia%2C%20326%2C%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012308-150&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da MVR Soluções Hidráulicas na R. Santa Cecília, 326, Centro, Jacareí"></iframe>
-    </div>
-  </div>
-</section>
-
-<section class="duvidas" id="duvidas">
-  <div class="wrap grade">
-    <div>
-      <p class="rotulo">Dúvidas</p>
-      <h2>Perguntas de quem vai chamar.</h2>
-    </div>
-    <div>
-      <details open>
-        <summary>Onde fica?</summary>
-        <p>Na R. Santa Cecília, 326, no Centro de Jacareí, SP. CEP 12308-150.</p>
-      </details>
-      <details>
-        <summary>Como peço um orçamento?</summary>
-        <p>Pelo WhatsApp ou telefone (12) 97401-7809. Mande uma mensagem contando o que está acontecendo.</p>
-      </details>
-      <details>
-        <summary>Qual a nota no Google?</summary>
-        <p>Média 5,0, com 45 avaliações na ficha do Google.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="fecho">
-  <div class="wrap">
-    <h2>Precisa de encanador em <em>Jacareí?</em></h2>
-    <p>Conte o que está acontecendo pelo WhatsApp e peça o seu orçamento.</p>
-    <a class="btn" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5z"/><path d="M8.8 8.6c.3 2.9 3.1 5.7 6 6l1.2-1.3-1.8-1-1 .8a4.5 4.5 0 0 1-2.9-2.9l.8-1-1-1.8z"/></svg>
-      Chamar no WhatsApp
-    </a>
-  </div>
-</section>
+  </section>
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="linha">
-      <p>MVR Soluções Hidráulicas · R. Santa Cecília, 326 - Centro, Jacareí - SP, 12308-150</p>
-      <p><a href="tel:+5512974017809">(12) 97401-7809</a></p>
-    </div>
+<footer class="rodape">
+  <div class="wrap grade">
+    <div class="logo-fundo"><img src="/mvr-solucoes-hidraulicas-jacarei/assets/logo-mvr.svg" alt="Logo MVR Soluções Hidráulicas e Desentupidora" width="150" height="151" loading="lazy"></div>
+    <address>
+      MVR Soluções Hidráulicas<br>
+      R. Santa Cecília, 326, Centro, Jacareí, SP, 12308-150<br>
+      <a href="tel:+5512974017809">(12) 97401-7809</a>
+    </address>
+    <a class="link" href="#inicio">Voltar ao topo</a>
     <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
   </div>
 </footer>
 
-<a class="zap-fixo" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Chamar a MVR Soluções Hidráulicas no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5z"/><path d="M8.8 8.6c.3 2.9 3.1 5.7 6 6l1.2-1.3-1.8-1-1 .8a4.5 4.5 0 0 1-2.9-2.9l.8-1-1-1.8z"/></svg>
-</a>
+<div class="barra-zap">
+  <a class="btn btn-zap" href="https://wa.me/5512974017809?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20MVR%20Solu%C3%A7%C3%B5es%20Hidr%C3%A1ulicas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    Chamar no WhatsApp
+  </a>
+</div>
 
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+  if(!btn||!menu)return;
+  function poe(aberto){
+    menu.classList.toggle('aberto',aberto);
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.querySelector('.sr').textContent=aberto?'Fechar menu':'Abrir menu';
+  }
+  btn.addEventListener('click',function(){poe(btn.getAttribute('aria-expanded')!=='true');});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))poe(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('aberto')){poe(false);btn.focus();}});
+  document.addEventListener('click',function(e){if(!e.target.closest('.barra'))poe(false);});
+})();
+(function(){
+  var nota=document.getElementById('nota');
+  if(!nota||!('IntersectionObserver' in window))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){nota.classList.add('cheia');io.disconnect();}});
+  },{threshold:.5});
+  io.observe(nota);
+})();
+</script>
 </body>
 </html>
