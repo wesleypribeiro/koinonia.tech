@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Fernandes Pinto Manutenção Residencial | Encanador em Taubaté</title>
+<meta name="description" content="Encanador e manutenção residencial no Parque Sr. do Bonfim, Taubaté. Nota 4,7 em 30 avaliações no Google. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#141316">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Fernandes Pinto Manutenção Residencial | Taubaté">
+<meta property="og:description" content="Encanador e manutenção residencial em Taubaté. Nota 4,7 em 30 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/manutencao-residencial-taubate/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/manutencao-residencial-taubate/assets/favicon.png">
+<link rel="apple-touch-icon" href="/manutencao-residencial-taubate/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Manutenção Residencial - Fernandes Pinto",
+  "image": "assets/instalacao-lustre.jpg",
+  "logo": "assets/logo-simbolo.jpg",
+  "telephone": "+55 12 98239-0066",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Manoel Ferreira Neto, 404",
+    "addressLocality": "Taubaté",
+    "addressRegion": "SP",
+    "postalCode": "12040-807",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Taubaté",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "30",
+    "bestRating": "5"
+  }
+}
+</script>
+<style>
+/*
+  Sistema de cor tirado do logo bordado no uniforme (foto de perfil do WhatsApp):
+  preto da camisa #26252A, vermelho do bordado #A03F3C / mangas #943232, branco do telhado.
+*/
+:root{
+  --tinta:#141316;          /* preto do uniforme, aprofundado */
+  --tinta-2:#1E1D21;
+  --tinta-3:#2A292E;
+  --papel:#F4F4F5;          /* neutro levemente frio, igual ao cinza do uniforme */
+  --papel-2:#E9E8EB;
+  --branco:#FFFFFF;
+  --cinza:#5C5960;          /* 6.1:1 no papel */
+  --cinza-claro:#A9A6AD;    /* 7.6:1 na tinta */
+  --vermelho:#A82F2B;       /* 6.1:1 no papel, 6.8:1 com texto branco */
+  --vermelho-2:#8E2622;     /* hover */
+  --vermelho-claro:#E5574F; /* 5:1 na tinta, só para texto em fundo escuro */
+  --linha:rgba(20,19,22,.12);
+  --linha-escura:rgba(255,255,255,.12);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --raio:6px;
+  --wrap:1200px;
+  --gutter:clamp(20px,5vw,56px);
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.rotulo{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+.rotulo::before{content:"";width:22px;height:2px;background:var(--vermelho)}
+.escuro .rotulo{color:var(--cinza-claro)}
+.escuro .rotulo::before{background:var(--vermelho-claro)}
+h2{font-size:clamp(34px,4.4vw,58px);line-height:1.02;letter-spacing:-.02em;font-variation-settings:"wdth" 78}
+.pular{position:absolute;left:12px;top:-60px;z-index:100;background:var(--tinta);color:#fff;padding:12px 18px;border-radius:var(--raio);text-decoration:none;font-weight:600}
+.pular:focus{top:12px}
+:focus-visible{outline:3px solid var(--vermelho);outline-offset:3px;border-radius:4px}
+.escuro :focus-visible{outline-color:var(--vermelho-claro)}
+
+/* Botões */
+.btn{--bg:var(--vermelho);--fg:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--raio);background:var(--bg);color:var(--fg);font:inherit;font-weight:700;font-size:16px;letter-spacing:.01em;text-decoration:none;border:2px solid var(--bg);cursor:pointer;transition:transform .35s var(--mola),background-color .25s,border-color .25s,color .25s;touch-action:manipulation}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{--bg:var(--vermelho-2);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.08s}
+.btn-linha{--bg:transparent;--fg:var(--tinta);border-color:var(--tinta)}
+.btn-linha:hover{--bg:var(--tinta);--fg:#fff}
+.escuro .btn-linha{--fg:#fff;border-color:rgba(255,255,255,.5)}
+.escuro .btn-linha:hover{--bg:#fff;--fg:var(--tinta);border-color:#fff}
+.link{font-weight:700;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .4s var(--mola);padding-bottom:2px}
+.link:hover{background-size:100% 2px}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(20,19,22,.96);color:#fff;border-bottom:1px solid var(--linha-escura)}
+@supports (backdrop-filter:blur(8px)){.topo{background:rgba(20,19,22,.86);backdrop-filter:saturate(1.4) blur(12px)}}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-height:48px}
+.marca img{width:60px;height:36px;border-radius:4px;background:#0B0B0D}
+.marca b{display:block;font-size:18px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;line-height:1;font-variation-settings:"wdth" 80;color:var(--vermelho-claro)}
+.marca b span{color:#fff}
+.marca small{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza-claro);margin-top:4px}
+.menu{display:flex;align-items:center;gap:6px}
+.menu a:not(.btn){padding:12px 14px;font-size:15px;font-weight:500;text-decoration:none;color:#D9D7DC;border-radius:var(--raio);transition:color .2s,background-color .2s}
+.menu a:not(.btn):hover{color:#fff;background:rgba(255,255,255,.06)}
+.menu .btn{min-height:44px;padding:0 18px;font-size:15px;margin-left:8px}
+
+/* Abertura */
+.abertura{padding:clamp(48px,8vw,104px) 0 clamp(56px,8vw,112px);min-height:calc(100svh - 72px);display:flex;align-items:center}
+.abertura .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,6vw,88px);align-items:center;width:100%}
+.abertura .rotulo{margin-bottom:26px}
+h1{font-size:clamp(52px,7.4vw,104px);line-height:.9;letter-spacing:-.025em;text-transform:uppercase;font-variation-settings:"wdth" 72}
+h1 .vermelho{color:var(--vermelho)}
+h1 small{display:block;font-size:.34em;letter-spacing:.06em;line-height:1.2;margin-top:18px;color:var(--tinta);font-weight:700;font-variation-settings:"wdth" 90}
+.chamada{margin-top:30px;font-size:clamp(22px,2.2vw,28px);line-height:1.25;font-weight:600;letter-spacing:-.01em;max-width:22ch;font-variation-settings:"wdth" 90}
+.abertura p.texto{margin-top:18px;max-width:52ch;color:var(--cinza)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.moldura{position:relative;margin:0;padding:14px;border:1px solid var(--linha);border-radius:10px}
+.moldura img{width:100%;aspect-ratio:512/371;object-fit:cover;border-radius:4px;background:var(--papel-2)}
+.selo{position:absolute;left:-20px;bottom:-26px;display:flex;align-items:center;gap:14px;padding:14px 20px 14px 16px;background:var(--tinta);color:#fff;border-radius:var(--raio);box-shadow:0 18px 40px -18px rgba(20,19,22,.55)}
+.selo strong{font-size:40px;line-height:1;font-weight:800;font-variation-settings:"wdth" 75}
+.selo span{font-size:13px;line-height:1.35;color:#D9D7DC}
+.estrelas{display:flex;gap:2px;color:#F2B233;margin-bottom:3px}
+.estrelas svg{width:14px;height:14px}
+
+/* Entrada da abertura */
+[data-enter] > *{opacity:0;transform:translateY(18px);animation:entra .9s var(--mola) forwards}
+[data-enter] > *:nth-child(2){animation-delay:.08s}
+[data-enter] > *:nth-child(3){animation-delay:.16s}
+[data-enter] > *:nth-child(4){animation-delay:.24s}
+[data-enter] > *:nth-child(5){animation-delay:.32s}
+.abertura figure[data-enter-foto]{opacity:0;transform:scale(.97);animation:entra 1.1s var(--mola) .2s forwards}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* Faixa da nota */
+.escuro{background:var(--tinta);color:#fff}
+.nota{padding:clamp(64px,9vw,120px) 0}
+.nota .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.nota-numero{font-size:clamp(120px,19vw,260px);line-height:.8;font-weight:900;letter-spacing:-.04em;font-variation-settings:"wdth" 62;color:#fff}
+.nota-numero span{color:var(--vermelho-claro)}
+.nota-lado .estrelas{margin-bottom:18px}
+.nota-lado .estrelas svg{width:26px;height:26px}
+.nota-lado h2{max-width:16ch}
+.fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:40px 0 0;padding:0;list-style:none;border-top:1px solid var(--linha-escura)}
+.fatos li{padding:22px 22px 0 0}
+.fatos li + li{padding-left:22px;border-left:1px solid var(--linha-escura)}
+.fatos b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza-claro);font-weight:600;margin-bottom:6px}
+.fatos span{font-size:17px;line-height:1.4}
+.estrela-in svg{opacity:0;transform:scale(.4) rotate(-30deg);transition:opacity .5s var(--mola),transform .6s var(--mola)}
+.estrela-in.vis svg{opacity:1;transform:none}
+.estrela-in.vis svg:nth-child(2){transition-delay:.08s}.estrela-in.vis svg:nth-child(3){transition-delay:.16s}.estrela-in.vis svg:nth-child(4){transition-delay:.24s}.estrela-in.vis svg:nth-child(5){transition-delay:.32s}
+
+/* Sobre */
+.secao{padding:clamp(72px,10vw,136px) 0 clamp(84px,11vw,152px)}
+.fone{white-space:nowrap;font-variant-numeric:tabular-nums}
+.contato-linhas a,.rodape-aval a{display:inline-flex;align-items:center;min-height:44px}
+#t-aval{margin-top:18px;max-width:18ch}
+.sobre .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px)}
+.sobre h2{margin-top:18px}
+.sobre .paragrafos{display:grid;gap:22px;font-size:clamp(17px,1.4vw,19px);padding-top:8px}
+.sobre .paragrafos p:first-child{font-size:clamp(20px,1.8vw,24px);line-height:1.4;font-weight:500;color:var(--tinta)}
+.sobre .paragrafos p{color:#3B393E}
+.sobre a.tel{font-weight:700;color:var(--vermelho);white-space:nowrap}
+
+/* Serviços */
+.servicos{background:var(--branco);border-block:1px solid var(--linha)}
+.servicos .cab{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.servicos .cab h2{margin-top:18px;max-width:14ch}
+.servicos .cab p{max-width:40ch;color:var(--cinza)}
+.lista-servicos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--tinta)}
+.lista-servicos li{padding:30px 28px 34px 0;display:grid;gap:14px;align-content:start}
+.lista-servicos li + li{padding-left:28px;border-left:1px solid var(--linha)}
+.lista-servicos .num{font-size:14px;font-weight:700;color:var(--vermelho);letter-spacing:.1em}
+.icone{width:52px;height:52px;display:grid;place-items:center;border-radius:var(--raio);background:var(--tinta);color:#fff;transition:transform .4s var(--mola),background-color .3s}
+.icone svg{width:26px;height:26px}
+.lista-servicos li:hover .icone{transform:translateY(-2px);background:var(--vermelho)}
+.lista-servicos h3{font-size:26px;line-height:1.1;letter-spacing:-.01em;font-variation-settings:"wdth" 82}
+.lista-servicos p{color:var(--cinza)}
+
+/* Avaliações */
+.avaliacoes .wrap{display:grid;gap:clamp(40px,5vw,64px)}
+.destaque{margin:0;display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,3vw,40px);align-items:start}
+.aspas{font-size:clamp(110px,14vw,180px);line-height:.7;font-weight:900;color:var(--vermelho-claro);font-variation-settings:"wdth" 70}
+.destaque blockquote{margin:0}
+.destaque blockquote p{font-size:clamp(30px,4.2vw,58px);line-height:1.08;font-weight:700;letter-spacing:-.02em;font-variation-settings:"wdth" 80}
+.destaque blockquote p .w{opacity:.18;transition:opacity .5s var(--mola)}
+.destaque blockquote p.vis .w{opacity:1}
+.destaque figcaption,.outra figcaption{margin-top:22px;font-size:15px;color:var(--cinza-claro)}
+.destaque figcaption b,.outra figcaption b{color:#fff;font-weight:600}
+.outras{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.outra{margin:0;padding:30px;border:1px solid var(--linha-escura);border-radius:var(--raio);background:var(--tinta-2);transition:transform .4s var(--mola),border-color .3s}
+.outra:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.24)}
+.outra blockquote{margin:0;font-size:20px;line-height:1.45}
+.outra .estrelas{margin-bottom:16px}
+.avaliacoes .rodape-aval{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--linha-escura);color:var(--cinza-claro)}
+.avaliacoes .rodape-aval a{color:#fff}
+
+/* Como funciona */
+.passos{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p}
+.passos li{position:relative;padding:32px 28px;background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio)}
+.passos li::before{counter-increment:p;content:"0" counter(p);display:block;font-size:56px;line-height:1;font-weight:900;color:var(--vermelho);margin-bottom:20px;font-variation-settings:"wdth" 65}
+.passos h3{font-size:22px;line-height:1.2;font-variation-settings:"wdth" 85;margin-bottom:8px}
+.passos p{color:var(--cinza)}
+.como h2{margin-top:18px;max-width:18ch}
+
+/* Onde fica */
+.onde{background:var(--papel-2)}
+.onde .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:stretch}
+.onde h2{margin-top:18px}
+.endereco{margin-top:28px;font-style:normal;font-size:clamp(20px,1.8vw,24px);line-height:1.4;font-weight:500}
+.endereco span{display:block;color:var(--cinza);font-size:17px;font-weight:400;margin-top:6px}
+.contato-linhas{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--linha)}
+.contato-linhas li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.contato-linhas li span:first-child{color:var(--cinza)}
+.contato-linhas a{font-weight:700;text-decoration:none}
+.contato-linhas a:hover{color:var(--vermelho)}
+.onde .acoes{margin-top:28px}
+.mapa{min-height:420px;border-radius:10px;overflow:hidden;border:1px solid var(--linha);background:#DAD7D2}
+.mapa iframe{display:block;width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+
+/* Dúvidas */
+.duvidas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
+.duvidas h2{margin-top:18px}
+.faq{border-top:2px solid var(--tinta)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;min-height:56px;font-size:clamp(20px,1.8vw,24px);font-weight:700;letter-spacing:-.01em;font-variation-settings:"wdth" 85}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--tinta);display:grid;place-items:center;transition:transform .4s var(--mola),background-color .25s,color .25s}
+.faq summary .mais svg{width:16px;height:16px}
+.faq summary:hover .mais{background:var(--tinta);color:#fff}
+.faq details[open] summary .mais{transform:rotate(45deg);background:var(--vermelho);border-color:var(--vermelho);color:#fff}
+.faq details p{padding:0 56px 26px 0;color:#3B393E;max-width:60ch}
+
+/* Fecho */
+.fecho{padding:clamp(80px,11vw,150px) 0;text-align:left}
+.fecho .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.fecho h2{font-size:clamp(44px,7vw,104px);line-height:.92;text-transform:uppercase;font-variation-settings:"wdth" 70;max-width:12ch}
+.fecho h2 span{color:var(--vermelho-claro)}
+.fecho p{margin-top:24px;color:var(--cinza-claro);max-width:44ch;font-size:19px}
+.fecho .acoes{margin-top:0;flex-direction:column;align-items:stretch}
+.rodape{background:#0B0B0D;color:var(--cinza-claro);padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
+.rodape .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.rodape .marca{color:#fff}
+.rodape .aviso{max-width:52ch;font-size:14px}
+
+/* Barra fixa no celular */
+.barra{display:none}
+
+
+@media (max-width:860px){.menu a:not(.btn){display:none}}
+@media (max-width:1024px){
+  .abertura{min-height:auto}
+  .abertura .wrap{grid-template-columns:1fr}
+  .moldura{max-width:620px}
+  .sobre .wrap,.onde .wrap,.duvidas .wrap{grid-template-columns:1fr}
+  .lista-servicos{grid-template-columns:1fr}
+  .lista-servicos li{grid-template-columns:auto 1fr;column-gap:24px;padding:26px 0}
+  .lista-servicos li + li{padding-left:0;border-left:0;border-top:1px solid var(--linha)}
+  .lista-servicos .num{grid-column:1/-1}
+  .lista-servicos .icone{grid-row:span 2}
+  .passos{grid-template-columns:1fr}
+  .fecho .wrap{grid-template-columns:1fr}
+  .fecho .acoes{flex-direction:row;flex-wrap:wrap}
+}
+@media (max-width:760px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .topo .wrap{min-height:64px}
+  .menu .btn{display:none}
+  .marca img{width:52px;height:31px}
+  .marca b{font-size:16px}
+  .nota .wrap{grid-template-columns:1fr;gap:20px}
+  .fatos{grid-template-columns:1fr}
+  .fatos li,.fatos li + li{padding:18px 0;border-left:0;border-bottom:1px solid var(--linha-escura)}
+  .outras{grid-template-columns:1fr}
+  .destaque{grid-template-columns:1fr;gap:0}
+  .aspas{line-height:.5;margin-bottom:8px}
+  .selo{left:12px;bottom:-22px}
+  .acoes .btn{width:100%}
+  .faq details p{padding-right:0}
+  .mapa,.mapa iframe{min-height:320px}
+  .barra{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:rgba(20,19,22,.96);border-top:1px solid var(--linha-escura)}
+  .barra .btn{min-height:52px;padding:0 12px}
+  .rodape{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  [data-enter] > *,.abertura figure[data-enter-foto],.estrela-in svg{opacity:1!important;transform:none!important}
+  .destaque blockquote p .w{opacity:1!important}
+}
+</style>
+</head>
+<body>
+<!--
+  Direção: serviço de casa, modelo claro com faixas escuras na cor do uniforme.
+  Paleta tirada do logo bordado (preto, vermelho, branco). Tipografia: Archivo com eixo de largura,
+  condensada nos títulos para conversar com o letreiro do logo.
+  Momentos: nota 4,7 em tipo grande com estrelas que entram; citação em destaque que acende ao aparecer.
+-->
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Fernandes Pinto Manutenção Residencial, voltar ao início">
+      <img src="/manutencao-residencial-taubate/assets/logo-simbolo.jpg" width="60" height="36" alt="">
+      <span><b>Fernandes <span>Pinto</span></b><small>Manutenção residencial</small></span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#onde-fica">Onde fica</a>
+      <a class="btn" href="https://wa.me/5512982390066?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Fernandes%20Pinto%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Pedir orçamento
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" id="inicio" aria-labelledby="titulo">
+    <div class="wrap">
+      <div data-enter>
+        <span class="rotulo">Encanador · Parque Sr. do Bonfim, Taubaté</span>
+        <h1 id="titulo"><span class="vermelho">Fernandes</span> Pinto<small>Manutenção residencial</small></h1>
+        <p class="chamada">Serviço caprichado, e a casa fica limpa no final.</p>
+        <p class="texto">Na Rua Manoel Ferreira Neto, 404, no Parque Sr. do Bonfim, em Taubaté. Encanador e manutenção da sua casa, com ferramenta para vários tipos de serviço. São 30 avaliações no Google, com média 4,7.</p>
+        <div class="acoes">
+          <a class="btn" href="https://wa.me/5512982390066?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Fernandes%20Pinto%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Pedir orçamento
+          </a>
+          <a class="btn btn-linha" href="tel:+5512982390066">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            Ligar agora
+          </a>
+        </div>
+      </div>
+      <figure class="moldura" data-enter-foto>
+        <img src="/manutencao-residencial-taubate/assets/instalacao-lustre.jpg" width="512" height="371" alt="Profissional da Fernandes Pinto, de uniforme, instalando um lustre de cristal no teto de uma sala" fetchpriority="high">
+        <div class="selo" role="img" aria-label="Nota 4,7 de 5 em 30 avaliações no Google">
+          <strong aria-hidden="true">4,7</strong>
+          <div aria-hidden="true">
+            <div class="estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg></div>
+            <span>30 avaliações<br>no Google</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="nota escuro" aria-labelledby="t-nota">
+    <div class="wrap">
+      <p class="nota-numero" aria-hidden="true">4<span>,</span>7</p>
+      <div class="nota-lado">
+        <div class="estrelas estrela-in" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg></div>
+        <h2 id="t-nota">Quem já chamou, recomenda.</h2>
+        <ul class="fatos">
+          <li><b>Avaliações</b><span>Média 4,7 em 30 notas no Google</span></li>
+          <li><b>Atendimento</b><span>Pelo WhatsApp ou por telefone</span></li>
+          <li><b>Onde fica</b><span>Rua Manoel Ferreira Neto, Parque Sr. do Bonfim, Taubaté</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" aria-labelledby="t-sobre">
+    <div class="wrap">
+      <div class="revela">
+        <span class="rotulo">Quem atende</span>
+        <h2 id="t-sobre">Manutenção da casa feita com capricho.</h2>
+      </div>
+      <div class="paragrafos revela">
+        <p>A Fernandes Pinto fica na Rua Manoel Ferreira Neto, 404, no Parque Sr. do Bonfim, em Taubaté, e atende pelo WhatsApp e pelo telefone.</p>
+        <p>É encanador e cuida da manutenção residencial. Quem chama elogia o serviço organizado, a ferramenta para vários tipos de serviço e a casa limpa quando o trabalho termina. Tem cliente atendido desde 2021, na própria casa e na da família.</p>
+        <p>Precisa de um reparo em casa? É só chamar no WhatsApp: <a class="tel fone" href="tel:+5512982390066">(12) 98239-0066</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao servicos" id="servicos" aria-labelledby="t-serv">
+    <div class="wrap">
+      <div class="cab revela">
+        <div>
+          <span class="rotulo">Serviços</span>
+          <h2 id="t-serv">O que a Fernandes Pinto faz na sua casa.</h2>
+        </div>
+        <p>Conte pelo WhatsApp o que precisa e peça o orçamento do seu serviço.</p>
+      </div>
+      <ul class="lista-servicos revela">
+        <li>
+          <span class="num">01</span>
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h7v4H8v7H4z"/><path d="M11 9h5a4 4 0 0 1 4 4v1"/><path d="M20 17.5c0 1-.7 1.8-1.5 1.8s-1.5-.8-1.5-1.8c0-1.1 1.5-2.8 1.5-2.8s1.5 1.7 1.5 2.8Z"/></svg></span>
+          <h3>Encanador</h3>
+          <p>Reparos de encanamento na sua casa, com atendimento combinado pelo WhatsApp.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="m10.5 13.5 3 3"/><path d="M14.8 11.2a2 2 0 0 0-2.6 2.6l-2.9 2.9a.9.9 0 0 0 1.3 1.3l2.9-2.9a2 2 0 0 0 2.6-2.6l-1.2 1.2-1.3-1.3Z"/></svg></span>
+          <h3>Manutenção residencial</h3>
+          <p>Os reparos do dia a dia da casa, com ferramenta para vários tipos de serviço.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M5 9a7 3 0 0 0 14 0Z"/><path d="M7 12l1.5 5M17 12l-1.5 5M12 12v6"/><circle cx="12" cy="20" r="1.2"/></svg></span>
+          <h3>Instalação de lustre</h3>
+          <p>Lustre montado e fixado no teto, com o ambiente organizado no final.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao avaliacoes escuro" id="avaliacoes" aria-labelledby="t-aval">
+    <div class="wrap">
+      <div class="revela">
+        <span class="rotulo">Avaliações no Google</span>
+        <h2 id="t-aval">O que contam os clientes da Fernandes Pinto.</h2>
+      </div>
+      <figure class="destaque">
+        <span class="aspas" aria-hidden="true">"</span>
+        <div>
+          <blockquote><p id="citacao">Profissionais qualificados. Precisei deles um dia e fizeram além das minhas expectativas!</p></blockquote>
+          <figcaption><b>Raul Ferreira</b> · 5 estrelas no Google</figcaption>
+        </div>
+      </figure>
+      <div class="outras">
+        <figure class="outra revela">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg></div>
+          <blockquote>Desde 2021 eles prestam serviço pra minha residência e dos meus familiares, serviço excepcional, recomendo.</blockquote>
+          <figcaption><b>Fabio Prestes</b></figcaption>
+        </figure>
+        <figure class="outra revela">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.7-5.4 4.9 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></svg></div>
+          <blockquote>Já conheço a empresa há muitos anos. Ótimos profissionais, com ótimo atendimento!</blockquote>
+          <figcaption><b>Rosangela Maria Castro Santos</b></figcaption>
+        </figure>
+      </div>
+      <div class="rodape-aval">
+        <span>Média 4,7 em 30 avaliações no Google.</span>
+        <a class="link" href="https://www.google.com/maps/place/Manuten%C3%A7%C3%A3o+Residencial+-+Fernandes+Pinto/data=!4m7!3m6!1s0x8b83dc17b7c1a4ed:0x6e7a5a3bd3126889!8m2!3d-23.0298069!4d-45.5943885!16s%2Fg%2F11mckxj_c6!19sChIJ7aTBtxfcg4sRiWgS0ztaem4?hl=pt-BR" target="_blank" rel="noopener">Ver todas no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao como" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="revela">
+        <span class="rotulo">Como funciona</span>
+        <h2 id="t-como">Do primeiro contato ao serviço pronto.</h2>
+      </div>
+      <ol class="passos revela">
+        <li><h3>Você chama</h3><p>Mande mensagem no WhatsApp ou ligue para (12) 98239-0066.</p></li>
+        <li><h3>Conta o que precisa</h3><p>Explique o reparo e peça o orçamento do serviço.</p></li>
+        <li><h3>Serviço feito</h3><p>O trabalho é feito e o lugar fica organizado e limpo no final.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao onde" id="onde-fica" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="revela">
+        <span class="rotulo">Onde fica</span>
+        <h2 id="t-onde">Parque Sr. do Bonfim, em Taubaté.</h2>
+        <address class="endereco">Rua Manoel Ferreira Neto, 404<span>Parque Sr. do Bonfim, Taubaté - SP, 12040-807</span></address>
+        <ul class="contato-linhas">
+          <li><span>WhatsApp</span><a href="https://wa.me/5512982390066?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Fernandes%20Pinto%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">(12) 98239-0066</a></li>
+          <li><span>Telefone</span><a href="tel:+5512982390066">(12) 98239-0066</a></li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Manoel%20Ferreira%20Neto%2C%20404%2C%20Parque%20Sr.%20do%20Bonfim%2C%20Taubat%C3%A9%20-%20SP%2C%2012040-807" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Como chegar
+          </a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa da Fernandes Pinto na Rua Manoel Ferreira Neto, 404, Taubaté" src="https://maps.google.com/maps?q=Rua%20Manoel%20Ferreira%20Neto%2C%20404%2C%20Parque%20Sr.%20do%20Bonfim%2C%20Taubat%C3%A9%20-%20SP%2C%2012040-807&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao duvidas" aria-labelledby="t-duv">
+    <div class="wrap">
+      <div class="revela">
+        <span class="rotulo">Dúvidas</span>
+        <h2 id="t-duv">Perguntas antes de chamar.</h2>
+      </div>
+      <div class="faq revela">
+        <details open>
+          <summary>Onde fica? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span></summary>
+          <p>Na Rua Manoel Ferreira Neto, 404, no Parque Sr. do Bonfim, em Taubaté - SP, CEP 12040-807.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span></summary>
+          <p>Pelo WhatsApp ou por telefone, no (12) 98239-0066. Conte o que precisa consertar ou instalar.</p>
+        </details>
+        <details>
+          <summary>Que serviços a Fernandes Pinto faz? <span class="mais" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span></summary>
+          <p>Serviço de encanador e manutenção residencial, como a instalação de lustre. Para outro reparo, pergunte pelo WhatsApp.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho escuro" aria-labelledby="t-fecho">
+    <div class="wrap">
+      <div class="revela">
+        <h2 id="t-fecho">Precisa de um reparo <span>em casa?</span></h2>
+        <p>Chame a Fernandes Pinto no WhatsApp e peça o seu orçamento.</p>
+      </div>
+      <div class="acoes revela">
+        <a class="btn" href="https://wa.me/5512982390066?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Fernandes%20Pinto%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn-linha" href="tel:+5512982390066">Ligar (12) 98239-0066</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Fernandes Pinto Manutenção Residencial, voltar ao início">
+      <img src="/manutencao-residencial-taubate/assets/logo-simbolo.jpg" width="60" height="36" alt="" loading="lazy">
+      <span><b>Fernandes <span>Pinto</span></b><small>Manutenção residencial</small></span>
+    </a>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="barra escuro" aria-label="Contato rápido">
+  <a class="btn btn-linha" href="tel:+5512982390066">Ligar</a>
+  <a class="btn" href="https://wa.me/5512982390066?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Fernandes%20Pinto%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    WhatsApp
+  </a>
+</nav>
+
+<script>
+(function(){
+  // Divide a citação em palavras para o momento de destaque (só opacity).
+  var q=document.getElementById('citacao');
+  if(q){q.innerHTML=q.textContent.trim().split(/\s+/).map(function(w,i){return '<span class="w" style="transition-delay:'+(i*45)+'ms">'+w+'</span>'}).join(' ');}
+  var alvos=document.querySelectorAll('.estrela-in,#citacao');
+  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!('IntersectionObserver' in window)||reduz){alvos.forEach(function(el){el.classList.add('vis')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{rootMargin:'0px 0px -12% 0px',threshold:.15});
+  alvos.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
