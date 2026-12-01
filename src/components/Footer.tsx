@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { navItems, siteConfig } from "@/lib/site";
 import WhatsAppIcon from "./icons/WhatsAppIcon";
-import { InstagramIcon } from "./icons/SocialIcons";
+import { InstagramIcon, LinkedinIcon } from "./icons/SocialIcons";
 import Brand from "./Brand";
 
 export default function Footer() {
@@ -58,6 +58,16 @@ export default function Footer() {
               className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-border text-muted-fg transition-colors hover:border-primary hover:text-primary"
             >
               <InstagramIcon className="h-4 w-4" />
+            </a>
+
+            <a
+              href={siteConfig.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-border text-muted-fg transition-colors hover:border-primary hover:text-primary"
+            >
+              <LinkedinIcon className="h-4 w-4" />
             </a>
 
           </div>

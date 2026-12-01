@@ -18,7 +18,7 @@ export const siteConfig = {
     href: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
   },
   socials: {
-    linkedin: "https://linkedin.com/company/koinonia-dev", // PLACEHOLDER
+    linkedin: "https://www.linkedin.com/company/koinonia.dev",
     instagram: "https://www.instagram.com/koinoniadev/",
     github: "https://github.com/koinonia-dev", // PLACEHOLDER
   },
