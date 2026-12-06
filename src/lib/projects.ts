@@ -9,6 +9,14 @@ export type Project = {
 // PLACEHOLDER: substitua pelos projetos reais da Koinonia Dev.
 export const projects: Project[] = [
   {
+    title: "Artech Ar Condicionado",
+    category: "Site Premium & Experiência 3D",
+    description:
+      "Site premium para empresa de ar-condicionado em São José dos Campos: vídeo imersivo em que o visor esfria de 24° para 18° com a rolagem, aparelho em 3D que sai do vídeo e pousa na página, calculadora de BTUs com o aparelho mudando de tamanho, vista explodida da higienização e orçamento direto pelo WhatsApp. Nota 100 no Google PageSpeed.",
+    image: "/projetos/artech-ar-sjc.png",
+    url: "https://www.artechsjc.com.br/",
+  },
+  {
     title: "Cultura Americana School",
     category: "Plataforma Educacional & Lead Capture",
     description:
