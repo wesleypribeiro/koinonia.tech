@@ -59,7 +59,7 @@ export const services: Service[] = [
     bullets: [
       "Agentes e assistentes com IA",
       "Atendimento e automações no WhatsApp",
-      "Orquestração de fluxos com n8n",
+      "Agentes de IA que executam tarefas nos seus sistemas",
     ],
   },
 ];
