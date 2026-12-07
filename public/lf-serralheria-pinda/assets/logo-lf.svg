@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" fill="none" stroke="#EEF1F2" stroke-linejoin="round">
+  <title>LF Serralheria</title>
+  <path d="M24 198 L280 16 L536 198 Z M280 16 V196 M280 196 L177 88 M280 196 L383 88" stroke-width="16" stroke-linecap="round"/>
+  <path d="M24 234 H536" stroke-width="16" stroke-linecap="round"/>
+  <path d="M40 268 H520" stroke-width="20"/>
+  <path d="M40 445 Q280 370 520 445" stroke-width="20"/>
+  <path d="M40 260 V453 M520 260 V453" stroke-width="24"/>
+  <path d="M88 268 V431 M136 268 V421 M184 268 V413 M232 268 V409 M280 268 V407 M328 268 V409 M376 268 V413 M424 268 V421 M472 268 V431" stroke-width="18"/>
+</svg>

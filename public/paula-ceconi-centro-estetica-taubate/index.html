@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Paula Ceconi Centro de Estética Avançada | Estética em Taubaté</title>
+<meta name="description" content="Centro de estética avançada na Vila Jaboticabeira, em Taubaté. Atendimento humanizado com a Paula. Nota 5,0 em 10 avaliações no Google.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#F4F2EE">
+<meta name="color-scheme" content="light">
+<script>document.documentElement.classList.add('js')</script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Paula Ceconi Centro de Estética Avançada, Taubaté">
+<meta property="og:description" content="Estética humanizada de alta performance na Vila Jaboticabeira, Taubaté. Nota 5,0 no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/paula-ceconi-centro-estetica-taubate/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/paula-ceconi-centro-estetica-taubate/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Paula Ceconi Centro de Estética Avançada",
+  "image": "assets/fachada.jpg",
+  "telephone": "+55 12 98200-2666",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Irmã Maria Rita de Moura, 476",
+    "addressLocality": "Taubaté",
+    "addressRegion": "SP",
+    "postalCode": "12031-140",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "10" }
+}
+</script>
+<style>
+/* Paleta tirada da placa da fachada: grafite #312F2A, cinza claro #D9D9D9, taupe #857B7A (escurecido para AA). */
+:root{
+  --papel:#F4F2EE; --papel-2:#EAE7E2; --linha:rgba(43,41,37,.12);
+  --tinta:#2B2925; --cinza:#5E5A54; --taupe:#6B6160;
+  --escura:#312F2A; --escura-2:#3B3833; --na-escura:#EEEBE6; --na-escura-2:#B9B2AA;
+  --mola:cubic-bezier(.32,.72,0,1);
+  --serif:"Italiana",Didot,"Bodoni 72",Georgia,serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px,100% - 2*clamp(20px,5vw,48px));
+  --raio:4px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.65;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.salto{position:absolute;left:16px;top:-80px;z-index:100;background:var(--escura);color:var(--na-escura);padding:12px 18px;border-radius:var(--raio);text-decoration:none}
+.salto:focus{top:16px}
+:focus-visible{outline:2px solid var(--taupe);outline-offset:3px;border-radius:2px}
+.rotulo{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.ondas{display:block;color:currentColor}
+
+/* Botões: um par só */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:500 16px/1 var(--sans);letter-spacing:.01em;text-decoration:none;border:1px solid var(--escura);transition:transform .35s var(--mola),background-color .3s,color .3s;touch-action:manipulation}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-cheio{background:var(--escura);color:var(--na-escura)}
+.btn-cheio:hover{background:var(--escura-2);transform:translateY(-2px)}
+.btn-linha{background:transparent;color:var(--tinta)}
+.btn-linha:hover{background:var(--escura);color:var(--na-escura);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.1s}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .45s var(--mola);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+
+/* Topo em pílula */
+.topo{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none}
+.topo .wrap{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(244,242,238,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--linha);border-radius:999px;padding:8px 8px 8px 22px;transition:box-shadow .4s}
+.topo.rolou .wrap{box-shadow:0 10px 30px -18px rgba(43,41,37,.45)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.marca .ondas{width:46px;height:auto}
+.marca span{font-family:var(--serif);font-size:21px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px}
+.menu a{display:inline-flex;align-items:center;min-height:44px}
+.topo .btn{min-height:46px;padding:0 20px;font-size:15px}
+
+/* Abertura */
+.abertura{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:130px 0 0}
+.abertura .grade{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,6vw,90px);align-items:center}
+.abertura .rotulo{margin-bottom:26px;display:block}
+h1{font-size:clamp(50px,7.4vw,112px);line-height:.98;letter-spacing:.01em}
+h1 .l2{display:block;font-size:.42em;letter-spacing:.06em;line-height:1.15;margin-top:.5em;color:var(--taupe)}
+.chamada{font-size:clamp(21px,2vw,26px);font-style:italic;margin-top:30px;color:var(--tinta)}
+.abertura .texto{margin-top:16px;max-width:54ch;color:var(--cinza)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.selo{position:relative;color:var(--escura)}
+.selo .ondas{width:100%;height:auto}
+.selo .cortina{position:absolute;inset:-4% -2%;background:var(--papel);transform-origin:right;animation:abre 1.6s .35s var(--mola) both}
+@keyframes abre{to{transform:scaleX(0)}}
+.selo-nota{margin-top:34px;display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--linha);padding-top:20px}
+.selo-nota strong{font-family:var(--serif);font-weight:400;font-size:64px;line-height:1}
+.selo-nota small{font-size:15px;color:var(--cinza);line-height:1.45}
+.estrelas{display:flex;gap:3px;color:var(--escura);margin-bottom:4px}
+.estrelas svg{width:15px;height:15px}
+.fatos{margin-top:clamp(48px,8vh,90px);border-top:1px solid var(--linha);display:grid;grid-template-columns:repeat(3,1fr)}
+.fatos li{list-style:none;padding:22px 24px 26px 0;font-size:15px;color:var(--cinza);line-height:1.5}
+.fatos li+li{padding-left:24px;border-left:1px solid var(--linha)}
+.fatos b{display:block;color:var(--tinta);font-weight:500;font-size:16px;margin-bottom:2px}
+.fatos{padding:0;margin-bottom:0}
+[data-enter]>*{animation:sobe 1s var(--mola) both}
+[data-enter]>*:nth-child(2){animation-delay:.08s}
+[data-enter]>*:nth-child(3){animation-delay:.16s}
+[data-enter]>*:nth-child(4){animation-delay:.24s}
+[data-enter]>*:nth-child(5){animation-delay:.32s}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}}
+
+/* Seções */
+section{padding:clamp(88px,12vw,150px) 0}
+h2{font-size:clamp(38px,4.6vw,66px);line-height:1.04;letter-spacing:.005em}
+.cabeca{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(44px,6vw,72px)}
+.cabeca .rotulo{display:block;margin-bottom:18px}
+.cabeca p{color:var(--cinza);max-width:52ch}
+
+.sobre .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px)}
+.sobre .paras{display:grid;gap:22px;font-size:18px;max-width:58ch}
+.sobre .paras p:first-child{font-size:clamp(21px,2vw,25px);line-height:1.5;color:var(--tinta)}
+.sobre .paras p+p{color:var(--cinza)}
+.sobre .paras a{color:var(--tinta);font-weight:500}
+
+.cuidado{background:var(--papel-2)}
+.cartoes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.cartao{background:var(--papel);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:14px;min-height:300px}
+.cartao .num{font-family:var(--serif);font-size:20px;color:var(--taupe)}
+.cartao h3{font-size:clamp(28px,2.4vw,34px);line-height:1.1;margin-top:auto}
+.cartao p{color:var(--cinza);font-size:16px}
+
+/* Momento: frase da placa */
+.frase{background:var(--escura);color:var(--na-escura);padding:clamp(110px,16vw,200px) 0;overflow:hidden}
+.frase .ondas{width:clamp(120px,14vw,180px);color:var(--na-escura-2);margin-bottom:40px}
+.frase p.grande{font-family:var(--serif);font-size:clamp(46px,8.4vw,128px);line-height:1;letter-spacing:.005em;max-width:13ch}
+.frase p.grande span{display:inline-block;transition:opacity .9s var(--mola),transform .9s var(--mola);transition-delay:calc(var(--i)*110ms)}
+.js .frase p.grande span{opacity:.12;transform:translateY(.12em)}
+.js .frase.vista p.grande span{opacity:1;transform:none}
+.frase .origem{margin-top:40px;color:var(--na-escura-2);font-size:15px;letter-spacing:.04em}
+
+/* Avaliações */
+.citacao{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:start;padding-bottom:clamp(44px,6vw,72px);border-bottom:1px solid var(--linha)}
+.aspas{font-family:var(--serif);font-size:clamp(110px,14vw,200px);line-height:.7;color:var(--taupe)}
+blockquote{margin:0}
+.citacao blockquote p{font-family:var(--serif);font-size:clamp(28px,3.2vw,46px);line-height:1.18}
+.autor{margin-top:26px;display:flex;align-items:center;gap:14px;font-size:15px;color:var(--cinza)}
+.autor b{color:var(--tinta);font-weight:500}
+.outra{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,80px);padding-top:clamp(36px,5vw,56px);align-items:start}
+.outra blockquote p{font-size:18px;color:var(--cinza);max-width:60ch}
+.outra blockquote p+p{margin-top:10px}
+
+/* Onde fica */
+.onde{background:var(--papel-2)}
+.onde .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:stretch}
+.moldura{position:relative;padding:12px;border:1px solid rgba(43,41,37,.22);border-radius:var(--raio);background:var(--papel)}
+.moldura .foto{overflow:hidden;border-radius:2px}
+.moldura img{width:100%;transition:transform .9s var(--mola)}
+.moldura:hover img{transform:scale(1.025)}
+.dados{display:grid;gap:26px;margin-top:30px}
+.dados dt{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);font-weight:500;margin-bottom:4px}
+.dados dd{margin:0;font-size:18px}
+.dados dd a{font-weight:500}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);min-height:420px;background:var(--papel)}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:grayscale(.35) contrast(1.02)}
+.onde .acoes{margin-top:30px}
+
+/* Dúvidas */
+.duvidas .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,80px)}
+details{border-top:1px solid var(--linha)}
+details:last-child{border-bottom:1px solid var(--linha)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--serif);font-size:clamp(25px,2.4vw,32px);line-height:1.2;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary .mais{flex:none;width:36px;height:36px;border:1px solid var(--linha);border-radius:50%;position:relative;transition:transform .45s var(--mola),background-color .3s}
+summary .mais::before,summary .mais::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--tinta);transform:translate(-50%,-50%)}
+summary .mais::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .45s var(--mola)}
+summary:hover .mais{background:var(--papel-2)}
+details[open] summary .mais::after{transform:translate(-50%,-50%) rotate(0)}
+details p{padding:0 0 26px;color:var(--cinza);max-width:60ch}
+
+/* Fecho e rodapé */
+.fecho{background:var(--escura);color:var(--na-escura);text-align:left}
+.fecho h2{max-width:15ch}
+.fecho p{color:var(--na-escura-2);margin-top:22px;max-width:46ch;font-size:18px}
+.fecho .btn-cheio{background:var(--na-escura);color:var(--escura);border-color:var(--na-escura)}
+.fecho .btn-cheio:hover{background:#fff}
+.fecho .btn-linha{color:var(--na-escura);border-color:rgba(238,235,230,.45)}
+.fecho .btn-linha:hover{background:var(--na-escura);color:var(--escura)}
+.fecho :focus-visible,.rodape :focus-visible{outline-color:var(--na-escura)}
+.rodape{background:var(--escura);color:var(--na-escura-2);border-top:1px solid rgba(238,235,230,.12);padding:48px 0 40px;font-size:15px}
+.rodape .linha1{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.rodape .marca{color:var(--na-escura)}
+.rodape address{font-style:normal;line-height:1.6}
+.rodape .aviso{margin-top:32px;padding-top:22px;border-top:1px solid rgba(238,235,230,.12);font-size:14px}
+
+/* Barra fixa no celular */
+.barra{display:none}
+
+@media (max-width:900px){
+  .menu{display:none}
+  .abertura .grade,.sobre .grade,.cabeca,.outra,.onde .grade,.duvidas .grade{grid-template-columns:1fr}
+  .selo{max-width:420px}
+  .cartoes{grid-template-columns:1fr}
+  .cartao{min-height:0}
+  .cartao h3{margin-top:18px}
+  .fatos{grid-template-columns:1fr}
+  .fatos li,.fatos li+li{padding:18px 0;border-left:0}
+  .fatos li+li{border-top:1px solid var(--linha)}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:84px}
+  .topo{inset:10px 0 auto}
+  .topo .wrap{padding:6px 6px 6px 16px}
+  .marca .ondas{width:38px}
+  .marca span{font-size:17px;letter-spacing:.1em}
+  .topo .btn{display:none}
+  .abertura{padding-top:118px;min-height:auto}
+  .selo{display:none}
+  .acoes .btn{width:100%}
+  .citacao{grid-template-columns:1fr;gap:0}
+  .aspas{line-height:.6;height:.42em}
+  .mapa,.mapa iframe{min-height:320px}
+  .barra{display:grid;grid-template-columns:1fr auto;gap:8px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;padding:8px;background:rgba(244,242,238,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--linha);border-radius:999px;box-shadow:0 12px 30px -16px rgba(43,41,37,.5)}
+  .barra .btn{min-height:50px;padding:0 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .selo .cortina{display:none}
+  .js .frase p.grande span{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Página de demonstração. Tipo: serviço (clínica de estética). Marca: ondas vetorizadas da placa da fachada + nome em Italiana (fonte próxima da placa). Cores: placa da fachada. Momento: frase da placa revelada palavra a palavra. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ondas" viewBox="55 50 832 226"><g transform="translate(0,336) scale(0.1,-0.1)" fill="currentColor"><path d="M1680 2769 c-127 -5 -200 -13 -265 -29 -60 -14 -143 -25 -250 -30 -98 -5 -177 -14 -205 -24 -25 -8 -87 -22 -138 -31 -168 -29 -234 -64 -197 -105 36 -39 109 -45 225 -17 58 14 134 29 170 32 36 4 160 23 275 43 210 36 210 36 825 36 597 1 618 0 730 -21 63 -13 178 -30 255 -38 164 -18 215 -27 353 -66 56 -15 139 -33 185 -39 45 -6 111 -20 147 -30 36 -11 101 -29 145 -40 82 -20 234 -67 385 -119 47 -17 124 -36 171 -45 47 -8 113 -26 145 -39 33 -14 97 -35 142 -47 46 -11 105 -29 132 -40 26 -10 86 -27 132 -36 46 -9 104 -25 130 -35 26 -10 94 -30 150 -44 57 -15 132 -35 168 -45 36 -10 117 -28 180 -39 63 -12 165 -33 225 -46 61 -13 184 -34 275 -46 91 -12 206 -28 255 -35 208 -32 1224 -35 1355 -5 25 6 113 18 195 26 83 9 195 25 250 36 55 10 112 19 126 19 14 0 63 11 110 25 46 14 113 30 149 35 36 6 78 13 93 16 33 7 97 60 97 79 0 50 -128 60 -237 20 -40 -16 -107 -30 -168 -36 -55 -5 -149 -21 -208 -35 -60 -14 -175 -31 -255 -39 -81 -8 -172 -19 -202 -24 -150 -26 -960 -31 -1185 -6 -71 7 -176 16 -233 20 -56 3 -137 15 -180 26 -42 11 -153 33 -247 49 -201 35 -246 46 -470 112 -93 28 -199 57 -235 65 -36 8 -92 23 -125 33 -33 11 -78 22 -100 25 -22 3 -89 21 -150 40 -60 18 -141 42 -180 53 -38 12 -97 30 -130 40 -84 27 -191 58 -322 91 -61 16 -141 41 -176 55 -35 14 -97 30 -138 37 -41 6 -82 15 -92 21 -16 8 -195 50 -465 108 -45 10 -139 23 -210 30 -70 6 -167 20 -217 31 -156 35 -719 48 -1195 28z"/><path d="M2475 2115 c-33 -7 -114 -14 -180 -14 -67 -1 -179 -10 -252 -21 -461 -70 -468 -71 -487 -103 -9 -14 -7 -21 8 -32 48 -36 111 -31 521 37 337 56 1116 47 1393 -16 59 -14 152 -30 207 -36 55 -6 141 -21 190 -34 50 -14 128 -32 175 -41 46 -10 109 -28 140 -42 30 -13 93 -31 138 -39 46 -8 105 -23 131 -33 25 -11 89 -28 142 -40 52 -11 135 -36 185 -55 49 -19 120 -42 157 -50 37 -9 81 -23 97 -31 16 -8 85 -26 153 -40 68 -13 145 -33 170 -44 64 -28 112 -40 202 -51 43 -5 101 -16 129 -24 235 -66 802 -113 1136 -95 102 6 228 12 280 14 52 2 111 8 130 14 55 18 209 41 268 41 29 0 97 11 150 24 53 14 139 32 190 40 110 17 142 34 142 75 0 47 -70 55 -181 22 -35 -11 -86 -22 -114 -26 -83 -10 -174 -26 -290 -52 -146 -32 -320 -43 -730 -43 -390 0 -523 9 -702 43 -70 14 -188 32 -261 41 -90 11 -151 24 -192 41 -33 14 -93 32 -133 40 -39 9 -108 27 -152 40 -44 14 -132 38 -195 53 -113 28 -498 138 -655 186 -44 14 -111 30 -149 36 -37 6 -96 22 -130 35 -77 30 -313 91 -386 100 -30 3 -100 15 -155 25 -55 10 -161 24 -235 30 -74 6 -160 15 -190 20 -100 17 -597 21 -665 5z"/><path d="M3035 1614 c-22 -2 -112 -13 -200 -24 -88 -10 -198 -21 -245 -24 -95 -6 -214 -36 -237 -59 -40 -39 50 -66 146 -43 60 14 248 38 531 68 278 28 929 -41 1151 -122 44 -17 121 -35 172 -41 70 -8 107 -19 157 -45 39 -20 117 -45 192 -63 69 -17 182 -47 250 -67 67 -20 166 -47 218 -59 52 -12 135 -34 184 -49 49 -14 136 -30 195 -36 58 -5 160 -18 226 -29 275 -47 662 -52 826 -11 41 11 133 26 205 34 71 8 145 20 164 25 19 6 58 11 86 11 73 0 114 16 114 45 0 33 -11 37 -93 37 -51 0 -86 -6 -118 -21 -32 -15 -84 -23 -185 -31 -76 -7 -202 -22 -279 -35 -148 -24 -271 -23 -508 4 -45 5 -120 13 -167 16 -191 14 -506 73 -615 115 -74 29 -234 70 -272 70 -23 0 -74 13 -115 29 -40 16 -101 34 -136 41 -34 6 -90 24 -124 40 -34 16 -82 32 -107 36 -66 9 -118 22 -186 49 -33 13 -103 29 -155 35 -52 7 -129 23 -170 37 -57 18 -112 26 -230 33 -85 6 -200 14 -255 20 -118 11 -363 20 -420 14z"/><path d="M3788 1095 c-2 -3 -137 -7 -299 -9 -295 -4 -391 -14 -418 -41 -24 -24 -5 -29 66 -17 111 19 325 32 538 32 215 0 276 -6 455 -45 63 -14 158 -29 211 -34 60 -6 112 -17 135 -29 22 -11 79 -29 128 -41 49 -12 101 -28 115 -35 67 -35 342 -115 426 -125 53 -6 116 -21 155 -37 86 -35 199 -41 625 -33 302 5 334 8 380 27 28 11 74 23 103 27 61 7 82 14 82 26 0 13 -143 11 -177 -2 -109 -42 -629 -57 -860 -24 -255 36 -628 133 -816 211 -63 27 -230 68 -317 79 -30 4 -98 18 -150 31 -120 30 -365 56 -382 39z"/></g></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.88.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.33.08-.17.04-.31-.02-.43l-.75-1.82c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.77 4.77 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.69c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.15-1.17-.06-.1-.23-.17-.47-.29Z"/></symbol>
+  <symbol id="estrela" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7Z"/></symbol>
+  <symbol id="fone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l1.5 4.5-2 1.2a11 11 0 0 0 6.8 6.8l1.2-2L20 16v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="pino" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<a class="salto" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="Paula Ceconi, início da página">
+      <svg class="ondas" viewBox="55 50 832 226" aria-hidden="true"><use href="#ondas"/></svg>
+      <span>Paula Ceconi</span>
+    </a>
+    <nav aria-label="Seções">
+      <ul class="menu">
+        <li><a class="link" href="#atendimento">Atendimento</a></li>
+        <li><a class="link" href="#avaliacoes">Avaliações</a></li>
+        <li><a class="link" href="#onde-fica">Onde fica</a></li>
+        <li><a class="link" href="#duvidas">Dúvidas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-cheio" href="https://wa.me/5512982469315?text=Ol%C3%A1%2C%20Paula!%20Vi%20a%20p%C3%A1gina%20do%20centro%20de%20est%C3%A9tica%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="wrap">
+      <div class="grade">
+        <div data-enter>
+          <span class="rotulo">Estética avançada · Vila Jaboticabeira, Taubaté</span>
+          <h1 id="titulo">Paula Ceconi <span class="l2">Centro de Estética Avançada</span></h1>
+          <p class="chamada">Atendimento atencioso, ambiente acolhedor.</p>
+          <p class="texto">Na Rua Irmã Maria Rita de Moura, 476, na Vila Jaboticabeira, em Taubaté. Um centro de estética avançada com atendimento humanizado, feito pela Paula. São 10 avaliações no Google, com média 5,0.</p>
+          <div class="acoes">
+            <a class="btn btn-cheio" href="https://wa.me/5512982469315?text=Ol%C3%A1%2C%20Paula!%20Vi%20a%20p%C3%A1gina%20do%20centro%20de%20est%C3%A9tica%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Marcar pelo WhatsApp</a>
+            <a class="btn btn-linha" href="#onde-fica"><svg aria-hidden="true"><use href="#pino"/></svg>Ver onde fica</a>
+          </div>
+        </div>
+        <div class="selo" aria-hidden="true">
+          <svg class="ondas" viewBox="55 50 832 226"><use href="#ondas"/></svg>
+          <div class="cortina"></div>
+          <div class="selo-nota">
+            <strong>5,0</strong>
+            <div>
+              <div class="estrelas"><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg><svg><use href="#estrela"/></svg></div>
+              <small>média de 10 avaliações<br>no Google</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ul class="fatos">
+        <li><b>Nota 5,0 no Google</b>Média de 10 avaliações na ficha</li>
+        <li><b>Estética humanizada</b>Como diz a placa na fachada</li>
+        <li><b>Vila Jaboticabeira, Taubaté</b>Rua Irmã Maria Rita de Moura, 476</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap grade">
+      <div>
+        <span class="rotulo">O centro</span>
+        <h2 id="t-sobre" style="margin-top:18px">Uma casa na Vila Jaboticabeira dedicada à estética</h2>
+      </div>
+      <div class="paras">
+        <p>O centro fica numa casa branca da Rua Irmã Maria Rita de Moura, na Vila Jaboticabeira, em Taubaté. Quem atende é a Paula, que dá nome ao lugar.</p>
+        <p>É um centro de estética avançada. Nas avaliações do Google, as clientes falam de uma profissional atenciosa e cuidadosa, que explica cada etapa, e de um ambiente agradável, organizado e acolhedor. Também citam pacotes completos de procedimentos.</p>
+        <p>Para saber quais procedimentos e pacotes estão disponíveis ou marcar um horário, é só chamar no WhatsApp ou ligar no <a class="link" href="tel:+5512982002666">(12) 98200-2666</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cuidado" id="atendimento" aria-labelledby="t-atendimento">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <span class="rotulo">Atendimento</span>
+          <h2 id="t-atendimento">O que você encontra na Paula Ceconi</h2>
+        </div>
+        <p>Três coisas que aparecem nas avaliações de quem já foi atendida, contadas do jeito que elas contam.</p>
+      </div>
+      <div class="cartoes">
+        <article class="cartao">
+          <span class="num">01</span>
+          <h3>Cada etapa explicada</h3>
+          <p>A Paula explica tudo com calma e acompanha o seu tratamento com atenção e cuidado.</p>
+        </article>
+        <article class="cartao">
+          <span class="num">02</span>
+          <h3>Ambiente acolhedor</h3>
+          <p>Quem já foi atendida descreve o espaço como agradável, organizado e acolhedor.</p>
+        </article>
+        <article class="cartao">
+          <span class="num">03</span>
+          <h3>Pacotes completos</h3>
+          <p>Há pacotes que reúnem procedimentos. Pergunte pelo WhatsApp quais estão disponíveis agora.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="frase" aria-label="Frase da fachada">
+    <div class="wrap">
+      <svg class="ondas" viewBox="55 50 832 226" aria-hidden="true"><use href="#ondas"/></svg>
+      <p class="grande" id="frase"><span style="--i:0">Estética</span> <span style="--i:1">humanizada</span> <span style="--i:2">de</span> <span style="--i:3">alta</span> <span style="--i:4">performance.</span></p>
+      <p class="origem">Escrito na placa da fachada, na Rua Irmã Maria Rita de Moura.</p>
+    </div>
+  </section>
+
+  <section class="avaliacoes" id="avaliacoes" aria-labelledby="t-aval">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <span class="rotulo">Avaliações no Google</span>
+          <h2 id="t-aval">Nota 5,0 em 10 avaliações</h2>
+        </div>
+        <p>Trechos de avaliações públicas da ficha do Google, com o nome de quem escreveu. <a class="link" href="https://www.google.com/maps/place/Estetica+Paula+Ceconi/data=!4m7!3m6!1s0x94ccf9a8ba41fd05:0x96a34fd083b647d9!8m2!3d-23.0418011!4d-45.5771924!16s%2Fg%2F11x8gsdy23!19sChIJBf1Buqj5zJQR2Ue2g9BPo5Y?hl=pt-BR" target="_blank" rel="noopener">Ler todas no Google</a></p>
+      </div>
+      <figure class="citacao" style="margin:0">
+        <span class="aspas" aria-hidden="true">"</span>
+        <div>
+          <blockquote><p>A Paula é extremamente atenciosa, cuidadosa e transmite muita segurança durante todo o atendimento. O ambiente é agradável, organizado e acolhedor.</p></blockquote>
+          <figcaption class="autor"><span class="estrelas" aria-label="5 estrelas"><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg></span><b>Dra. Bianca Makiya</b></figcaption>
+        </div>
+      </figure>
+      <figure class="outra" style="margin:0">
+        <figcaption class="autor" style="margin-top:4px"><span class="estrelas" aria-label="5 estrelas"><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg><svg aria-hidden="true"><use href="#estrela"/></svg></span><b>Josilene Maria</b></figcaption>
+        <blockquote>
+          <p>"Uma clínica completa, com ótimas opções de procedimentos e um atendimento de qualidade. Tratamento de forma humanizada, nos dias atuais, faz toda a diferença.</p>
+          <p>Faço meu tratamento com a Paula e estou super satisfeita com os resultados. Sem contar que sempre tem oportunidades incríveis com pacotes completos dos quais todas amamos."</p>
+        </blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <section class="onde" id="onde-fica" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <span class="rotulo">Onde fica</span>
+          <h2 id="t-onde">Na Vila Jaboticabeira, em Taubaté</h2>
+        </div>
+        <p>Procure a casa branca com portão branco e a placa clara com o nome Paula Ceconi.</p>
+      </div>
+      <div class="grade">
+        <div>
+          <div class="moldura"><div class="foto"><img src="/paula-ceconi-centro-estetica-taubate/assets/fachada.jpg" width="739" height="304" alt="Fachada do centro: casa branca com portão e grade brancos, palmeira na frente e placa clara com o nome Paula Ceconi" loading="lazy" decoding="async"></div></div>
+          <dl class="dados">
+            <div><dt>Endereço</dt><dd>R. Irmã Maria Rita de Moura, 476<br>Vila Jaboticabeira, Taubaté - SP, 12031-140</dd></div>
+            <div><dt>Telefone</dt><dd><a class="link" href="tel:+5512982002666">(12) 98200-2666</a></dd></div>
+          </dl>
+          <div class="acoes">
+            <a class="btn btn-cheio" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Irm%C3%A3%20Maria%20Rita%20de%20Moura%2C%20476%20-%20Vila%20Jaboticabeira%2C%20Taubat%C3%A9%20-%20SP%2C%2012031-140" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pino"/></svg>Como chegar</a>
+          </div>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa: R. Irmã Maria Rita de Moura, 476, Vila Jaboticabeira, Taubaté" src="https://www.google.com/maps?q=R.%20Irm%C3%A3%20Maria%20Rita%20de%20Moura%2C%20476%20-%20Vila%20Jaboticabeira%2C%20Taubat%C3%A9%20-%20SP%2C%2012031-140&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap grade">
+      <div>
+        <span class="rotulo">Dúvidas</span>
+        <h2 id="t-duvidas" style="margin-top:18px">Antes de marcar seu horário</h2>
+      </div>
+      <div>
+        <details open>
+          <summary>Onde fica?<span class="mais" aria-hidden="true"></span></summary>
+          <p>Na R. Irmã Maria Rita de Moura, 476, Vila Jaboticabeira, Taubaté - SP, CEP 12031-140.</p>
+        </details>
+        <details>
+          <summary>Como reconheço a fachada?<span class="mais" aria-hidden="true"></span></summary>
+          <p>É uma casa branca, com grade e portão brancos e uma palmeira na frente. A placa clara em cima traz o nome Paula Ceconi.</p>
+        </details>
+        <details>
+          <summary>Como marco um horário?<span class="mais" aria-hidden="true"></span></summary>
+          <p>Pelo WhatsApp, no botão desta página, ou pelo telefone (12) 98200-2666. Aproveite para perguntar quais procedimentos e pacotes estão disponíveis.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="t-fecho">
+    <div class="wrap">
+      <span class="rotulo" style="color:var(--na-escura-2)">Paula Ceconi · Taubaté</span>
+      <h2 id="t-fecho" style="margin-top:18px">Seu horário começa com uma mensagem</h2>
+      <p>Conte o que você procura e pergunte pelos procedimentos e pacotes disponíveis.</p>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://wa.me/5512982469315?text=Ol%C3%A1%2C%20Paula!%20Vi%20a%20p%C3%A1gina%20do%20centro%20de%20est%C3%A9tica%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn-linha" href="tel:+5512982002666"><svg aria-hidden="true"><use href="#fone"/></svg>Ligar agora</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="linha1">
+      <a class="marca" href="#conteudo" aria-label="Paula Ceconi, voltar ao início">
+        <svg class="ondas" viewBox="55 50 832 226" aria-hidden="true"><use href="#ondas"/></svg>
+        <span>Paula Ceconi</span>
+      </a>
+      <address>R. Irmã Maria Rita de Moura, 476, Vila Jaboticabeira, Taubaté - SP<br><a class="link" href="tel:+5512982002666">(12) 98200-2666</a></address>
+    </div>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<div class="barra" role="region" aria-label="Contato rápido">
+  <a class="btn btn-cheio" href="https://wa.me/5512982469315?text=Ol%C3%A1%2C%20Paula!%20Vi%20a%20p%C3%A1gina%20do%20centro%20de%20est%C3%A9tica%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp</a>
+  <a class="btn btn-linha" href="tel:+5512982002666" aria-label="Ligar para (12) 98200-2666"><svg aria-hidden="true"><use href="#fone"/></svg>Ligar</a>
+</div>
+
+<script>
+(function(){
+  var topo=document.getElementById('topo');
+  var marcar=function(){topo.classList.toggle('rolou',window.scrollY>40)};
+  marcar();window.addEventListener('scroll',marcar,{passive:true});
+  var frase=document.querySelector('.frase');
+  if(!('IntersectionObserver' in window)){frase.classList.add('vista');return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){frase.classList.add('vista');io.disconnect()}})},{threshold:.35});
+  io.observe(frase);
+})();
+</script>
+</body>
+</html>
