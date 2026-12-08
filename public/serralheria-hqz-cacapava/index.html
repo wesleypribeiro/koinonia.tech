@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Serralheria HQZ | Portões, grades e soldas em Caçapava</title>
+<meta name="description" content="Serralheria em Caçapava Velha, Caçapava: soldas em geral, portões, grades, automação de portões, reparos e criações em ferro. Nota 5,0 no Google.">
+<meta name="theme-color" content="#0B1B2E">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Serralheria HQZ | Caçapava">
+<meta property="og:description" content="Soldas em geral, portões, grades, reparos e criações em ferro. Nota 5,0 em 35 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/serralheria-hqz-cacapava/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1B2E'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='22' fill='%23F2F5F8'%3EHQZ%3C/text%3E%3Crect x='12' y='45' width='40' height='4' rx='2' fill='%23EE9257'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Serralheria HQZ",
+  "image": "assets/mesa-com-bancos.jpg",
+  "telephone": "+55 12 98855-4455",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Josefa Thereza da Cunha Lopes",
+    "addressLocality": "Caçapava",
+    "addressRegion": "SP",
+    "postalCode": "12283-565",
+    "addressCountry": "BR"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": -23.1158488, "longitude": -45.6470454},
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "35"}
+}
+</script>
+<style>
+/* Sistema de cor tirado da arte de perfil do WhatsApp da HQZ:
+   azul-marinho do fundo (#0D2E4F), azul royal (#3058D1) e o laranja do telefone (#E8915A). */
+:root{
+  --fundo:#0B1B2E;        /* marinho da arte, um passo mais escuro */
+  --placa:#0F2440;
+  --placa-2:#14304F;
+  --royal:#2B4FBF;        /* azul royal da arte, ajustado para texto branco AA */
+  --aco:#F2F5F8;          /* texto principal */
+  --cinza:#A3B4C7;        /* texto de apoio, 7,9:1 sobre o fundo */
+  --faisca:#EE9257;       /* laranja do telefone na arte */
+  --faisca-2:#F6AE7E;
+  --linha:rgba(242,245,248,.1);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Martian Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --wrap:min(1200px, 100% - 2*clamp(20px,5vw,56px));
+  --raio:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:dark}
+[id]{scroll-margin-top:88px}
+.horas,.prova strong{font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--fundo);color:var(--aco);font-family:var(--sans);font-size:17px;line-height:1.62;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,62px);font-variation-settings:"wdth" 118}
+h3{font-size:20px;font-weight:700;font-variation-settings:"wdth" 108;line-height:1.2}
+p{margin:0;text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.rotulo{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faisca)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--faisca);outline-offset:3px;border-radius:4px}
+.pular{position:fixed;left:16px;top:-60px;z-index:100;background:var(--faisca);color:var(--fundo);padding:10px 16px;border-radius:var(--raio);font-weight:700;text-decoration:none;transition:top .2s}
+.pular:focus{top:16px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--raio);font:700 16px/1 var(--sans);font-variation-settings:"wdth" 108;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .35s var(--mola),background-color .25s,border-color .25s,color .25s;touch-action:manipulation}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-faisca{background:var(--faisca);color:#0B1B2E}
+.btn-faisca:hover{background:var(--faisca-2)}
+.btn-linha{border-color:rgba(242,245,248,.38);color:var(--aco)}
+.btn-linha:hover{border-color:var(--aco);background:rgba(242,245,248,.06)}
+
+/* Topo */
+.topo{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .3s,border-color .3s;border-bottom:1px solid transparent}
+.topo.rolou{background:rgba(11,27,46,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.marca{display:inline-flex;flex-direction:column;text-decoration:none;line-height:1}
+.marca small{font-family:var(--mono);font-size:9.5px;letter-spacing:.32em;color:var(--cinza);margin-bottom:5px}
+.marca b{font-size:26px;font-weight:900;font-variation-settings:"wdth" 125;letter-spacing:.02em;position:relative;padding-bottom:6px}
+.marca b::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--faisca) 70%,var(--faisca-2))}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a:not(.btn){font-size:15px;font-weight:500;text-decoration:none;color:var(--cinza);background:linear-gradient(var(--faisca),var(--faisca)) 0 100%/0 1.5px no-repeat;padding:6px 0;transition:color .2s,background-size .35s var(--mola)}
+.menu a:not(.btn):hover{color:var(--aco);background-size:100% 1.5px}
+.menu .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (max-width:860px){.menu a:not(.btn){display:none}}
+
+/* Abertura */
+.abertura{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+.abertura .foto{position:absolute;inset:0;z-index:-2}
+.abertura .foto img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.abertura::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(11,27,46,.94) 0%,rgba(11,27,46,.78) 38%,rgba(11,27,46,.25) 75%,rgba(11,27,46,.15) 100%),
+  linear-gradient(0deg,rgba(11,27,46,1) 0%,rgba(11,27,46,0) 45%)}
+.abertura .wrap{padding:140px 0 clamp(56px,9vh,96px)}
+.abertura .rotulo{display:block;margin-bottom:22px}
+.abertura h1{font-size:clamp(50px,9.6vw,150px);font-weight:900;font-variation-settings:"wdth" 125;letter-spacing:-.015em;line-height:.9;max-width:12ch}
+.abertura h1 span{display:block}
+.cordao{display:block;width:min(560px,78%);height:14px;margin:26px 0 30px;overflow:visible}
+.cordao path{fill:none;stroke:var(--faisca);stroke-width:4;stroke-linecap:round;stroke-dasharray:620;stroke-dashoffset:620;animation:solda 1.6s .55s var(--mola) forwards}
+.cordao circle{fill:#FFE3CC;filter:drop-shadow(0 0 6px #EE9257) drop-shadow(0 0 14px #EE9257);opacity:0;offset-path:path("M2 7 C 60 2, 120 12, 180 7 S 300 2, 360 7 S 480 12, 556 7");animation:ponta 1.6s .55s var(--mola) forwards}
+@keyframes solda{to{stroke-dashoffset:0}}
+@keyframes ponta{0%{opacity:1;offset-distance:0%}85%{opacity:1}100%{opacity:0;offset-distance:100%}}
+.chamada{font-size:clamp(22px,2.3vw,30px);font-weight:600;font-variation-settings:"wdth" 104;line-height:1.2;max-width:22ch;margin-bottom:14px}
+.abertura p.apoio{color:var(--cinza);max-width:52ch;margin-bottom:32px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+[data-entra]{opacity:0;transform:translateY(18px);animation:entra .9s var(--mola) forwards}
+[data-entra="2"]{animation-delay:.12s}[data-entra="3"]{animation-delay:.24s}[data-entra="4"]{animation-delay:.36s}[data-entra="5"]{animation-delay:.48s}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* Faixa de prova */
+.prova{border-block:1px solid var(--linha);background:var(--placa)}
+.prova ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
+.prova li{padding:28px 0 28px 28px;border-left:1px solid var(--linha);display:flex;flex-direction:column;gap:4px}
+.prova li:first-child{border-left:0;padding-left:0}
+.prova strong{font-size:clamp(22px,2.2vw,28px);font-weight:800;font-variation-settings:"wdth" 115;line-height:1.1;display:flex;align-items:center;gap:10px}
+.prova strong svg{width:22px;height:22px;color:var(--faisca)}
+.prova span{font-size:14px;color:var(--cinza)}
+@media (max-width:760px){.prova ul{grid-template-columns:1fr}.prova li{border-left:0;border-top:1px solid var(--linha);padding:20px 0}.prova li:first-child{border-top:0}}
+
+/* Seções */
+.secao{padding:clamp(88px,12vw,150px) 0}
+.cab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(44px,6vw,72px)}
+.cab .rotulo{display:block;margin-bottom:18px}
+.cab p{color:var(--cinza);max-width:46ch}
+@media (max-width:860px){.cab{grid-template-columns:1fr;gap:20px}}
+
+/* Serviços */
+.servicos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linha)}
+.servicos li{padding:32px 32px 36px 0;border-bottom:1px solid var(--linha);display:grid;grid-template-rows:auto auto 1fr;gap:12px}
+.servicos li:not(:nth-child(3n+1)){padding-left:32px;border-left:1px solid var(--linha)}
+.servicos svg{width:30px;height:30px;color:var(--faisca);stroke-width:1.5;margin-bottom:6px;transition:transform .45s var(--mola)}
+.servicos li:hover svg{transform:translateY(-3px)}
+.servicos p{color:var(--cinza);font-size:16px}
+@media (max-width:960px){.servicos{grid-template-columns:repeat(2,1fr)}.servicos li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.servicos li:nth-child(even){padding-left:28px;border-left:1px solid var(--linha)}}
+@media (max-width:600px){.servicos{grid-template-columns:1fr}.servicos li:nth-child(even){padding-left:0;border-left:0}.servicos li{padding:26px 0}}
+
+/* Sobre */
+.sobre{background:var(--placa)}
+.sobre .grade{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px)}
+.sobre .rotulo{display:block;margin-bottom:18px}
+.sobre .texto{display:grid;gap:22px;font-size:clamp(17px,1.5vw,19px);color:var(--cinza)}
+.sobre .texto p:first-child{color:var(--aco);font-size:clamp(21px,2vw,25px);line-height:1.4;font-weight:500}
+.sobre .texto a{color:var(--faisca);font-weight:700;text-underline-offset:4px}
+.sobre .texto a:hover{color:var(--faisca-2)}
+@media (max-width:860px){.sobre .grade{grid-template-columns:1fr;gap:24px}}
+
+/* Faixa azul com citação */
+.faixa{background:var(--royal);color:#fff;padding:clamp(80px,11vw,140px) 0}
+.faixa blockquote{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.faixa .aspas{font-size:clamp(90px,12vw,170px);font-weight:900;line-height:.7;color:var(--faisca);font-variation-settings:"wdth" 125}
+.faixa p{font-size:clamp(28px,4vw,54px);font-weight:700;font-variation-settings:"wdth" 112;line-height:1.1;letter-spacing:-.01em;max-width:24ch}
+.faixa footer{margin-top:28px;font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.86)}
+
+/* Trabalhos */
+.trabalhos .mosaico{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:1fr 1fr;gap:16px;height:clamp(560px,62vw,760px)}
+.trabalhos figure{margin:0;position:relative;overflow:hidden;border-radius:var(--raio);background:var(--placa-2)}
+.trabalhos figure:first-child{grid-row:1 / span 2}
+.trabalhos img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--mola)}
+.trabalhos figure:hover img{transform:scale(1.03)}
+.trabalhos figcaption{position:absolute;left:12px;bottom:12px;background:rgba(11,27,46,.86);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;padding:8px 12px;border-radius:4px}
+/* Momento: a foto do portão "revela" como uma chapa sendo cortada, uma vez, quando entra na tela */
+.js .revela img{clip-path:inset(0 0 100% 0);transform:scale(1.08);transition:clip-path 1.3s var(--mola),transform 1.6s var(--mola)}
+.js .revela.visto img{clip-path:inset(0 0 0 0);transform:none}
+.js .revela.visto:hover img{transform:scale(1.03)}
+@media (max-width:760px){.trabalhos .mosaico{grid-template-columns:1fr;grid-template-rows:auto;height:auto}.trabalhos figure:first-child{grid-row:auto}.trabalhos figure{aspect-ratio:4/3}.trabalhos figure:first-child{aspect-ratio:1/1}}
+
+/* Avaliações */
+.avaliacoes{background:var(--placa)}
+.cartoes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cartao{margin:0;background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);padding:30px;display:flex;flex-direction:column;gap:20px;transition:transform .4s var(--mola),border-color .3s}
+.cartao:hover{transform:translateY(-2px);border-color:rgba(238,146,87,.4)}
+.estrelas{display:flex;gap:3px;color:var(--faisca)}
+.estrelas svg{width:16px;height:16px}
+.cartao blockquote{margin:0;font-size:17px;line-height:1.6;flex:1}
+.cartao figcaption{font-weight:700;font-variation-settings:"wdth" 108;font-size:15px}
+.cartao figcaption span{display:block;font-weight:400;color:var(--cinza);font-size:13px;margin-top:2px}
+.ver-mais{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;color:var(--cinza)}
+@media (max-width:960px){.cartoes{grid-template-columns:1fr}}
+
+/* Onde fica */
+.lugar{font-size:clamp(46px,10.5vw,168px);font-weight:900;font-variation-settings:"wdth" 125;line-height:.88;letter-spacing:-.02em;margin:0 0 clamp(40px,6vw,72px);color:transparent;-webkit-text-stroke:1.5px rgba(242,245,248,.55)}
+.lugar em{font-style:normal;color:var(--aco);-webkit-text-stroke:0}
+.local{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:stretch}
+.local .info{display:grid;gap:32px;align-content:start}
+.local dl{margin:0;display:grid;gap:28px}
+.local dt{margin-bottom:8px}
+.local dd{margin:0}
+.horas{list-style:none;padding:0;margin:0;font-size:16px}
+.horas li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--linha)}
+.horas li span:last-child{font-family:var(--mono);font-size:14px;color:var(--cinza)}
+.horas li.fechado span:last-child{color:var(--cinza);opacity:.8}
+.mapa{border-radius:var(--raio);overflow:hidden;min-height:420px;background:var(--placa-2);border:1px solid var(--linha)}
+.mapa iframe{display:block;width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.3) contrast(1.05)}
+@media (max-width:860px){.local{grid-template-columns:1fr}}
+
+/* Dúvidas */
+.duvidas{background:var(--placa)}
+.lista-duvidas{border-top:1px solid var(--linha)}
+.lista-duvidas details{border-bottom:1px solid var(--linha)}
+.lista-duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font-size:clamp(20px,2vw,26px);font-weight:700;font-variation-settings:"wdth" 112;line-height:1.2}
+.lista-duvidas summary::-webkit-details-marker{display:none}
+.lista-duvidas summary:hover{color:var(--faisca-2)}
+.lista-duvidas summary svg{width:22px;height:22px;flex:none;color:var(--faisca);transition:transform .4s var(--mola)}
+.lista-duvidas details[open] summary svg{transform:rotate(45deg)}
+.lista-duvidas details p{padding:0 0 28px;color:var(--cinza);max-width:62ch}
+.lista-duvidas details p a{color:var(--faisca);text-underline-offset:4px}
+
+/* Fecho */
+.fecho{padding:clamp(96px,13vw,170px) 0;text-align:left}
+.fecho h2{font-size:clamp(40px,6.6vw,100px);font-variation-settings:"wdth" 125;font-weight:900;line-height:.94;max-width:14ch;margin-bottom:28px}
+.fecho h2 em{font-style:normal;color:var(--faisca)}
+.fecho p{color:var(--cinza);max-width:48ch;margin-bottom:34px}
+
+/* Rodapé */
+.rodape{border-top:1px solid var(--linha);padding:48px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px;color:var(--cinza)}
+.rodape .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:24px 48px;align-items:start}
+.rodape address{font-style:normal;line-height:1.7}
+.rodape a{text-underline-offset:3px}
+.rodape .aviso{grid-column:1 / -1;padding-top:24px;border-top:1px solid var(--linha);font-size:13px}
+@media (max-width:760px){.rodape .wrap{grid-template-columns:1fr}.rodape{padding-bottom:110px}}
+
+/* Barra fixa no celular */
+.barra{display:none}
+@media (max-width:760px){
+  .barra{display:grid;grid-template-columns:1fr auto;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,27,46,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--linha)}
+  .barra .btn{min-height:50px}
+  .barra .btn-linha{padding:0 18px}
+  .menu .btn{display:none}
+  .acoes .btn{flex:1 1 100%}
+  .abertura .foto img{object-position:70% 50%}
+  .abertura h1{font-size:clamp(38px,12vw,60px);font-variation-settings:"wdth" 100}
+  .abertura::before{background:linear-gradient(0deg,rgba(11,27,46,1) 0%,rgba(11,27,46,.9) 45%,rgba(11,27,46,.35) 100%)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .cordao path{stroke-dashoffset:0}
+  .cordao circle{display:none}
+  [data-entra]{opacity:1;transform:none}
+  .js .revela img{clip-path:none;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="Serralheria HQZ, início">
+      <small aria-hidden="true">SERRALHERIA</small>
+      <b aria-hidden="true">HQZ</b>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#onde-fica">Onde fica</a>
+      <a class="btn btn-faisca" href="https://wa.me/5512988554455?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Serralheria%20HQZ%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        Pedir orçamento
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="foto">
+      <img src="/serralheria-hqz-cacapava/assets/mesa-com-bancos.jpg" width="1079" height="772" alt="Mesa comprida com tampo de madeira e estrutura de metalon preto, com dois bancos encaixados embaixo, no chão da oficina" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <span class="rotulo" data-entra="1">Serralheria · Caçapava Velha, Caçapava</span>
+      <h1 id="titulo" data-entra="2"><span>Serralheria</span> <span>HQZ</span></h1>
+      <svg class="cordao" viewBox="0 0 560 14" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2 7 C 60 2, 120 12, 180 7 S 300 2, 360 7 S 480 12, 556 7"/>
+        <circle r="5"/>
+      </svg>
+      <p class="chamada" data-entra="3">Portão, grade e solda com cuidado em cada detalhe.</p>
+      <p class="apoio" data-entra="4">Na Rua Josefa Thereza da Cunha Lopes, em Caçapava Velha, a HQZ faz soldas em geral, portões, grades, reparos e criações em ferro. São 35 avaliações no Google, com média 5,0.</p>
+      <div class="acoes" data-entra="5">
+        <a class="btn btn-faisca" href="https://wa.me/5512988554455?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Serralheria%20HQZ%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          Pedir orçamento no WhatsApp
+        </a>
+        <a class="btn btn-linha" href="tel:+5512988554455">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Ligar (12) 98855-4455
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="prova" aria-label="Resumo">
+    <ul class="wrap">
+      <li>
+        <strong>5,0 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></strong>
+        <span>Média de 35 avaliações no Google</span>
+      </li>
+      <li>
+        <strong>8h às 17h</strong>
+        <span>De segunda a sábado</span>
+      </li>
+      <li>
+        <strong>Caçapava Velha</strong>
+        <span>R. Josefa Thereza da Cunha Lopes, Caçapava</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="secao" id="servicos" aria-labelledby="t-servicos">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Serviços</span>
+          <h2 id="t-servicos">Do portão novo ao reparo da grade.</h2>
+        </div>
+        <p>Soldas em geral, portões, grades, reparos, criações em ferro e automação de portões, com atendimento em Caçapava.</p>
+      </div>
+      <ul class="servicos">
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 26h24M8 26V10m16 16V10M5 10h22M8 18h16"/><path d="M14 14l1.5-2 1.5 2M15.5 12v-6"/></svg>
+          <h3>Soldas em geral</h3>
+          <p>Solda em peças e estruturas de ferro, no conserto ou na peça nova.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="24" height="21" rx="1"/><path d="M16 6v21M8 6v21M12 6v21M20 6v21M24 6v21"/></svg>
+          <h3>Portões</h3>
+          <p>Portão novo de ferro e chapa, e reforma do portão que já está na sua casa.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h24M4 24h24M8 8v16M13 8v16M18 8v16M23 8v16"/><path d="M8 4l0 4M13 4v4M18 4v4M23 4v4"/></svg>
+          <h3>Grades</h3>
+          <p>Grade para a frente da casa e outros vãos, feita na medida.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="18" height="15" rx="1"/><path d="M3 18h18M9 12v15M15 12v15"/><path d="M24 9a6 6 0 0 1 0 8M27 6a10 10 0 0 1 0 14"/></svg>
+          <h3>Automação de portões</h3>
+          <p>Automação para o seu portão abrir e fechar sem esforço.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5a6 6 0 0 0-7.6 7.6L4.5 19.5a2.1 2.1 0 0 0 3 3l6.9-6.9A6 6 0 0 0 22 8l-3.5 3.5-2.5-.5-.5-2.5z"/></svg>
+          <h3>Reparos</h3>
+          <p>Conserto do que soltou, entortou ou enferrujou, com troca das peças que precisarem.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h24v3H4zM7 15v12M25 15v12M7 22h18"/></svg>
+          <h3>Criações em ferro</h3>
+          <p>Mesas, bancos, prateleiras e peças de parede com estrutura de metal.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap grade">
+      <div>
+        <span class="rotulo">Sobre a HQZ</span>
+        <h2 id="t-sobre">Serralheiro de Caçapava Velha, atendendo de segunda a sábado.</h2>
+      </div>
+      <div class="texto">
+        <p>A HQZ fica na Rua Josefa Thereza da Cunha Lopes, em Caçapava Velha, Caçapava. O atendimento é de segunda a sábado, das 8h às 17h, por ligação ou WhatsApp.</p>
+        <p>O trabalho vai da solda e do reparo ao portão e à grade novos, passando por mesas e prateleiras de ferro. Nas avaliações, os clientes falam do cuidado com cada detalhe, do serviço limpo e organizado e do Marcos, o serralheiro que atende.</p>
+        <p>Precisa de um orçamento? É só chamar no WhatsApp ou ligar para o <a href="tel:+5512988554455">+55 12 98855-4455</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" aria-label="Avaliação em destaque">
+    <div class="wrap">
+      <blockquote>
+        <span class="aspas" aria-hidden="true">"</span>
+        <div>
+          <p>Trabalho limpo e organizado. Atendimento com rapidez e qualidade.</p>
+          <footer>Fabiola Alves Siqueira · avaliação 5 estrelas no Google</footer>
+        </div>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="secao trabalhos" id="trabalhos" aria-labelledby="t-trabalhos">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Trabalhos</span>
+          <h2 id="t-trabalhos">Feito pela HQZ.</h2>
+        </div>
+        <p>Portão reformado, grades na frente de casa e móveis com estrutura de metal.</p>
+      </div>
+      <div class="mosaico">
+        <figure class="revela">
+          <img src="/serralheria-hqz-cacapava/assets/portao-branco.jpg" width="1030" height="985" loading="lazy" alt="Portão de duas folhas pintado de branco, com barras diagonais em cima, chapa no meio e grade embaixo">
+          <figcaption>Portão de duas folhas</figcaption>
+        </figure>
+        <figure>
+          <img src="/serralheria-hqz-cacapava/assets/grades-fachada.jpg" width="1400" height="1050" loading="lazy" alt="Fachada de casa com portões e grades de ferro na cor cinza ao longo da calçada">
+          <figcaption>Portões e grades na frente de casa</figcaption>
+        </figure>
+        <figure>
+          <img src="/serralheria-hqz-cacapava/assets/mesas-de-centro.jpg" width="1079" height="655" loading="lazy" alt="Mesa de centro e mesa lateral com estrutura de metal preto e tampo de vidro fumê">
+          <figcaption>Mesas de centro em metal e vidro</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao avaliacoes" id="avaliacoes" aria-labelledby="t-avaliacoes">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Avaliações</span>
+          <h2 id="t-avaliacoes">Nota 5,0 em 35 avaliações.</h2>
+        </div>
+        <p>Algumas das avaliações deixadas na ficha da HQZ no Google.</p>
+      </div>
+      <div class="cartoes">
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></div>
+          <blockquote>O trabalho do serralheiro Marcos foi excepcional! Ficou focado em cada detalhe, realizou o serviço com qualidade perfeita. Foi muito atencioso e ainda repôs as peças necessárias. Sem dúvida, recomendo!</blockquote>
+          <figcaption>Maria Ferreira <span>Avaliação no Google</span></figcaption>
+        </figure>
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></div>
+          <blockquote>Super recomendo, ótimo profissional, trabalho com qualidade e precisão. Muito bom o trabalho e super organizado, muito educado e atencioso. Muito obrigada.</blockquote>
+          <figcaption>Elizabeth Santos <span>Avaliação no Google</span></figcaption>
+        </figure>
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg></div>
+          <blockquote>Ótimo serviço executado com precisão e profissionalismo, sempre que precisar farei contato com vocês, indico a todos que necessitam de trabalhos de serralheria, continue assim, sucesso sempre.</blockquote>
+          <figcaption>Rubens Ferreira <span>Avaliação no Google</span></figcaption>
+        </figure>
+      </div>
+      <div class="ver-mais">
+        <span>Todas as avaliações estão na ficha do Google.</span>
+        <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=SERRALHERIA%20HQZ&amp;query_place_id=ChIJ4ZERUeZVzJQRiyzOQqaVp-E" target="_blank" rel="noopener">Ver no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="onde-fica" aria-labelledby="t-onde">
+    <div class="wrap">
+      <span class="rotulo">Onde fica</span>
+      <h2 id="t-onde" class="sr">Onde fica a Serralheria HQZ</h2>
+      <p class="lugar" aria-hidden="true"><em>Caçapava</em> Velha</p>
+      <div class="local">
+        <div class="info">
+        <dl>
+          <div>
+            <dt class="rotulo">Endereço</dt>
+            <dd>R. Josefa Thereza da Cunha Lopes<br>Caçapava Velha, Caçapava - SP<br>CEP 12283-565</dd>
+          </div>
+          <div>
+            <dt class="rotulo">Horário</dt>
+            <dd>
+              <ul class="horas">
+                <li><span>Segunda a sexta</span><span>08:00 às 17:00</span></li>
+                <li><span>Sábado</span><span>08:00 às 17:00</span></li>
+                <li class="fechado"><span>Domingo</span><span>Fechado</span></li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+          <div class="acoes">
+            <a class="btn btn-faisca" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.1158488,-45.6470454" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Como chegar
+            </a>
+          </div>
+        </div>
+        <div class="mapa">
+          <iframe src="https://www.google.com/maps?q=-23.1158488,-45.6470454&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da Serralheria HQZ em Caçapava Velha, Caçapava"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Dúvidas</span>
+          <h2 id="t-duvidas">Antes de chamar.</h2>
+        </div>
+      </div>
+      <div class="lista-duvidas">
+        <details open>
+          <summary>Onde fica? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Na R. Josefa Thereza da Cunha Lopes, em Caçapava Velha, Caçapava - SP, CEP 12283-565.</p>
+        </details>
+        <details>
+          <summary>Qual o horário de atendimento? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>De segunda a sábado, das 8h às 17h. Domingo fechado.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Por ligação ou pelo WhatsApp, no mesmo número: <a href="tel:+5512988554455">(12) 98855-4455</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="t-fecho">
+    <div class="wrap">
+      <h2 id="t-fecho">Tem um portão ou grade <em>para resolver?</em></h2>
+      <p>Mande uma mensagem para a HQZ contando o que precisa. O número é (12) 98855-4455.</p>
+      <div class="acoes">
+        <a class="btn btn-faisca" href="https://wa.me/5512988554455?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Serralheria%20HQZ%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="Serralheria HQZ, voltar ao início">
+      <small aria-hidden="true">SERRALHERIA</small>
+      <b aria-hidden="true">HQZ</b>
+    </a>
+    <address>
+      R. Josefa Thereza da Cunha Lopes, Caçapava Velha<br>
+      Caçapava - SP, 12283-565<br>
+      <a href="tel:+5512988554455">+55 12 98855-4455</a>
+    </address>
+    <p>Segunda a sábado, 8h às 17h<br>Domingo fechado</p>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contato rápido">
+  <a class="btn btn-faisca" href="https://wa.me/5512988554455?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Serralheria%20HQZ%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+    Pedir orçamento
+  </a>
+  <a class="btn btn-linha" href="tel:+5512988554455" aria-label="Ligar para (12) 98855-4455">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+    Ligar
+  </a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var topo=document.getElementById('topo');
+  var marcar=function(){topo.classList.toggle('rolou',window.scrollY>40)};
+  marcar(); window.addEventListener('scroll',marcar,{passive:true});
+  var alvos=document.querySelectorAll('.revela');
+  if(!('IntersectionObserver' in window)){alvos.forEach(function(e){e.classList.add('visto')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}})},{threshold:.25});
+  alvos.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
