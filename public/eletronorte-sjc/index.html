@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Eletronorte | Instalação e manutenção elétrica em São José dos Campos</title>
+<meta name="description" content="Instalação e manutenção elétrica em São José dos Campos, no Jardim Altos de Santana. Descreva o que precisa e fale com a Eletronorte pelo WhatsApp.">
+<meta property="og:title" content="Eletronorte | Instalação e manutenção elétrica em São José dos Campos">
+<meta property="og:description" content="Descreva o que precisa e fale com a Eletronorte pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.koinoniadev.com.br/eletronorte-sjc/assets/capa.jpg">
+<meta name="theme-color" content="#0e1116">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1116'/%3E%3Cpath d='M36 6 14 36h14l-4 22 26-34H35z' fill='%23ffc21a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1116;--bg2:#161b23;--line:#2a313c;--tx:#f2f4f7;--mut:#aab2bf;--ac:#ffc21a;--ac-tx:#14171c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 17px/1.6 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.02;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(46px,9vw,96px);font-weight:700}
+h2{font-size:clamp(34px,5vw,56px);font-weight:700}
+h3{font-size:26px;font-weight:600}
+.hl{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--ac);color:var(--ac-tx);font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(255,194,26,.55)}
+.btn.ghost{background:transparent;color:var(--tx);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--ac);box-shadow:none}
+header{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed';font-weight:700;font-size:28px;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.brand svg{width:30px;height:30px}
+.bar .btn{min-height:44px;padding:0 20px;font-size:15px}
+.hero{position:relative;overflow:hidden;padding:clamp(48px,9vw,110px) 0}
+.hero .wrap{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
+.eyebrow{display:inline-block;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);margin-bottom:18px}
+.hero p.lead{font-size:20px;color:var(--mut);max-width:34em;margin:22px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero figure{position:relative}
+.hero figure img{border-radius:20px;aspect-ratio:4/4.4;object-fit:cover;width:100%;border:1px solid var(--line)}
+.hero figure::before{content:"";position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;border-radius:20px;background:var(--ac);z-index:-1}
+.hero::after{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:100%;background:radial-gradient(closest-side,rgba(255,194,26,.10),transparent);pointer-events:none}
+section{padding:clamp(56px,8vw,100px) 0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.head{max-width:640px;margin-bottom:44px}
+.head p{color:var(--mut);margin-top:14px}
+.grid2{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.alt .card{background:var(--bg)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--ac);color:var(--ac-tx);display:grid;place-items:center;margin-bottom:20px}
+.card .ic svg{width:24px;height:24px}
+.card p{color:var(--mut);margin-top:10px}
+.about{display:grid;gap:48px;grid-template-columns:.8fr 1.2fr;align-items:center}
+.about img{border-radius:20px;border:1px solid var(--line);aspect-ratio:3/4;object-fit:cover;width:100%}
+.about p{color:var(--mut);margin-top:16px}
+.about p strong{color:var(--tx)}
+.steps{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;border-top:2px solid var(--ac);padding-top:20px}
+.steps li::before{content:"0" counter(s);font-family:'Barlow Condensed';font-weight:700;font-size:44px;color:var(--ac);display:block;line-height:1}
+.steps h3{margin:10px 0 6px}
+.steps p{color:var(--mut)}
+.where{display:grid;gap:36px;grid-template-columns:1fr 1.2fr;align-items:stretch}
+.where address{font-style:normal;color:var(--mut);margin:16px 0 26px}
+.where address b{color:var(--tx);font-weight:600}
+iframe{width:100%;min-height:340px;height:100%;border:0;border-radius:18px;filter:grayscale(.3) contrast(1.05)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";color:var(--ac);font-size:26px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--mut);margin-top:12px;max-width:44em}
+.faq{max-width:760px}
+.final{text-align:center}
+.final h2{max-width:14em;margin:0 auto 16px}
+.final p{color:var(--mut);margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){
+ .hero .wrap,.about,.where{grid-template-columns:1fr}
+ .grid2,.steps{grid-template-columns:1fr}
+ .hero figure{order:-1}
+ .hero figure img{aspect-ratio:16/11}
+ .hero figure::before{display:none}
+ .about img{aspect-ratio:4/3}
+ .brand{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#topo" aria-label="Eletronorte, início">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M36 6 14 36h14l-4 22 26-34H35z" fill="#ffc21a"/></svg>Eletronorte
+  </a>
+  <a class="btn" href="https://wa.me/5512997115251?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Eletronorte%20e%20queria%20pedir%20um%20or%C3%A7amento%20de%20servi%C3%A7o%20el%C3%A9trico." >Chamar no WhatsApp</a>
+ </div>
+</header>
+
+<main id="topo">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">Elétrica em São José dos Campos</span>
+   <h1>Instalação e manutenção <span class="hl">elétrica</span> sem enrolação</h1>
+   <p class="lead">A Eletronorte atende em São José dos Campos, a partir do Jardim Altos de Santana. Conte o que precisa pelo WhatsApp e peça seu orçamento.</p>
+   <div class="cta">
+    <a class="btn" href="https://wa.me/5512997115251?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Eletronorte%20e%20queria%20pedir%20um%20or%C3%A7amento%20de%20servi%C3%A7o%20el%C3%A9trico.">Pedir orçamento</a>
+    <a class="btn ghost" href="#servicos">Ver serviços</a>
+   </div>
+  </div>
+  <figure>
+   <img src="/eletronorte-sjc/assets/capa.jpg" alt="Eletricista de capacete e macacão azul diante de quadros de energia, foto ilustrativa" width="1600" height="1065" fetchpriority="high">
+  </figure>
+ </div>
+</div>
+
+<section id="servicos">
+ <div class="wrap">
+  <div class="head reveal">
+   <h2>O que a Eletronorte <span class="hl">faz</span></h2>
+   <p>Dois serviços, do começo ao fim da parte elétrica.</p>
+  </div>
+  <div class="grid2">
+   <article class="card reveal">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+    <h3>Instalação elétrica</h3>
+    <p>Instalação feita com cuidado, para a energia chegar onde você precisa.</p>
+   </article>
+   <article class="card reveal">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+    <h3>Manutenção elétrica</h3>
+    <p>Algo parou de funcionar ou está estranho na parte elétrica? Chame e explique o caso.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="sobre">
+ <div class="wrap about">
+  <img class="reveal" src="/eletronorte-sjc/assets/quadro.jpg" alt="Eletricista mexendo em um quadro de disjuntores, foto ilustrativa" width="960" height="1443" loading="lazy">
+  <div class="reveal">
+   <h2>Empresa <span class="hl">nova</span>, atendimento direto</h2>
+   <p>A Eletronorte fica na Rua Pico da Neblina, 68, no Jardim Altos de Santana, em São José dos Campos. Você fala direto com a empresa pelo WhatsApp.</p>
+   <p>Ela trabalha com <strong>instalação e manutenção elétrica</strong>. Mande uma mensagem com o que você precisa e receba o retorno por lá.</p>
+   <p>Chame no <strong>(12) 99711-5251</strong>.</p>
+   <p style="margin-top:28px"><a class="btn" href="https://wa.me/5512997115251?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Eletronorte%20e%20queria%20pedir%20um%20or%C3%A7amento%20de%20servi%C3%A7o%20el%C3%A9trico.">Chamar no WhatsApp</a></p>
+  </div>
+ </div>
+</section>
+
+<section id="como">
+ <div class="wrap">
+  <div class="head reveal"><h2>Como <span class="hl">pedir</span></h2></div>
+  <ol class="steps">
+   <li class="reveal"><h3>Mande mensagem</h3><p>Abra o WhatsApp pelo botão da página.</p></li>
+   <li class="reveal"><h3>Conte o que precisa</h3><p>Diga se é instalação ou manutenção e descreva o caso.</p></li>
+   <li class="reveal"><h3>Receba o retorno</h3><p>A Eletronorte responde pelo mesmo WhatsApp.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="alt" id="onde">
+ <div class="wrap where">
+  <div class="reveal">
+   <h2>Onde <span class="hl">fica</span></h2>
+   <address><b>Eletronorte</b><br>Rua Pico da Neblina, 68<br>Jardim Altos de Santana<br>São José dos Campos - SP<br>CEP 12214-250</address>
+   <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Pico+da+Neblina+68+Jardim+Altos+de+Santana+S%C3%A3o+Jos%C3%A9+dos+Campos+SP" rel="noopener">Como chegar</a>
+  </div>
+  <iframe title="Mapa com o endereço da Eletronorte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Pico+da+Neblina+68+Jardim+Altos+de+Santana+S%C3%A3o+Jos%C3%A9+dos+Campos+SP&output=embed"></iframe>
+ </div>
+</section>
+
+<section id="duvidas">
+ <div class="wrap faq">
+  <div class="head"><h2>Dúvidas</h2></div>
+  <details open><summary>Onde fica?</summary><p>Na Rua Pico da Neblina, 68, Jardim Altos de Santana, em São José dos Campos.</p></details>
+  <details><summary>Que serviços a Eletronorte faz?</summary><p>Instalação e manutenção elétrica.</p></details>
+  <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (12) 99711-5251. Descreva o que precisa na mensagem.</p></details>
+</div>
+</section>
+
+<section class="alt final">
+ <div class="wrap reveal">
+  <h2>Precisa de um <span class="hl">eletricista</span>?</h2>
+  <p>Fale com a Eletronorte pelo WhatsApp.</p>
+  <a class="btn" href="https://wa.me/5512997115251?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Eletronorte%20e%20queria%20pedir%20um%20or%C3%A7amento%20de%20servi%C3%A7o%20el%C3%A9trico.">Chamar no WhatsApp</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>Eletronorte · Instalação e manutenção elétrica · São José dos Campos</span>
+  <span>Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google. Fotos ilustrativas.</span>
+ </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Electrician","name":"Eletronorte","telephone":"+5512997115251","address":{"@type":"PostalAddress","streetAddress":"Rua Pico da Neblina, 68","addressLocality":"São José dos Campos","addressRegion":"SP","postalCode":"12214-250","addressCountry":"BR"}}
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
