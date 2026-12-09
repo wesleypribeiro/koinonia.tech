@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CG Vidros &amp; Cortinas | Vidraçaria e cortinas em São José dos Campos</title>
+<meta name="description" content="Vidros e cortinas com atendimento diferenciado em São José dos Campos. Nota 5,0 no Google. Chame no WhatsApp e peça seu orçamento.">
+<meta property="og:title" content="CG Vidros &amp; Cortinas | São José dos Campos">
+<meta property="og:description" content="Vidros e cortinas com atendimento diferenciado. Nota 5,0 no Google.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.koinoniadev.com.br/cg-vidros-cortinas-sjc/assets/logo-completo.jpg">
+<link rel="icon" type="image/png" href="/cg-vidros-cortinas-sjc/assets/favicon.png">
+<meta name="theme-color" content="#080707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080707; --bg2:#12100d; --line:#2a2318;
+  --gold:#b28d5b; --gold-hi:#f7e795; --gold-lo:#614d31;
+  --text:#f3ebdd; --muted:#b9ae9c;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.gold-text{background:linear-gradient(100deg,var(--gold) 0%,var(--gold-hi) 45%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:.01em}
+.eyebrow{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.7rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:1rem;transition:transform .25s,box-shadow .25s,background .25s;min-height:48px}
+.btn-gold{background:linear-gradient(120deg,#b28d5b,#f7e795 55%,#b28d5b);color:#16110a;box-shadow:0 8px 30px -10px rgba(247,231,149,.45)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px -10px rgba(247,231,149,.6)}
+.btn-line{border:1px solid var(--gold);color:var(--gold-hi)}
+.btn-line:hover{background:rgba(178,141,91,.12);transform:translateY(-2px)}
+
+/* topo */
+header{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(8,7,7,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand span{font-family:var(--serif);font-size:1.25rem;letter-spacing:.06em;white-space:nowrap}
+.bar .btn{padding:.6rem 1.2rem;min-height:44px;font-size:.95rem}
+
+/* abertura */
+.hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 70px;position:relative;overflow:hidden;
+  background:radial-gradient(60% 55% at 78% 40%,rgba(178,141,91,.22),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(97,77,49,.25),transparent 70%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);margin:18px 0 22px}
+.hero h1 em{font-style:italic}
+.hero p.lead{font-size:1.18rem;color:var(--muted);max-width:34em;margin-bottom:34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.seal{justify-self:center;position:relative;width:min(380px,78vw);aspect-ratio:1}
+.seal img{width:100%;height:100%;border-radius:50%;box-shadow:0 30px 80px -20px rgba(178,141,91,.5),0 0 0 1px rgba(247,231,149,.25)}
+.seal::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px solid var(--gold-lo)}
+.seal::after{content:"";position:absolute;inset:-34px;border-radius:50%;border:1px solid var(--line)}
+
+/* prova */
+.proof{border-block:1px solid var(--line);background:var(--bg2)}
+.proof .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 40px;padding:26px 0;text-align:center}
+.score{font-family:var(--serif);font-size:3rem;line-height:1}
+.stars{color:var(--gold-hi);letter-spacing:.2em;font-size:1.1rem}
+.proof p{color:var(--muted)}
+
+section{padding:96px 0}
+h2{font-size:clamp(2rem,4.6vw,3.2rem);margin:14px 0 22px}
+
+/* sobre */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.about p{color:var(--muted);margin-bottom:18px;max-width:36em}
+.about p strong{color:var(--text);font-weight:500}
+
+/* serviços */
+.services{background:var(--bg2);border-block:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.card{padding:44px 38px;border:1px solid var(--line);border-radius:6px;background:linear-gradient(160deg,#17130d,#0c0a08);position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi),transparent)}
+.card .n{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.1rem}
+.card h3{font-size:2.3rem;margin:10px 0 12px}
+.card p{color:var(--muted)}
+
+/* onde */
+.where{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:stretch}
+dl.hours{margin:22px 0 28px;border-top:1px solid var(--line)}
+dl.hours div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+dl.hours dt{color:var(--muted);text-transform:capitalize}
+dl.hours dd{font-weight:500}
+address{font-style:normal;color:var(--text)}
+.map{border:1px solid var(--line);border-radius:6px;overflow:hidden;min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.35) contrast(1.05)}
+
+/* dúvidas */
+.faq{background:var(--bg2);border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:1.5rem;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.6rem;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:42em}
+
+/* fecho */
+.closing{text-align:center;padding:110px 0;background:radial-gradient(50% 70% at 50% 100%,rgba(178,141,91,.22),transparent 70%),var(--bg)}
+.closing h2{font-size:clamp(2.2rem,5.5vw,4rem);max-width:14em;margin-inline:auto}
+.closing p{color:var(--muted);margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:30px 0 100px;color:var(--muted);font-size:.88rem;text-align:center}
+footer p+p{margin-top:6px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+
+/* entrada */
+.rise{opacity:0;transform:translateY(22px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+@keyframes rise{to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise,.reveal{animation:none;opacity:1;transform:none;transition:none}
+  .btn,.card{transition:none}
+}
+
+@media (max-width:860px){
+  section{padding:70px 0}
+  .hero-grid,.about,.where{grid-template-columns:1fr;gap:40px}
+  .seal{order:-1;width:min(240px,62vw)}
+  .hero{padding-top:100px}
+  .cards{grid-template-columns:1fr}
+  .brand span{font-size:1.05rem}
+  .bar .btn span.long{display:none}
+  .fab{display:block}
+}
+@media (max-width:380px){.brand span{display:none}}
+</style>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"HomeGoodsStore",
+ "name":"CG Vidros & Cortinas",
+ "telephone":"+55 12 99726-8432",
+ "address":{"@type":"PostalAddress","streetAddress":"R. Orós, 241","addressLocality":"São José dos Campos","addressRegion":"SP","postalCode":"12237-150","addressCountry":"BR"},
+ "openingHoursSpecification":[
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"19:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:30","closes":"14:00"}
+ ],
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"25"}
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#topo" aria-label="CG Vidros &amp; Cortinas, início">
+      <img src="/cg-vidros-cortinas-sjc/assets/logo.jpg" alt="Logo CG Vidros &amp; Cortinas" width="44" height="44">
+      <span>CG Vidros &amp; Cortinas</span>
+    </a>
+    <a class="btn btn-gold" href="https://wa.me/5512997268432?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20CG%20Vidros%20%26%20Cortinas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar<span class="long">&nbsp;no WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow rise d1">Vidraçaria e cortinas · São José dos Campos</p>
+        <h1 class="rise d2">Vidros e cortinas com <em class="gold-text">atendimento diferenciado</em></h1>
+        <p class="lead rise d3">A CG Vidros &amp; Cortinas atende você na Rua Orós, em São José dos Campos. Fale no WhatsApp e peça seu orçamento.</p>
+        <div class="cta-row rise d4">
+          <a class="btn btn-gold" href="https://wa.me/5512997268432?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20CG%20Vidros%20%26%20Cortinas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-line" href="#onde">Ver endereço e horário</a>
+        </div>
+      </div>
+      <div class="seal rise d3">
+        <img src="/cg-vidros-cortinas-sjc/assets/logo.jpg" alt="Monograma CG em dourado sobre fundo preto" width="360" height="360">
+      </div>
+    </div>
+  </div>
+
+  <div class="proof">
+    <div class="wrap">
+      <span class="score gold-text">5,0</span>
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <p>nota no Google, com 25 avaliações</p>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="reveal">
+        <p class="eyebrow">Sobre</p>
+        <h2>Vidros e cortinas <span class="gold-text">num só lugar</span></h2>
+      </div>
+      <div class="reveal">
+        <p><strong>A CG fica na Rua Orós, 241, em São José dos Campos.</strong> Você atende de segunda a sábado, no horário abaixo, ou começa a conversa pelo WhatsApp.</p>
+        <p>A loja trabalha com vidros e cortinas. Quem já comprou deu nota 5,0 no Google, em 25 avaliações.</p>
+        <p>Quer saber o que serve para o seu ambiente? <a href="tel:+5512997268432" style="color:var(--gold-hi)">Ligue para (12) 99726-8432</a> ou mande mensagem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <p class="eyebrow reveal">O que a CG faz</p>
+      <h2 class="reveal">Duas especialidades, <span class="gold-text">um atendimento</span></h2>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="n">01</span>
+          <h3>Vidros</h3>
+          <p>Vidraçaria em São José dos Campos. Conte o que você precisa e peça o orçamento pelo WhatsApp.</p>
+        </article>
+        <article class="card reveal">
+          <span class="n">02</span>
+          <h3>Cortinas</h3>
+          <p>Cortinas para a sua casa ou o seu espaço. Fale com a CG e tire suas dúvidas pelo WhatsApp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="wrap where">
+      <div class="reveal">
+        <p class="eyebrow">Onde fica</p>
+        <h2>Rua Orós, <span class="gold-text">241</span></h2>
+        <address>São José dos Campos - SP<br>CEP 12237-150</address>
+        <dl class="hours">
+          <div><dt>Segunda a sexta</dt><dd>07:30 – 19:00</dd></div>
+          <div><dt>Sábado</dt><dd>07:30 – 14:00</dd></div>
+          <div><dt>Domingo</dt><dd>Fechado</dd></div>
+        </dl>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Or%C3%B3s,+241,+S%C3%A3o+Jos%C3%A9+dos+Campos,+SP,+12237-150" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <div class="map reveal">
+        <iframe title="Mapa com a localização da CG Vidros e Cortinas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.%20Or%C3%B3s%2C%20241%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012237-150&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <p class="eyebrow reveal">Dúvidas</p>
+      <h2 class="reveal">Perguntas <span class="gold-text">rápidas</span></h2>
+      <div class="reveal">
+        <details open>
+          <summary>Onde fica?</summary>
+          <p>Na Rua Orós, 241, em São José dos Campos - SP, CEP 12237-150.</p>
+        </details>
+        <details>
+          <summary>Qual o horário?</summary>
+          <p>De segunda a sexta, das 07:30 às 19:00. No sábado, das 07:30 às 14:00. Domingo fechado.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento?</summary>
+          <p>Pelo WhatsApp (12) 99726-8432. Mande uma mensagem contando o que você precisa.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap reveal">
+      <h2>Vamos conversar sobre o <span class="gold-text">seu projeto?</span></h2>
+      <p>Chame no WhatsApp e peça seu orçamento de vidros ou cortinas.</p>
+      <a class="btn btn-gold" href="https://wa.me/5512997268432?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20CG%20Vidros%20%26%20Cortinas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>CG Vidros &amp; Cortinas · R. Orós, 241 · São José dos Campos - SP · <a href="tel:+5512997268432">(12) 99726-8432</a></p>
+    <p>Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<a class="btn btn-gold fab" href="https://wa.me/5512997268432?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20CG%20Vidros%20%26%20Cortinas%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VidroMais | Vidros, esquadrias e espelhos em São José dos Campos</title>
+<meta name="description" content="VidroMais, comércio de vidros na Vila São Bento, São José dos Campos. Orçamento de vidros, esquadrias e espelhos pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="VidroMais | Vidros, esquadrias e espelhos">
+<meta property="og:description" content="Comércio de vidros na Vila São Bento, São José dos Campos. Peça seu orçamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.koinoniadev.com.br/vidromais-sjc/assets/logo.png">
+<meta name="theme-color" content="#0b7a99">
+<link rel="icon" type="image/png" href="/vidromais-sjc/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cy:#08a4cf;--cy-d:#0b7a99;--ink:#242427;--gr:#515153;--ice:#eef8fb;--line:#d5e6ec;--bg:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:40px;width:auto;display:block}
+.btn{display:inline-flex;align-items:center;gap:.6em;background:var(--cy-d);color:#fff;text-decoration:none;font-weight:600;padding:.85em 1.4em;border-radius:999px;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 8px 20px -8px rgba(11,122,153,.7)}
+.btn:hover{background:var(--ink);transform:translateY(-2px)}
+.btn.sm{padding:.6em 1.1em;font-size:.95rem}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#f4fbfd 0%,#dff2f8 60%,#c4e8f2 100%);padding:clamp(56px,10vw,120px) 0}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:28px;transform:rotate(-12deg);background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(8,164,207,.12));border:1px solid rgba(255,255,255,.9)}
+.hero::before{width:360px;height:360px;right:-60px;top:-40px}
+.hero::after{width:240px;height:240px;right:140px;bottom:-90px;transform:rotate(14deg)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font-weight:600;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cy-d);margin-bottom:18px}
+h1{font-size:clamp(2.4rem,7vw,4.8rem);font-weight:800;max-width:14ch}
+h1 em{font-style:normal;color:var(--cy-d)}
+.lead{max-width:46ch;margin:24px 0 32px;color:var(--gr);font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.proof{background:var(--ink);color:#fff}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;justify-content:center;padding:22px 0;text-align:center}
+.proof b{font-family:Sora,sans-serif;font-size:1.5rem;color:#7fdcf5}
+section{padding:clamp(56px,8vw,96px) 0}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:700;margin-bottom:20px}
+.about{display:grid;gap:32px;grid-template-columns:1fr}
+.about p{color:var(--gr);max-width:60ch;margin-bottom:14px}
+.cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:32px}
+.card{background:var(--ice);border:1px solid var(--line);border-radius:20px;padding:30px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(11,122,153,.5)}
+.card .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--cy-d);color:#fff;font-family:Sora,sans-serif;font-weight:700;margin-bottom:18px}
+.card h3{font-size:1.4rem;margin-bottom:8px}
+.card p{color:var(--gr)}
+.where{background:var(--ice)}
+.where .grid{display:grid;gap:32px;grid-template-columns:1fr}
+.hours{list-style:none;padding:0;margin:18px 0 24px;max-width:340px}
+.hours li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+iframe{width:100%;min-height:340px;height:100%;border:0;border-radius:20px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-family:Sora,sans-serif;font-size:1.1rem}
+details p{margin-top:10px;color:var(--gr);max-width:62ch}
+.cta{background:linear-gradient(135deg,var(--cy-d),#075a73);color:#fff;text-align:center}
+.cta h2{max-width:20ch;margin-inline:auto}
+.cta .btn{background:#fff;color:var(--ink)}
+.cta .btn:hover{background:var(--ink);color:#fff}
+footer{padding:36px 0;background:#fff;font-size:.9rem;color:var(--gr)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer img{height:34px;width:auto}
+.fab{position:fixed;right:16px;bottom:16px;z-index:20;display:none}
+@media(min-width:800px){.about{grid-template-columns:1fr 1fr}.where .grid{grid-template-columns:1fr 1.2fr}}
+@media(max-width:799px){.fab{display:block}header .btn{display:none}body{padding-bottom:70px}}
+.rv{opacity:0;transform:translateY(18px);animation:in .7s .1s forwards}
+@keyframes in{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv{animation:none;opacity:1;transform:none}.btn,.card{transition:none}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"VidroMais","description":"Comércio de vidros, esquadrias e espelhos","telephone":"+5512991799338","address":{"@type":"PostalAddress","streetAddress":"Rua Araguaia, 540, Vila São Bento","addressLocality":"São José dos Campos","addressRegion":"SP","postalCode":"12231-380","addressCountry":"BR"},"openingHours":["Mo-Th 08:00-17:30","Fr 08:00-17:00","Sa 08:30-11:30"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"20"}}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#topo" aria-label="VidroMais, início"><img src="/vidromais-sjc/assets/logo.png" alt="VidroMais, comércio de vidros" width="101" height="40"></a>
+    <a class="btn sm" href="https://wa.me/5512991799338?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20VidroMais%20e%20queria%20pedir%20um%20or%C3%A7amento">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="topo">
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow rv">Vila São Bento · São José dos Campos</p>
+    <h1 class="rv">Vidros, esquadrias e <em>espelhos</em></h1>
+    <p class="lead rv">Fale com a VidroMais pelo WhatsApp e peça seu orçamento. A loja fica na Rua Araguaia, 540.</p>
+    <div class="actions rv">
+      <a class="btn" href="https://wa.me/5512991799338?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20VidroMais%20e%20queria%20pedir%20um%20or%C3%A7amento">Pedir orçamento no WhatsApp</a>
+      <a class="btn ghost" href="#onde">Ver como chegar</a>
+    </div>
+  </div>
+</div>
+
+<div class="proof"><div class="wrap">
+  <span><b>4,6</b> de 5 no Google</span>
+  <span><b>20</b> avaliações de clientes</span>
+</div></div>
+
+<section>
+  <div class="wrap about">
+    <div>
+      <h2>Comércio de vidros no seu bairro</h2>
+    </div>
+    <div>
+      <p>A VidroMais fica na Vila São Bento, em São José dos Campos, e atende por WhatsApp e na loja.</p>
+      <p>Trabalha com vidros, esquadrias e espelhos. Os clientes avaliaram a loja com nota 4,6 no Google.</p>
+      <p>Para pedir orçamento, chame no WhatsApp (12) 99179-9338.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>O que você encontra</h2>
+    <div class="cards">
+      <article class="card"><span class="n">1</span><h3>Vidros</h3><p>Peça o orçamento do vidro que você precisa direto pelo WhatsApp.</p></article>
+      <article class="card"><span class="n">2</span><h3>Esquadrias</h3><p>Conte o que você quer instalar e receba o orçamento.</p></article>
+      <article class="card"><span class="n">3</span><h3>Espelhos</h3><p>Mande a sua ideia e peça o orçamento do espelho.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="where" id="onde">
+  <div class="wrap grid">
+    <div>
+      <h2>Onde fica</h2>
+      <p>Rua Araguaia, 540<br>Vila São Bento, São José dos Campos, SP<br>CEP 12231-380</p>
+      <ul class="hours" aria-label="Horário de funcionamento">
+        <li><span>Segunda a quinta</span><span>08:00 às 17:30</span></li>
+        <li><span>Sexta</span><span>08:00 às 17:00</span></li>
+        <li><span>Sábado</span><span>08:30 às 11:30</span></li>
+        <li><span>Domingo</span><span>Fechado</span></li>
+      </ul>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua%20Araguaia%2C%20540%2C%20Vila%20S%C3%A3o%20Bento%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20SP" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <iframe title="Mapa da VidroMais, Rua Araguaia, 540, Vila São Bento" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Araguaia%2C%20540%2C%20Vila%20S%C3%A3o%20Bento%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20SP&output=embed"></iframe>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Dúvidas</h2>
+    <details><summary>Onde fica?</summary><p>Na Rua Araguaia, 540, Vila São Bento, São José dos Campos.</p></details>
+    <details><summary>Qual o horário?</summary><p>De segunda a quinta, das 08:00 às 17:30. Na sexta, das 08:00 às 17:00. No sábado, das 08:30 às 11:30. Domingo fechado.</p></details>
+    <details><summary>Como peço um orçamento?</summary><p>Mande uma mensagem no WhatsApp (12) 99179-9338 contando o que você precisa.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Precisa de vidro, esquadria ou espelho?</h2>
+    <p style="margin:0 0 28px;opacity:.9">Chame a VidroMais no WhatsApp.</p>
+    <a class="btn" href="https://wa.me/5512991799338?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20VidroMais%20e%20queria%20pedir%20um%20or%C3%A7amento">Pedir orçamento no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<a class="btn fab" href="https://wa.me/5512991799338?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20VidroMais%20e%20queria%20pedir%20um%20or%C3%A7amento">WhatsApp</a>
+
+<footer>
+  <div class="wrap">
+    <img src="/vidromais-sjc/assets/logo.png" alt="VidroMais" width="86" height="34">
+    <span>Rua Araguaia, 540, Vila São Bento · <a href="tel:+5512991799338">(12) 99179-9338</a></span>
+    <span>Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</span>
+  </div>
+</footer>
+</body>
+</html>
