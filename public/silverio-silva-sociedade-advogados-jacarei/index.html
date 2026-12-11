@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Silvério da Silva Sociedade de Advogados | Escritório de advocacia no Centro de Jacareí</title>
+<meta name="description" content="Escritório de advocacia do Dr. Mário Sérgio Silvério da Silva na Rua Antônio Afonso, 264, Centro de Jacareí. Atendimento com hora marcada. Nota 5,0 no Google.">
+<meta name="theme-color" content="#F7F3EC">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/silverio-silva-sociedade-advogados-jacarei/assets/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Silvério da Silva Sociedade de Advogados, Jacareí">
+<meta property="og:description" content="Atendimento com hora marcada no Centro de Jacareí. Nota 5,0 em 137 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/silverio-silva-sociedade-advogados-jacarei/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/silverio-silva-sociedade-advogados-jacarei/assets/fachada.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Silvério da Silva Sociedade de Advogados",
+  "image": "assets/fachada.jpg",
+  "logo": "assets/logo.svg",
+  "telephone": "+55 12 98119-2239",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Antônio Afonso, 264 - Centro",
+    "addressLocality": "Jacareí",
+    "addressRegion": "SP",
+    "postalCode": "12327-270",
+    "addressCountry": "BR"
+  },
+  "employee": {"@type": "Person", "name": "Mário Sérgio Silvério da Silva", "jobTitle": "Advogado"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "137", "bestRating": "5"}
+}
+</script>
+<style>
+/* Paleta tirada do logo (ouro do S, cinza do quadro), da placa (creme e preto) e da fachada (madeira). */
+:root{
+  --papel:#F7F3EC; --papel-2:#EFE8DC; --tinta:#1C1815; --cinza:#5F574F;
+  --madeira:#3B2C27; --madeira-2:#4A3832;
+  --ouro:#7C5A1C;          /* texto dourado: 5,7:1 no creme, 5,1:1 no creme escuro */
+  --ouro-vivo:#D2A647;     /* ouro do logo: botão e realce sobre madeira */
+  --ouro-claro:#E7C476;
+  --prata:#9A968A;         /* cinza do quadro do logo, só em linhas */
+  --linha:rgba(28,24,21,.12); --linha-clara:rgba(247,243,236,.16);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1200px,100% - 2*clamp(20px,5vw,56px));
+  --r:4px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-tap-highlight-color:rgba(210,166,71,.18)}
+.num,.selo strong,.nota-grande strong{font-variant-numeric:lining-nums tabular-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.4vw,60px);line-height:1.04;letter-spacing:-.01em}
+h3{font-size:26px;line-height:1.15}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+::selection{background:rgba(210,166,71,.32);color:var(--tinta)}
+.escuro ::selection{background:rgba(231,196,118,.35);color:var(--papel)}
+html{scrollbar-color:var(--prata) var(--papel)}
+.sub{font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro);margin:26px 0 0}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:2px}
+.escuro :focus-visible{outline-color:var(--ouro-claro)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.pular{position:absolute;left:16px;top:-60px;z-index:100;background:var(--tinta);color:var(--papel);padding:12px 18px;border-radius:var(--r);text-decoration:none;font-weight:500}
+.pular:focus{top:16px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-family:var(--sans);font-size:16px;font-weight:500;letter-spacing:.01em;text-decoration:none;cursor:pointer;border:1px solid transparent;touch-action:manipulation;transition:transform .35s var(--mola),background-color .25s,color .25s,border-color .25s,box-shadow .35s var(--mola)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-ouro{background:var(--ouro-vivo);color:var(--tinta);box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 8px 22px -12px rgba(138,100,32,.7)}
+.btn-ouro:hover{background:var(--ouro-claro);transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 14px 28px -14px rgba(138,100,32,.8)}
+.btn-linha{border-color:rgba(28,24,21,.28);color:var(--tinta);background:transparent}
+.btn-linha:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.escuro .btn-linha{border-color:var(--linha-clara);color:var(--papel)}
+.escuro .btn-linha:hover{border-color:var(--papel)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.1s}
+.seta{transition:transform .35s var(--mola)}
+.btn:hover .seta{transform:translateX(3px)}
+
+/* Topo em pílula flutuante */
+.topo{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.topo .wrap{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 16px;border-radius:999px;background:rgba(247,243,236,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--linha)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.marca img{width:34px;height:37px}
+.marca-texto{display:flex;flex-direction:column;line-height:1}
+.marca-nome{font-family:var(--serif);font-variant:small-caps;font-size:21px;font-weight:600;letter-spacing:.02em}
+.marca-sub{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;margin-top:4px;color:var(--cinza)}
+.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:15px;text-decoration:none;color:var(--cinza);position:relative;transition:color .2s}
+.menu a::after{content:"";position:absolute;left:14px;right:14px;bottom:11px;height:1px;background:var(--ouro);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--mola)}
+.menu a:hover{color:var(--tinta)}
+.menu a:hover::after{transform:scaleX(1)}
+.topo .btn{min-height:46px;padding:0 20px;font-size:15px}
+
+/* Abertura */
+.abertura{min-height:100svh;display:flex;align-items:center;padding:132px 0 72px}
+.abertura .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(40px,6vw,96px);align-items:center}
+.abertura h1{font-size:clamp(50px,6.4vw,96px);line-height:.95;letter-spacing:-.015em;font-weight:500}
+.abertura h1 .nome{font-variant:small-caps;display:block}
+.abertura h1 em{display:block;font-style:italic;font-weight:400;color:var(--ouro);font-size:.56em;line-height:1.1;margin-top:.22em;letter-spacing:0}
+.filete{width:96px;height:1px;margin:28px 0 28px;background:linear-gradient(90deg,var(--ouro-vivo),rgba(210,166,71,0))}
+.chamada{font-family:var(--serif);font-size:clamp(25px,2.2vw,31px);line-height:1.25;margin:0 0 14px;font-weight:500}
+.abertura .texto{max-width:52ch;color:var(--cinza);margin-bottom:34px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.moldura{position:relative;margin:0;justify-self:end;width:100%;max-width:500px}
+.moldura::before{content:"";position:absolute;inset:-14px;border:1px solid var(--prata);border-radius:2px;opacity:.6;pointer-events:none}
+.moldura-foto{overflow:hidden;border-radius:2px;aspect-ratio:4/5;background:var(--papel-2)}
+.moldura-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.2s var(--mola)}
+.moldura:hover .moldura-foto img{transform:scale(1.025)}
+.selo{position:absolute;left:-34px;bottom:34px;background:var(--papel);padding:16px 20px;border-radius:var(--r);box-shadow:0 18px 40px -24px rgba(28,24,21,.45);display:flex;align-items:center;gap:14px}
+.selo strong{font-family:var(--serif);font-size:40px;line-height:1;font-weight:500}
+.selo span{font-size:13.5px;line-height:1.35;color:var(--cinza)}
+.estrelas{display:flex;gap:2px;color:#B8862B;margin-bottom:4px}
+.estrelas svg{width:13px;height:13px}
+
+/* Entrada da abertura */
+[data-entra]{opacity:0;transform:translateY(18px);animation:entra 1s var(--mola) forwards}
+[data-entra="2"]{animation-delay:.08s}[data-entra="3"]{animation-delay:.16s}[data-entra="4"]{animation-delay:.24s}[data-entra="5"]{animation-delay:.32s}
+.moldura[data-entra]{transform:translateY(26px) scale(.985);animation-delay:.12s;animation-duration:1.3s}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* Faixa de prova */
+.prova{border-block:1px solid var(--linha);background:var(--papel)}
+.prova ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
+.prova li{padding:30px 28px;display:flex;align-items:center;gap:18px;border-left:1px solid var(--linha)}
+.prova li:first-child{border-left:0;padding-left:0}
+.prova .num{font-family:var(--serif);font-size:44px;line-height:1;font-weight:500}
+.prova .icone{width:40px;height:40px;flex:none;color:var(--ouro)}
+.prova p{margin:0;font-size:15.5px;line-height:1.4;color:var(--cinza)}
+.prova p b{display:block;color:var(--tinta);font-weight:500;font-size:16.5px}
+
+/* Seções */
+.secao{padding:clamp(88px,11vw,150px) 0 clamp(100px,12.5vw,170px)}
+
+/* Escritório */
+.escritorio .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.escritorio figure{margin:0}
+.foto-quadro{overflow:hidden;border-radius:2px;aspect-ratio:4/5;background:var(--papel-2)}
+.foto-quadro img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--mola)}
+figure:hover .foto-quadro img{transform:scale(1.025)}
+figcaption{font-size:14px;color:var(--cinza);margin-top:14px;display:flex;gap:10px;align-items:center}
+figcaption::before{content:"";width:18px;height:1px;background:var(--prata)}
+.escritorio h2{margin-bottom:32px;max-width:15ch}
+.escritorio .corpo p{max-width:56ch;color:#3E3731}
+.escritorio .corpo p:last-child{margin:0}
+.fone{font-weight:500;color:var(--tinta);text-decoration:none;background-image:linear-gradient(var(--ouro-vivo),var(--ouro-vivo));background-size:100% 1px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .35s var(--mola)}
+.fone:hover{background-size:0 1px;background-position:100% 100%}
+
+/* Como funciona */
+.funciona{background:var(--papel-2)}
+.funciona .cabeca{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:64px}
+.funciona .cabeca p{color:var(--cinza);max-width:46ch;margin:0;justify-self:end}
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:p}
+.passos li{padding:34px 30px 8px 0;border-top:1px solid rgba(28,24,21,.22);position:relative;counter-increment:p}
+.passos li+li{padding-left:30px;border-left:1px solid var(--linha)}
+.passos li::before{content:"0" counter(p);display:block;font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;color:var(--ouro);margin-bottom:26px}
+.passos li::after{content:"";position:absolute;top:-1px;left:0;width:48px;height:1px;background:var(--ouro-vivo)}
+.passos li+li::after{left:30px}
+.passos h3{margin-bottom:12px}
+.passos p{color:var(--cinza);font-size:16px;margin:0}
+
+/* Momento: a placa revela */
+.placa{padding:clamp(88px,11vw,150px) 0 clamp(72px,9vw,120px)}
+.placa h2{max-width:18ch;margin-bottom:48px}
+.revela{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:16/9;max-height:82vh;width:100%;background:var(--madeira)}
+.revela img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.1);transition:transform 1.8s var(--mola)}
+.revela .cortina{position:absolute;inset:0;background:var(--madeira);transform-origin:50% 0;transform:scaleY(1);transition:transform 1.3s var(--mola)}
+.revela.visto img{transform:scale(1)}
+.revela.visto .cortina{transform:scaleY(0)}
+.placa figcaption{margin-bottom:0}
+
+/* Avaliações */
+.escuro{background:var(--madeira);color:var(--papel)}
+.avaliacoes .topo-av{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:56px;flex-wrap:wrap}
+.avaliacoes h2{max-width:14ch}
+.nota-grande{display:flex;align-items:center;gap:18px}
+.nota-grande strong{font-family:var(--serif);font-size:76px;line-height:.9;font-weight:500;color:var(--ouro-claro)}
+.nota-grande span{font-size:15px;line-height:1.45;color:rgba(247,243,236,.78)}
+.nota-grande .estrelas{color:var(--ouro-vivo)}
+.citacao{margin:0;padding:56px 0 52px;border-top:1px solid var(--linha-clara);display:grid;grid-template-columns:120px 1fr;gap:24px}
+.aspas{font-family:var(--serif);font-size:150px;line-height:.7;color:var(--ouro-vivo);height:80px}
+.citacao blockquote{margin:0}
+.citacao blockquote p{font-family:var(--serif);font-size:clamp(27px,2.75vw,40px);line-height:1.28;font-weight:400;margin:0 0 28px;max-width:34ch}
+.palavra{opacity:.3;transition:opacity .5s ease}
+.palavra.acesa{opacity:1}
+.autor{font-size:15px;letter-spacing:.06em;color:rgba(247,243,236,.78);display:flex;align-items:center;gap:12px}
+.autor b{color:var(--papel);font-weight:500;letter-spacing:.02em}
+.segunda{display:grid;grid-template-columns:120px 1fr auto;gap:24px;padding-top:44px;border-top:1px solid var(--linha-clara);align-items:start}
+.segunda blockquote{margin:0}
+.segunda blockquote p{max-width:62ch;color:rgba(247,243,236,.88);margin:0 0 18px;font-size:17px}
+.segunda .btn{align-self:end}
+
+/* Onde fica */
+.onde .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,88px);align-items:stretch}
+.onde h2{margin-bottom:34px}
+.endereco{font-style:normal;font-family:var(--serif);font-size:clamp(28px,2.6vw,36px);line-height:1.22;margin-bottom:12px}
+.cep{color:var(--cinza);margin-bottom:34px}
+.dados{list-style:none;margin:0 0 36px;padding:0;border-top:1px solid var(--linha)}
+.dados li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--linha);font-size:16.5px}
+.dados svg{width:22px;height:22px;color:var(--ouro);flex:none}
+.dados a{text-decoration:none}
+.dados a:hover{color:var(--ouro)}
+.mapa{border-radius:2px;overflow:hidden;min-height:440px;background:var(--papel-2);border:1px solid var(--linha);position:relative}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.18) saturate(.85)}
+
+/* Dúvidas */
+.duvidas{background:var(--papel-2)}
+.duvidas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,96px)}
+.duvidas details{border-top:1px solid rgba(28,24,21,.2)}
+.duvidas details:last-child{border-bottom:1px solid rgba(28,24,21,.2)}
+.duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px 0;font-family:var(--serif);font-size:clamp(24px,2.2vw,30px);line-height:1.2;font-weight:500;min-height:44px}
+.duvidas summary::-webkit-details-marker{display:none}
+.mais{width:34px;height:34px;flex:none;border:1px solid rgba(28,24,21,.25);border-radius:50%;position:relative;transition:transform .45s var(--mola),background-color .25s,border-color .25s}
+.mais::before,.mais::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--tinta);transform:translate(-50%,-50%)}
+.mais::after{transform:translate(-50%,-50%) rotate(90deg)}
+summary:hover .mais{border-color:var(--ouro);background:#fff}
+details[open] .mais{transform:rotate(45deg)}
+.duvidas details p{padding:0 60px 26px 0;color:#3E3731;max-width:62ch;margin:0}
+
+/* Fecho */
+.fecho{text-align:left}
+.fecho .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.fecho img{width:clamp(110px,13vw,170px);height:auto;opacity:.95}
+.fecho h2{font-size:clamp(40px,5.4vw,76px);max-width:16ch;margin-bottom:22px}
+.fecho h2 em{color:var(--ouro-claro);font-weight:400}
+.fecho p{color:rgba(247,243,236,.8);max-width:50ch;margin-bottom:32px}
+
+/* Rodapé */
+.rodape{background:#2C211D;color:rgba(247,243,236,.78);padding:56px 0 48px;font-size:15px}
+.rodape .linha1{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid var(--linha-clara)}
+.rodape .marca{color:var(--papel)}
+.rodape .marca-sub{color:rgba(247,243,236,.7)}
+.rodape address{font-style:normal;line-height:1.7}
+.rodape a{text-decoration:none}
+.rodape a:hover{color:var(--ouro-claro)}
+.aviso{padding-top:24px;font-size:13.5px;color:rgba(247,243,236,.66);margin:0}
+
+/* Barra do celular */
+.barra{display:none}
+
+@media (max-width:1040px){
+  .menu{display:none}
+  .abertura .wrap{grid-template-columns:1fr 1fr}
+  .passos{grid-template-columns:1fr 1fr;row-gap:44px}
+  .passos li:nth-child(3){border-left:0;padding-left:0}
+  .passos li:nth-child(3)::after{left:0}
+}
+@media (max-width:820px){
+  body{font-size:16.5px}
+  .topo{top:10px}
+  .topo .btn{display:none}
+  .abertura{min-height:auto;padding:112px 0 64px}
+  .abertura .wrap,.escritorio .wrap,.onde .wrap,.duvidas .wrap,.funciona .cabeca{grid-template-columns:1fr}
+  .moldura{justify-self:stretch;max-width:none;margin:12px 14px 0}
+  .moldura-foto{aspect-ratio:4/4.4}
+  .selo{left:-14px;bottom:22px;padding:12px 16px}
+  .selo strong{font-size:32px}
+  .prova ul{grid-template-columns:1fr}
+  .prova li{border-left:0;border-top:1px solid var(--linha);padding:22px 0}
+  .prova li:first-child{border-top:0}
+  .escritorio figure{order:2}
+  .funciona .cabeca{margin-bottom:44px;gap:18px}
+  .funciona .cabeca p{justify-self:start}
+  .citacao,.segunda{grid-template-columns:1fr;gap:6px}
+  .aspas{font-size:110px;height:52px}
+  .segunda .btn{justify-self:start;margin-top:12px}
+  .revela{aspect-ratio:4/3.2}
+  .mapa{min-height:340px}
+  .fecho .wrap{grid-template-columns:1fr}
+  .fecho img{width:96px}
+  .duvidas details p{padding-right:0}
+  .rodape{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+  html{scroll-padding-top:90px;scroll-padding-bottom:96px}
+  .barra{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:8px;padding:8px;border-radius:999px;background:rgba(44,33,29,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 34px -14px rgba(0,0,0,.5)}
+  .barra .btn{flex:1;min-height:50px;padding:0 14px}
+  .barra .btn-ligar{flex:0 0 auto;width:50px;padding:0;background:transparent;color:var(--papel);border-color:var(--linha-clara)}
+}
+@media (max-width:560px){
+  .passos{grid-template-columns:1fr;row-gap:0}
+  .passos li,.passos li+li{border-left:0;padding:28px 0 26px}
+  .passos li::after,.passos li+li::after{left:0}
+  .passos li::before{margin-bottom:16px;font-size:38px}
+  .acoes .btn{width:100%}
+  .marca-sub{font-size:8.5px;letter-spacing:.24em}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  [data-entra]{opacity:1;transform:none}
+  .revela img{transform:none}.revela .cortina{display:none}
+  .palavra{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <nav class="wrap" aria-label="Principal">
+    <a class="marca" href="#inicio" aria-label="Silvério da Silva Sociedade de Advogados, início">
+      <img src="/silverio-silva-sociedade-advogados-jacarei/assets/logo.svg" width="34" height="37" alt="">
+      <span class="marca-texto" translate="no"><span class="marca-nome">Silvério da Silva</span><span class="marca-sub">Sociedade de Advogados</span></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#escritorio">Escritório</a></li>
+      <li><a href="#atendimento">Atendimento</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#onde-fica">Onde fica</a></li>
+    </ul>
+    <a class="btn btn-ouro" href="https://wa.me/5512981192239?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20do%20escrit%C3%B3rio%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6 1-.5l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.5 1.1 1.4 2 2.5 2.6l.5-.4c.2-.2.5-.2.7-.1l1.4.7c.2.4 0 .9-.5 1.2-.6.4-1.5.4-2.6-.1A8 8 0 0 1 8.9 11c-.4-1-.3-1.8.1-2.4z"/></svg>
+      Agendar no WhatsApp
+    </a>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" id="inicio" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <h1 id="titulo" data-entra="1" translate="no"><span class="nome">Silvério da Silva</span><em>Sociedade de Advogados</em></h1>
+        <p class="sub" data-entra="2">Escritório de advocacia · Centro, Jacareí</p>
+        <div class="filete" data-entra="3"></div>
+        <p class="chamada" data-entra="3">Atendimento com hora marcada e cada etapa explicada.</p>
+        <p class="texto" data-entra="4">Na Rua Antônio Afonso, 264, no Centro de Jacareí, o escritório do Dr. Mário Sérgio Silvério da Silva recebe você com agendamento e acompanha o seu processo de perto. São 137 avaliações no Google, com média 5,0.</p>
+        <div class="acoes" data-entra="5">
+          <a class="btn btn-ouro" href="https://wa.me/5512981192239?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20do%20escrit%C3%B3rio%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6 1-.5l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.5 1.1 1.4 2 2.5 2.6l.5-.4c.2-.2.5-.2.7-.1l1.4.7c.2.4 0 .9-.5 1.2-.6.4-1.5.4-2.6-.1A8 8 0 0 1 8.9 11c-.4-1-.3-1.8.1-2.4z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn btn-linha" href="#onde-fica">Ver como chegar <span class="seta" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <figure class="moldura" data-entra="1">
+        <div class="moldura-foto">
+          <img src="/silverio-silva-sociedade-advogados-jacarei/assets/fachada.jpg" width="1200" height="1600" alt="Fachada do escritório Silvério da Silva Sociedade de Advogados, com colunas revestidas em madeira, vidros espelhados e a placa com o logo dourado" fetchpriority="high">
+        </div>
+        <div class="selo" aria-hidden="true">
+          <strong>5,0</strong>
+          <span><span class="estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>137 avaliações<br>no Google</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="prova" aria-label="Em resumo">
+    <ul class="wrap">
+      <li><span class="num">5,0</span><p><b>Nota no Google</b>média de 137 avaliações</p></li>
+      <li><svg class="icone" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="6" y="9" width="28" height="25" rx="2"/><path d="M6 16h28M13 5v7M27 5v7M14 24l4 4 8-8"/></svg><p><b>Hora marcada</b>atendimento com agendamento</p></li>
+      <li><svg class="icone" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M20 35s11-10.2 11-18.5a11 11 0 0 0-22 0C9 24.8 20 35 20 35z"/><circle cx="20" cy="16.5" r="4"/></svg><p><b>Centro de Jacareí</b>Rua Antônio Afonso, 264</p></li>
+    </ul>
+  </section>
+
+  <section class="secao escritorio" id="escritorio" aria-labelledby="t-escritorio">
+    <div class="wrap">
+      <figure>
+        <div class="foto-quadro">
+          <img src="/silverio-silva-sociedade-advogados-jacarei/assets/recepcao.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Recepção do escritório com balcão de mármore, painel de madeira com a placa Silvério da Silva, sofás de couro e lustre de globos">
+        </div>
+        <figcaption>A recepção do escritório</figcaption>
+      </figure>
+      <div class="corpo">
+        <h2 id="t-escritorio">Um escritório que explica cada etapa do seu processo</h2>
+        <p>O escritório fica na Rua Antônio Afonso, 264, no Centro de Jacareí. O atendimento é com hora marcada, e antes da conversa com o advogado a equipe já separa e confere com você os documentos que o caso pede.</p>
+        <p>À frente está o Dr. Mário Sérgio Silvério da Silva. Nas avaliações, quem passou por lá fala de atenção, transparência e dúvidas respondidas em cada etapa do processo, e há quem destaque o acolhimento na ação previdenciária.</p>
+        <p>Para marcar o seu atendimento, é só chamar no WhatsApp: <a class="fone" href="https://wa.me/5512981192239?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20do%20escrit%C3%B3rio%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">(12) 98119-2239</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao funciona" id="atendimento" aria-labelledby="t-atendimento">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <h2 id="t-atendimento">Do primeiro contato ao acompanhamento do processo</h2>
+        </div>
+        <p>O caminho abaixo é o que os próprios clientes descrevem nas avaliações do Google.</p>
+      </div>
+      <ol class="passos">
+        <li><h3>Você agenda</h3><p>Chame no WhatsApp e marque um horário para ser atendido.</p></li>
+        <li><h3>Documentos em ordem</h3><p>No atendimento prévio, a equipe faz a triagem dos documentos necessários para o seu caso.</p></li>
+        <li><h3>Conversa com o advogado</h3><p>Você expõe a situação e tira as dúvidas sobre o processo com o advogado.</p></li>
+        <li><h3>Retorno marcado</h3><p>O acompanhamento segue com novos agendamentos conforme o andamento do processo.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="placa" aria-labelledby="t-placa">
+    <div class="wrap">
+      <h2 id="t-placa">A mesma marca da fachada recebe você na recepção</h2>
+      <figure>
+        <div class="revela" data-revela>
+          <img src="/silverio-silva-sociedade-advogados-jacarei/assets/placa.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Placa de vidro com o logo dourado e o nome Silvério da Silva Sociedade de Advogados, presa ao painel de madeira da recepção">
+          <div class="cortina" aria-hidden="true"></div>
+        </div>
+        <figcaption>A placa no painel da recepção</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao escuro avaliacoes" id="avaliacoes" aria-labelledby="t-avaliacoes">
+    <div class="wrap">
+      <div class="topo-av">
+        <div>
+          <h2 id="t-avaliacoes">O que dizem os clientes do escritório</h2>
+        </div>
+        <div class="nota-grande">
+          <strong>5,0</strong>
+          <span><span class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>Média de 137<br>avaliações no Google</span>
+        </div>
+      </div>
+
+      <div class="citacao">
+        <div class="aspas" aria-hidden="true">"</div>
+        <div>
+          <blockquote>
+            <p data-acende>Gostaria de deixar registrado meu agradecimento ao Dr. Mário Sérgio pelo excelente trabalho realizado. Um advogado extremamente competente, dedicado e transparente, que transmitiu segurança em todas as etapas do processo.</p>
+          </blockquote>
+          <p class="autor"><b>Gabriel Furtado</b> avaliação 5 estrelas no Google</p>
+        </div>
+      </div>
+
+      <div class="segunda">
+        <div aria-hidden="true"></div>
+        <div>
+          <blockquote>
+            <p>"Atendimento personalizado com agendamento específico por periodicidade ref ao processo e profissionais q no atendimento prévio realizam a triagem dos arquivos da documentação necessária para uso específico do escritório/processo. Satisfação plena no acolhimento humanizado necessário principalmente na ação previdenciária."</p>
+          </blockquote>
+          <p class="autor"><b>Fernando Cappelli</b> avaliação 5 estrelas no Google</p>
+        </div>
+        <a class="btn btn-linha" href="https://www.google.com/maps/place/Silv%C3%A9rio+da+Silva+Sociedade+de+Advogados+%7C+Dr.+M%C3%A1rio+S%C3%A9rgio+Silv%C3%A9rio+da+Silva/data=!4m7!3m6!1s0x94cdcb3633edc8eb:0x5c4d9ce18e813658!8m2!3d-23.3060834!4d-45.9709816!16s%2Fg%2F11xycldd4p!19sChIJ68jtMzbLzZQRWDaBjuGcTVw?hl=pt-BR" target="_blank" rel="noopener">Ler todas no Google <span class="seta" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao onde" id="onde-fica" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div>
+        <h2 id="t-onde">No Centro de Jacareí</h2>
+        <address class="endereco">Rua Antônio Afonso, 264<br>Centro, Jacareí, SP</address>
+        <p class="cep">CEP 12327-270</p>
+        <ul class="dados">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.7 20 4 13.3 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg><a href="tel:+5512981192239">(12) 98119-2239</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Atendimento com hora marcada</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-ouro" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Ant%C3%B4nio%20Afonso%2C%20264%20-%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012327-270" target="_blank" rel="noopener">Como chegar <span class="seta" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-linha" href="tel:+5512981192239">Ligar agora</a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa do escritório na Rua Antônio Afonso, 264, Centro, Jacareí" src="https://maps.google.com/maps?q=R.%20Ant%C3%B4nio%20Afonso%2C%20264%20-%20Centro%2C%20Jacare%C3%AD%20-%20SP%2C%2012327-270&amp;z=16&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap">
+      <div>
+        <h2 id="t-duvidas">Antes de marcar o atendimento</h2>
+      </div>
+      <div>
+        <details open>
+          <summary>Onde fica? <span class="mais" aria-hidden="true"></span></summary>
+          <p>Na Rua Antônio Afonso, 264, no Centro de Jacareí, SP, CEP 12327-270. A fachada tem colunas de madeira e a placa com o logo dourado.</p>
+        </details>
+        <details>
+          <summary>Como marco um atendimento? <span class="mais" aria-hidden="true"></span></summary>
+          <p>O atendimento é com hora marcada. Chame no WhatsApp ou ligue para (12) 98119-2239 e combine o melhor horário.</p>
+        </details>
+        <details>
+          <summary>Preciso levar algum documento? <span class="mais" aria-hidden="true"></span></summary>
+          <p>No atendimento prévio, a equipe faz a triagem dos documentos necessários para o seu caso. Se quiser adiantar, pergunte pelo WhatsApp o que separar antes de ir.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao escuro fecho" aria-labelledby="t-fecho">
+    <div class="wrap">
+      <img src="/silverio-silva-sociedade-advogados-jacarei/assets/logo.svg" width="170" height="187" alt="" loading="lazy">
+      <div>
+        <h2 id="t-fecho">Conte o seu caso e <em>marque o seu horário</em></h2>
+        <p>Mande uma mensagem no WhatsApp e agende a sua conversa no escritório do Centro de Jacareí.</p>
+        <div class="acoes">
+          <a class="btn btn-ouro" href="https://wa.me/5512981192239?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20do%20escrit%C3%B3rio%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6 1-.5l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.5 1.1 1.4 2 2.5 2.6l.5-.4c.2-.2.5-.2.7-.1l1.4.7c.2.4 0 .9-.5 1.2-.6.4-1.5.4-2.6-.1A8 8 0 0 1 8.9 11c-.4-1-.3-1.8.1-2.4z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn btn-linha" href="tel:+5512981192239">(12) 98119-2239</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="linha1">
+      <a class="marca" href="#inicio" aria-label="Voltar ao início">
+        <img src="/silverio-silva-sociedade-advogados-jacarei/assets/logo.svg" width="34" height="37" alt="">
+        <span class="marca-texto" translate="no"><span class="marca-nome">Silvério da Silva</span><span class="marca-sub">Sociedade de Advogados</span></span>
+      </a>
+      <address>R. Antônio Afonso, 264, Centro<br>Jacareí, SP, 12327-270</address>
+      <div><a href="tel:+5512981192239">(12) 98119-2239</a><br>Dr. Mário Sérgio Silvério da Silva</div>
+    </div>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<div class="barra" role="region" aria-label="Contato rápido">
+  <a class="btn btn-ouro" href="https://wa.me/5512981192239?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20do%20escrit%C3%B3rio%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2-.5.6-.6 1-.5l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.5 1.1 1.4 2 2.5 2.6l.5-.4c.2-.2.5-.2.7-.1l1.4.7c.2.4 0 .9-.5 1.2-.6.4-1.5.4-2.6-.1A8 8 0 0 1 8.9 11c-.4-1-.3-1.8.1-2.4z"/></svg>
+    Agendar no WhatsApp
+  </a>
+  <a class="btn btn-ligar" href="tel:+5512981192239" aria-label="Ligar para (12) 98119-2239">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.7 20 4 13.3 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  var calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Momento 1: a placa se revela quando entra na tela.
+  var revela = document.querySelectorAll('[data-revela]');
+  if (calmo || !('IntersectionObserver' in window)) {
+    revela.forEach(function(el){ el.classList.add('visto'); });
+  } else {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('visto'); io.unobserve(e.target); } });
+    }, {threshold: .25});
+    revela.forEach(function(el){ io.observe(el); });
+  }
+
+  // Momento 2: a citação acende palavra por palavra conforme a leitura.
+  var p = document.querySelector('[data-acende]');
+  if (!p || calmo) return;
+  var palavras = p.textContent.trim().split(/\s+/);
+  var leitura = document.createElement('span');
+  leitura.className = 'sr';
+  leitura.textContent = p.textContent.trim();
+  var visual = document.createElement('span');
+  visual.setAttribute('aria-hidden', 'true');
+  palavras.forEach(function(w, i){
+    var s = document.createElement('span');
+    s.className = 'palavra';
+    s.textContent = w;
+    visual.appendChild(s);
+    if (i < palavras.length - 1) visual.appendChild(document.createTextNode(' '));
+  });
+  p.textContent = '';
+  p.appendChild(leitura);
+  p.appendChild(visual);
+  var spans = p.querySelectorAll('.palavra');
+  var pendente = false;
+  function pinta(){
+    pendente = false;
+    var r = p.getBoundingClientRect(), vh = window.innerHeight;
+    var prog = (vh * .82 - r.top) / (r.height + vh * .32);
+    prog = Math.max(0, Math.min(1, prog));
+    var n = Math.round(prog * spans.length);
+    for (var i = 0; i < spans.length; i++) spans[i].classList.toggle('acesa', i < n);
+  }
+  window.addEventListener('scroll', function(){ if (!pendente){ pendente = true; requestAnimationFrame(pinta); } }, {passive:true});
+  window.addEventListener('resize', pinta);
+  pinta();
+})();
+</script>
+</body>
+</html>
