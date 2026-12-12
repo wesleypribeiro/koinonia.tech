@@ -11,6 +11,16 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
+  // Clientes que fecharam e ganharam domínio próprio: o endereço da demonstração leva ao site deles.
+  async redirects() {
+    return [
+      {
+        source: "/esfihou-campos-do-jordao/:path*",
+        destination: "https://www.esfihoudelivery.com.br/",
+        permanent: true,
+      },
+    ];
+  },
   // Páginas de demonstração de clientes: public/<slug>/index.html abre em /<slug>.
   // Fica em afterFiles, então as rotas do app (/, /bio, /planos) vêm antes.
   async rewrites() {
@@ -26,16 +36,6 @@ const nextConfig: NextConfig = {
         {
           source: "/cafe-da-ane-campos-do-jordao/cardapio/:path*",
           destination: "https://cafe-da-ane-cardapio.vercel.app/cafe-da-ane-campos-do-jordao/cardapio/:path*",
-        },
-        // Esfihou!: mesmo esquema, app esfihou-cardapio (Vercel).
-        {
-          source: "/esfihou-campos-do-jordao/cardapio",
-          destination:
-            "https://esfihou-cardapio.vercel.app/esfihou-campos-do-jordao/cardapio/pedir/esfihou",
-        },
-        {
-          source: "/esfihou-campos-do-jordao/cardapio/:path*",
-          destination: "https://esfihou-cardapio.vercel.app/esfihou-campos-do-jordao/cardapio/:path*",
         },
       ],
       afterFiles: [{ source: "/:slug", destination: "/:slug/index.html" }],
