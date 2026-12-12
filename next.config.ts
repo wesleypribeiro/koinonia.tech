@@ -11,16 +11,6 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
-  // Clientes que fecharam e ganharam domínio próprio: o endereço da demonstração leva ao site deles.
-  async redirects() {
-    return [
-      {
-        source: "/esfihou-campos-do-jordao/:path*",
-        destination: "https://www.esfihoudelivery.com.br/",
-        permanent: true,
-      },
-    ];
-  },
   // Páginas de demonstração de clientes: public/<slug>/index.html abre em /<slug>.
   // Fica em afterFiles, então as rotas do app (/, /bio, /planos) vêm antes.
   async rewrites() {
