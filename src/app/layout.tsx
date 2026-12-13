@@ -22,13 +22,17 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
 });
 
+const homeTitle = `Criação de Sites, Sistemas e Automação com IA | ${siteConfig.name}`;
+const homeDescription =
+  "A Koinonia Dev cria sites profissionais, lojas virtuais e sistemas sob medida e automatiza o atendimento com IA. Conheça os projetos e solicite um orçamento.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Tecnologia com propósito`,
+    default: homeTitle,
     template: `%s | ${siteConfig.name}`,
   },
-  description: siteConfig.description,
+  description: homeDescription,
   alternates: {
     canonical: "/",
   },
@@ -37,8 +41,8 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: `${siteConfig.name} — Tecnologia com propósito`,
-    description: siteConfig.description,
+    title: homeTitle,
+    description: homeDescription,
     images: [
       {
         url: "/og-image.png",
@@ -50,8 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Tecnologia com propósito`,
-    description: siteConfig.description,
+    title: homeTitle,
+    description: homeDescription,
     images: ["/og-image.png"],
   },
   icons: {
@@ -75,7 +79,8 @@ export const viewport: Viewport = {
 // Dados estruturados para o Google (só com informação que já está no site).
 const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": "Organization",
+  "@id": `${siteConfig.url}/#organization`,
   name: siteConfig.name,
   slogan: siteConfig.slogan,
   description: siteConfig.description,
@@ -85,7 +90,7 @@ const organizationJsonLd = {
   email: siteConfig.email,
   telephone: `+${siteConfig.whatsapp.number}`,
   areaServed: "BR",
-  sameAs: [siteConfig.socials.instagram],
+  sameAs: [siteConfig.socials.instagram, siteConfig.socials.linkedin],
 };
 
 // Roda antes do primeiro paint para evitar flash do tema (FOUC).

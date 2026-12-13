@@ -22,6 +22,19 @@ const differentials = [
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: siteConfig.name,
+            url: siteConfig.url,
+            inLanguage: "pt-BR",
+            publisher: { "@id": `${siteConfig.url}/#organization` },
+          }),
+        }}
+      />
       {/* 1. Hero Section - Massive Typographic Layout & Logo */}
       <section className="relative overflow-hidden pt-16 pb-24 lg:pt-28 lg:pb-32">
         {/* Ambient Mouse Spotlight */}
@@ -43,9 +56,7 @@ export default function Home() {
                 </div>
               </Reveal>
 
-              {/* Split Text Reveal logic */}
-              {/* Um h1 só, com cada linha animada separadamente */}
-              <h1 className="flex flex-col gap-2 tracking-tighter uppercase leading-[0.9]">
+              <p className="hero-slogan flex flex-col gap-2 tracking-tighter uppercase leading-[0.9]">
                 <Reveal as="span" delay={150} direction="up" fade className="block w-full text-foreground">
                   TECNOLOGIA
                 </Reveal>{" "}
@@ -56,13 +67,13 @@ export default function Home() {
                 <Reveal as="span" delay={450} direction="up" fade className="block w-full text-primary">
                   PROPÓSITO
                 </Reveal>
-              </h1>
+              </p>
 
               <Reveal delay={600} direction="up">
-                <p className="mt-8 max-w-2xl text-lg text-muted-fg sm:text-xl font-mono leading-relaxed text-pretty border-l border-primary pl-6">
-                  Desenvolvimento sob medida para empresas que precisam de sistemas sólidos,
-                  automações inteligentes e presença digital de alto nível.
-                </p>
+                <h1 className="mt-8 max-w-2xl text-lg font-normal normal-case tracking-normal text-muted-fg sm:text-xl font-mono leading-relaxed text-pretty border-l border-primary pl-6">
+                  Criação de sites e lojas virtuais, desenvolvimento de sistemas sob medida
+                  e automação com IA para empresas.
+                </h1>
               </Reveal>
 
               <Reveal delay={750} direction="up">
@@ -141,7 +152,7 @@ export default function Home() {
             <div className="tech-tag inline-block mb-4">Nossos Serviços</div>
             <h2 className="text-foreground tracking-tight">Sites, sistemas e automações para o seu negócio</h2>
             <p className="mt-5 text-lg text-muted-fg leading-relaxed text-pretty">
-              Transformamos ideias complexas em produtos digitais elegantes, escaláveis e focados em resultados.
+              Veja como podemos ajudar sua empresa a vender online, organizar pedidos e automatizar o atendimento pelo WhatsApp.
             </p>
           </Reveal>
 
@@ -168,7 +179,7 @@ export default function Home() {
             <div className="tech-tag inline-block mb-4">Projeto em Destaque</div>
             <h2 className="text-foreground tracking-tight">Portfólio</h2>
             <p className="mt-5 text-lg text-muted-fg leading-relaxed">
-              Alguns dos trabalhos de excelência que já desenvolvemos.
+              Conheça os sites que criamos para empresas de climatização, ensino de idiomas e restauração de pisos.
             </p>
           </Reveal>
 

@@ -17,7 +17,7 @@ export default function ProjectCard({
         {image ? (
           <Image
             src={image}
-            alt={title}
+            alt={`Prévia do site de ${title}`}
             fill
             sizes="(min-width: 1280px) 1152px, 100vw"
             className="object-cover object-top"

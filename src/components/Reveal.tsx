@@ -87,7 +87,7 @@ export default function Reveal({
 
   // Render children immediately, GSAP handles the initial state (autoAlpha: 0/1) based on the timeline
   return (
-    <Tag ref={container} className={`${fade ? "invisible" : ""} ${className}`}>
+    <Tag ref={container} className={className}>
       {children}
     </Tag>
   );
