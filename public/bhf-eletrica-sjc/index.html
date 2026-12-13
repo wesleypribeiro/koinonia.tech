@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>BHF Elétrica | Eletricista no Jardim Sul, São José dos Campos</title>
+<meta name="description" content="Eletricista no Jardim Sul, em São José dos Campos. Instalação e ajustes elétricos em casa e apartamento. Nota 5,0 com 24 avaliações no Google.">
+<meta name="theme-color" content="#0D0F14">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="BHF Elétrica | Eletricista em São José dos Campos">
+<meta property="og:description" content="Serviço elétrico feito com zelo e capricho. Nota 5,0 com 24 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/bhf-eletrica-sjc/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0F14'/%3E%3Crect x='14' y='14' width='9' height='36' rx='2' fill='%23F26B2E'/%3E%3Ctext x='29' y='47' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='34' fill='%23F3F2EF'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/bhf-eletrica-sjc/assets/quadro-de-comando.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "BHF Elétrica",
+  "image": "assets/og.jpg",
+  "telephone": "+55 12 99771-2820",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Maurício Cardoso, 55",
+    "addressLocality": "São José dos Campos",
+    "addressRegion": "SP",
+    "postalCode": "12236-495",
+    "addressCountry": "BR"
+  },
+  "areaServed": "São José dos Campos",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "24",
+    "bestRating": "5"
+  }
+}
+</script>
+<style>
+:root{
+  /* Paleta tirada das fotos da ficha: o laranja do quadro de comando (#BB4B23),
+     o azul-marinho do uniforme (#13161D) e o azul do cabo (#476D98). */
+  --fundo:#0D0F14; --placa:#14171E; --placa-2:#1B1F28; --branco:#F3F2EF;
+  --cinza:#A2A5AD; --cinza-2:#7F838D;
+  --destaque:#F26B2E; --destaque-2:#D9551A; --sobre-destaque:#0B0C0E;
+  --aco:#7FA3CC;
+  --linha:rgba(255,255,255,.09); --linha-2:rgba(255,255,255,.16);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --wrap:1240px; --gutter:clamp(20px,4.4vw,56px);
+  --r:6px; --r-lg:10px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px;color-scheme:dark}
+a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.num{font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--fundo);color:var(--branco);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{width:100%;max-width:calc(var(--wrap) + var(--gutter)*2);margin-inline:auto;padding-inline:var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:absolute;left:16px;top:-60px;z-index:100;background:var(--destaque);color:var(--sobre-destaque);padding:12px 18px;border-radius:var(--r);font-weight:600;text-decoration:none;transition:top .2s var(--mola)}
+.pular:focus{top:12px}
+:focus-visible{outline:2px solid var(--destaque);outline-offset:3px;border-radius:4px}
+
+/* rótulo de circuito, como as etiquetas "DJ 17" do quadro nas fotos */
+.rotulo{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.rotulo b{font-weight:500;color:var(--sobre-destaque);background:var(--destaque);padding:3px 7px 2px;border-radius:3px;letter-spacing:.08em}
+
+/* botões */
+.btn{--bg:var(--destaque);--fg:var(--sobre-destaque);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--r);background:var(--bg);color:var(--fg);font:600 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;transition:transform .35s var(--mola),background-color .25s,border-color .25s,box-shadow .35s var(--mola);will-change:transform}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px);background:#FF7A3D;box-shadow:0 10px 30px -12px rgba(242,107,46,.7)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.1s}
+.btn--linha{--bg:transparent;--fg:var(--branco);border-color:var(--linha-2)}
+.btn--linha:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.32);box-shadow:none}
+.link{color:var(--branco);text-decoration:none;background:linear-gradient(var(--destaque),var(--destaque)) 0 100%/0 1.5px no-repeat;transition:background-size .4s var(--mola);padding-bottom:2px}
+.link:hover{background-size:100% 1.5px}
+
+/* topo */
+.topo{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.topo.rolou{background:rgba(13,15,20,.82);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-color:var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.marca{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.marca i{display:block;width:7px;height:26px;border-radius:2px;background:var(--destaque)}
+.marca b{font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1}
+.marca span{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza);line-height:1;padding-top:3px}
+.topo nav{display:flex;align-items:center;gap:28px}
+.topo nav a.link{font-size:15px;color:var(--cinza)}
+.topo nav a.link:hover{color:var(--branco)}
+.topo .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* abertura */
+.abertura{position:relative;min-height:100svh;display:grid;align-items:center;padding:112px 0 56px;overflow:hidden}
+.abertura .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,80px);align-items:center}
+.abertura h1{font-weight:800;font-size:clamp(56px,8.4vw,132px);line-height:.9;letter-spacing:-.055em;margin:26px 0 0}
+.abertura h1 .pt{color:var(--destaque)}
+.chamada{font-weight:500;font-size:clamp(24px,2.5vw,36px);line-height:1.15;letter-spacing:-.025em;margin-top:26px;max-width:18ch}
+.abertura .texto{color:var(--cinza);max-width:46ch;margin-top:20px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.capa{position:relative;aspect-ratio:3/4;max-height:calc(100svh - 168px);justify-self:end;width:100%;border-radius:var(--r-lg);overflow:hidden;background:var(--placa)}
+.capa img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.capa::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);pointer-events:none}
+.capa .selo{position:absolute;left:16px;bottom:16px;right:16px;display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(13,15,20,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--linha);border-radius:var(--r)}
+.selo strong{font-size:30px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.selo .estrelas{display:flex;gap:2px;color:var(--destaque)}
+.selo .estrelas svg{width:14px;height:14px}
+.selo small{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin-top:4px}
+
+/* placar */
+.placar{border-block:1px solid var(--linha);background:var(--placa)}
+.placar .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.placar div.item{padding:30px 0 30px 28px;border-left:1px solid var(--linha)}
+.placar div.item:first-child{border-left:0;padding-left:0}
+.placar .num{font-weight:700;font-size:clamp(30px,3.2vw,44px);letter-spacing:-.04em;line-height:1}
+.placar .num em{font-style:normal;color:var(--destaque)}
+.placar p{font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin-top:10px}
+
+/* seções */
+section.bloco{padding:clamp(88px,11vw,152px) 0}
+.cab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+h2{font-weight:700;font-size:clamp(38px,4.8vw,68px);line-height:1;letter-spacing:-.045em;margin-top:18px}
+h2 .fraco{color:var(--cinza-2)}
+.cab p{color:var(--cinza);max-width:52ch}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px)}
+.sobre .paragrafos{display:grid;gap:22px;font-size:clamp(18px,1.5vw,21px);line-height:1.55;color:#D9D8D4;padding-top:6px}
+.sobre .paragrafos p:last-child{color:var(--branco)}
+.sobre .paragrafos a{white-space:nowrap}
+
+/* serviços */
+.servicos{background:var(--placa);border-block:1px solid var(--linha)}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--linha-2)}
+.serv{position:relative;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;padding:34px 32px 36px 0;border-bottom:1px solid var(--linha)}
+.serv:nth-child(even){padding-left:32px;border-left:1px solid var(--linha)}
+.serv .ic{grid-row:span 2;width:46px;height:46px;border-radius:var(--r);display:grid;place-items:center;border:1px solid var(--linha-2);color:var(--destaque);transition:transform .45s var(--mola),background-color .3s,border-color .3s}
+.serv .ic svg{width:22px;height:22px}
+.serv:hover .ic{transform:translateY(-2px);background:rgba(242,107,46,.1);border-color:rgba(242,107,46,.45)}
+.serv h3{font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.serv p{color:var(--cinza)}
+.serv .dj{position:absolute;top:36px;right:0;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--cinza-2)}
+.serv:nth-child(odd) .dj{right:32px}
+
+/* fotos */
+.galeria{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:auto auto;gap:16px}
+.galeria figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.galeria .f1{grid-row:span 2}
+.quadro{position:relative;overflow:hidden;border-radius:var(--r-lg);background:var(--placa)}
+.quadro img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--mola)}
+.quadro:hover img{transform:scale(1.025)}
+.f1 .quadro{flex:1;min-height:0}
+.f1 .quadro img{position:absolute;inset:0;object-position:50% 38%}
+.serv h3{padding-right:64px}
+.f2 .quadro{aspect-ratio:16/9}
+.f3 .quadro{aspect-ratio:4/3}
+.f3 .quadro img{object-position:50% 40%}
+figcaption{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza);display:flex;gap:10px}
+figcaption span{color:var(--destaque)}
+/* momento: a foto revela do cinza para a cor, uma vez, quando entra na tela */
+.revela .pb{position:absolute;inset:0;z-index:1;transition:opacity 1.6s cubic-bezier(.4,0,.2,1) .15s}
+.revela.vista .pb{opacity:0}
+
+/* avaliações */
+.citacao{max-width:22ch;font-weight:600;font-size:clamp(32px,4.3vw,62px);line-height:1.08;letter-spacing:-.04em;margin:0}
+.citacao .w{opacity:.22;transition:opacity .5s var(--mola)}
+.citacao.acesa .w{opacity:1}
+.autor{display:flex;align-items:center;gap:14px;margin-top:30px;color:var(--cinza);font-size:15px}
+.autor .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--placa-2);border:1px solid var(--linha-2);font-weight:600;color:var(--branco)}
+.autor b{display:block;color:var(--branco);font-weight:600}
+.cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,96px)}
+.cartao{margin:0;padding:28px;border:1px solid var(--linha);border-radius:var(--r-lg);background:var(--placa);display:flex;flex-direction:column;gap:22px;transition:transform .45s var(--mola),border-color .3s}
+.cartao:hover{transform:translateY(-2px);border-color:var(--linha-2)}
+.cartao .estrelas{display:flex;gap:3px;color:var(--destaque)}
+.cartao .estrelas svg{width:15px;height:15px}
+.cartao blockquote{margin:0;font-size:17px;line-height:1.6;color:#DCDBD7;flex:1}
+.cartao figcaption{text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:15px;color:var(--branco);font-weight:600}
+.fonte{margin-top:28px;color:var(--cinza);font-size:15px}
+
+/* onde fica */
+.onde{background:var(--placa);border-block:1px solid var(--linha)}
+.onde .grade{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:stretch}
+.endereco{font-weight:600;font-size:clamp(28px,3vw,40px);line-height:1.12;letter-spacing:-.035em;margin-top:28px;font-style:normal}
+.endereco span{display:block;color:var(--cinza);font-weight:400;font-size:.55em;letter-spacing:-.01em;margin-top:12px;line-height:1.4}
+.contato{display:grid;gap:0;margin-top:32px;border-top:1px solid var(--linha)}
+.contato a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--linha);text-decoration:none;min-height:44px;transition:color .2s}
+.contato a span:first-child{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza)}
+.contato a span:last-child{font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.contato a svg{width:16px;height:16px;transition:transform .35s var(--mola);color:var(--destaque)}
+.contato a:hover svg{transform:translateX(3px)}
+.mapa{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:440px;border:1px solid var(--linha);background:var(--placa-2)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) invert(.9) hue-rotate(180deg) contrast(.9)}
+
+/* dúvidas */
+.duvidas .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px)}
+.faq{border-top:1px solid var(--linha-2)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--linha-2);display:grid;place-items:center;transition:transform .4s var(--mola),background-color .25s,border-color .25s}
+.faq summary .mais svg{width:14px;height:14px}
+.faq summary:hover .mais{border-color:var(--destaque)}
+.faq details[open] summary .mais{transform:rotate(45deg);background:var(--destaque);color:var(--sobre-destaque);border-color:var(--destaque)}
+.faq .resp{padding:0 56px 28px 0;color:var(--cinza);max-width:60ch}
+
+/* fecho */
+.fecho{padding:clamp(96px,12vw,168px) 0;position:relative;overflow:hidden;border-top:1px solid var(--linha)}
+.fecho .wrap{position:relative}
+.fecho h2{font-size:clamp(46px,7.4vw,116px);line-height:.94;letter-spacing:-.055em;max-width:13ch;margin-top:22px}
+.fecho h2 em{font-style:normal;color:var(--destaque)}
+.fecho .tel{margin-top:22px;color:var(--cinza);font-size:18px}
+.fecho .tel a{color:var(--branco)}
+
+/* rodapé */
+.rodape{border-top:1px solid var(--linha);padding:44px 0 120px}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:28px}
+.rodape p{color:var(--cinza);font-size:14.5px;max-width:52ch}
+.rodape .aviso{font-size:13.5px;color:var(--cinza-2);margin-top:10px}
+
+/* barra do celular */
+.barra{display:none}
+
+/* entrada da abertura */
+@media (prefers-reduced-motion:no-preference){
+  .entra{opacity:0;transform:translateY(18px);animation:entra .9s var(--mola) forwards;animation-delay:calc(var(--i,0)*90ms + 80ms)}
+  .capa.entra{transform:translateY(0) scale(.97);animation-name:entraFoto;animation-duration:1.2s}
+  @keyframes entra{to{opacity:1;transform:none}}
+  @keyframes entraFoto{to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .revela .pb{opacity:0}
+  .citacao .w{opacity:1}
+}
+
+/* responsivo */
+@media (max-width:1024px){
+  .topo nav a.link{display:none}
+  .abertura .wrap{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}
+}
+@media (max-width:820px){
+  .abertura{padding:96px 0 40px;min-height:auto}
+  .abertura .wrap{grid-template-columns:1fr;gap:36px}
+  .capa{justify-self:stretch;aspect-ratio:4/5;max-height:none}
+  .cab,.sobre .wrap,.onde .grade,.duvidas .wrap{grid-template-columns:1fr}
+  .cab{align-items:start}
+  .lista{grid-template-columns:1fr}
+  .serv,.serv:nth-child(even){padding:28px 0 30px;border-left:0}
+  .serv .dj,.serv:nth-child(odd) .dj{right:0;top:30px}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria .f1{grid-column:1/-1;grid-row:auto}
+  .f1 .quadro{aspect-ratio:4/5}
+  .cartoes{grid-template-columns:1fr}
+  .mapa{min-height:340px}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .topo .wrap{height:64px}
+  .topo .btn{display:none}
+  .placar .wrap{grid-template-columns:1fr}
+  .placar div.item,.placar div.item:first-child{padding:22px 0;border-left:0;border-top:1px solid var(--linha)}
+  .placar div.item:first-child{border-top:0}
+  .acoes .btn{width:100%}
+  .galeria{grid-template-columns:1fr}
+  .f2 .quadro,.f3 .quadro{aspect-ratio:4/3}
+  .faq .resp{padding-right:0}
+  .barra{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:8px;padding:8px;background:rgba(20,23,30,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--linha-2);border-radius:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.8)}
+  .barra .btn{flex:1;min-height:48px;padding:0 14px;font-size:15px}
+  .barra .btn--linha{flex:0 0 auto}
+}
+</style>
+</head>
+<body>
+<!-- Direção: modelo escuro (eletricista), paleta das fotos da ficha (laranja do quadro, marinho do uniforme),
+     Geist e Geist Mono, rótulos de circuito como as etiquetas "DJ" dos disjuntores nas fotos.
+     Momentos: a foto da galeria revela do cinza para a cor; a avaliação em destaque acende palavra por palavra. -->
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="BHF Elétrica, início"><i aria-hidden="true"></i><b>BHF</b><span>Elétrica</span></a>
+    <nav aria-label="Principal">
+      <a class="link" href="#servicos">Serviços</a>
+      <a class="link" href="#avaliacoes">Avaliações</a>
+      <a class="link" href="#onde-fica">Onde fica</a>
+      <a class="btn" href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.53-3.93-4.67-4.11-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <p class="rotulo entra" style="--i:0"><b aria-hidden="true">DJ 01</b> Eletricista · Jardim Sul, São José dos Campos</p>
+        <h1 id="titulo" class="entra" style="--i:1">BHF<br>Elétrica<span class="pt" aria-hidden="true">.</span></h1>
+        <p class="chamada entra" style="--i:2">Serviço elétrico feito com zelo e capricho.</p>
+        <p class="texto entra" style="--i:3">Na R. Maurício Cardoso, 55, no Jardim Sul, em São José dos Campos. Instalação e ajustes na parte elétrica de casas e apartamentos. São 24 avaliações no Google, com média 5,0.</p>
+        <div class="acoes entra" style="--i:4">
+          <a class="btn" href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.950 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.53-3.930-4.67-4.11-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
+            Pedir orçamento
+          </a>
+          <a class="btn btn--linha" href="tel:+5512997712820">Ligar agora</a>
+        </div>
+      </div>
+      <div class="capa entra" style="--i:2">
+        <img src="/bhf-eletrica-sjc/assets/quadro-de-comando.jpg" width="960" height="1280" alt="Mãos apertando um borne com chave de fenda isolada em um quadro de comando com contatores e cabos vermelhos" fetchpriority="high">
+        <div class="selo" aria-hidden="true">
+          <strong>5,0</strong>
+          <div>
+            <div class="estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
+            <small>24 avaliações no Google</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="placar" role="region" aria-label="Resumo">
+    <div class="wrap">
+      <div class="item"><p class="num">5,0<em>/5</em></p><p>Nota média no Google</p></div>
+      <div class="item"><p class="num">24</p><p>Avaliações de clientes</p></div>
+      <div class="item"><p class="num">Jardim Sul</p><p>São José dos Campos, SP</p></div>
+    </div>
+  </div>
+
+  <section class="bloco sobre" aria-labelledby="sobre-t">
+    <div class="wrap">
+      <div>
+        <p class="rotulo"><b aria-hidden="true">DJ 02</b> Quem atende</p>
+        <h2 id="sobre-t">O eletricista do Jardim Sul.</h2>
+      </div>
+      <div class="paragrafos">
+        <p>A BHF Elétrica fica na R. Maurício Cardoso, 55, no Jardim Sul, em São José dos Campos. Quem atende é o Fabio, o nome que aparece nas avaliações do Google.</p>
+        <p>O trabalho vai da instalação de luminárias ao ajuste da parte elétrica de casas e apartamentos. Os clientes elogiam a pontualidade, a educação e o cuidado em tirar cada dúvida sobre a instalação.</p>
+        <p>Para pedir um orçamento, é só chamar no WhatsApp: <a class="link" href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">(12) 99771-2820</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco servicos" id="servicos" aria-labelledby="serv-t">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <p class="rotulo"><b aria-hidden="true">DJ 03</b> Serviços</p>
+          <h2 id="serv-t">O que a BHF faz. <span class="fraco">Em casa e no prédio.</span></h2>
+        </div>
+        <p>Serviços que aparecem nas avaliações e nas fotos da ficha do Google. Para outro tipo de trabalho, vale perguntar no WhatsApp.</p>
+      </div>
+      <div class="lista">
+        <article class="serv">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="m12.5 11-2 3.5h3l-2 3.5"/></svg></span>
+          <h3>Elétrica residencial</h3>
+          <p>Instalação e ajustes na parte elétrica de casas e apartamentos.</p>
+          <span class="dj" aria-hidden="true">DJ 3.1</span>
+        </article>
+        <article class="serv">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v5"/><path d="M6 15a6 6 0 0 1 12 0Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></svg></span>
+          <h3>Iluminação e luminárias</h3>
+          <p>Pendentes, spots embutidos no gesso e arandelas de parede.</p>
+          <span class="dj" aria-hidden="true">DJ 3.2</span>
+        </article>
+        <article class="serv">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6"/><circle cx="12" cy="11" r="2"/><path d="M10.2 11.8C7 13 4 12.6 2.5 11.5 5 10 8 9.6 10.3 10.3"/><path d="M13.8 11.8c3.2 1.2 6.2.8 7.7-.3-2.5-1.5-5.5-1.9-7.8-1.2"/><path d="M9 15.5h6l-.8 2.5H9.8Z"/></svg></span>
+          <h3>Ventilador de teto</h3>
+          <p>Instalação de ventilador de teto com luminária.</p>
+          <span class="dj" aria-hidden="true">DJ 3.3</span>
+        </article>
+        <article class="serv">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 9h16M4 15h16"/><path d="M8 5.5v1.5M12 5.5v1.5M16 5.5v1.5M8 11.5v1.5M12 11.5v1.5M16 11.5v1.5"/></svg></span>
+          <h3>Quadros elétricos</h3>
+          <p>Trabalho em quadros de comando e de distribuição, com disjuntores e contatores.</p>
+          <span class="dj" aria-hidden="true">DJ 3.4</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco fotos" aria-labelledby="fotos-t">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <p class="rotulo"><b aria-hidden="true">DJ 04</b> Trabalhos</p>
+          <h2 id="fotos-t">Fotos de serviços feitos.</h2>
+        </div>
+        <p>Imagens publicadas na ficha da BHF Elétrica no Google.</p>
+      </div>
+      <div class="galeria">
+        <figure class="f1">
+          <div class="quadro revela" id="revela">
+            <img class="pb" src="/bhf-eletrica-sjc/assets/luminaria-pendente-pb.jpg" width="1200" height="1600" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <img src="/bhf-eletrica-sjc/assets/luminaria-pendente.jpg" width="1200" height="1600" alt="Luminária pendente de palha acesa em sala com parede azul-escura, sanca de gesso e spots embutidos" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>01</span> Pendente e spots na sala</figcaption>
+        </figure>
+        <figure class="f2">
+          <div class="quadro"><img src="/bhf-eletrica-sjc/assets/sanca-com-spots.jpg" width="1170" height="621" alt="Sanca de gesso com spots embutidos e luminária de LED quadrada sobre a mesa de jantar" loading="lazy" decoding="async"></div>
+          <figcaption><span>02</span> Sanca com spots e LED</figcaption>
+        </figure>
+        <figure class="f3">
+          <div class="quadro"><img src="/bhf-eletrica-sjc/assets/quadro-predial.jpg" width="899" height="1470" alt="Eletricista com roupa de proteção operando bases de fusível em um quadro elétrico predial" loading="lazy" decoding="async"></div>
+          <figcaption><span>03</span> Quadro elétrico predial</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco avaliacoes" id="avaliacoes" aria-labelledby="aval-t" style="border-top:1px solid var(--linha)">
+    <div class="wrap">
+      <p class="rotulo"><b aria-hidden="true">DJ 05</b> Avaliações no Google</p>
+      <h2 id="aval-t" class="sr">O que dizem os clientes</h2>
+      <figure style="margin:40px 0 0">
+        <blockquote class="citacao" id="citacao" lang="pt-BR">"Fabio é um ótimo profissional. Atencioso, simpático, pontual. Executou o serviço com zelo e capricho."</blockquote>
+        <figcaption class="autor"><span class="av" aria-hidden="true">U</span><span><b>Udo Maindok</b>5 estrelas no Google</span></figcaption>
+      </figure>
+      <div class="cartoes">
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
+          <blockquote>"Fabio muito educado e prestativo, serviço rapido e de qualidade. Recomendo!"</blockquote>
+          <figcaption>José andrade</figcaption>
+        </figure>
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
+          <blockquote>"Quero agradecer ao Fábio pelo ajuste na parte elétrica aqui do apto. Recomendo a todos! Ótimo profissional."</blockquote>
+          <figcaption>Willian H</figcaption>
+        </figure>
+        <figure class="cartao">
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
+          <blockquote>"Fabio é um cara muito prestativo, muito capacitado para todos os serviços, com certeza vamos entrar em contato com ele se precisar de alguma coisa. Super recomendo."</blockquote>
+          <figcaption>Pedro Olivi</figcaption>
+        </figure>
+      </div>
+      <p class="fonte">Nota 5,0 com 24 avaliações. <a class="link" href="https://www.google.com/maps/place/BHF+El%C3%A9trica/data=!4m7!3m6!1s0x4e0562f40002a489:0xcc05da08f32c3ac3!8m2!3d-23.2498228!4d-45.8961337!16s%2Fg%2F11vxh8xyrn!19sChIJiaQCAPRiBU4Rwzos8wjaBcw?hl=pt-BR" target="_blank" rel="noopener">Ler todas no Google</a></p>
+    </div>
+  </section>
+
+  <section class="bloco onde" id="onde-fica" aria-labelledby="onde-t">
+    <div class="wrap grade">
+      <div>
+        <p class="rotulo"><b aria-hidden="true">DJ 06</b> Onde fica</p>
+        <h2 id="onde-t">No Jardim Sul, em São José.</h2>
+        <address class="endereco">R. Maurício Cardoso, 55<span>Jardim Sul, São José dos Campos, SP<br>CEP 12236-495</span></address>
+        <div class="contato">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Maur%C3%ADcio%20Cardoso%2C%2055%20-%20Jardim%20Sul%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012236-495" target="_blank" rel="noopener"><span>Rota</span><span>Como chegar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span>WhatsApp</span><span>(12) 99771-2820 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a href="tel:+5512997712820"><span>Telefone</span><span>Ligar agora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe src="https://maps.google.com/maps?q=R.%20Maur%C3%ADcio%20Cardoso%2C%2055%20-%20Jardim%20Sul%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012236-495&amp;z=16&amp;output=embed" title="Mapa da BHF Elétrica na R. Maurício Cardoso, 55, Jardim Sul, São José dos Campos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco duvidas" aria-labelledby="duv-t">
+    <div class="wrap">
+      <div>
+        <p class="rotulo"><b aria-hidden="true">DJ 07</b> Dúvidas</p>
+        <h2 id="duv-t">Perguntas antes de chamar.</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Onde fica? <span class="mais" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Na R. Maurício Cardoso, 55, no Jardim Sul, em São José dos Campos, SP. CEP 12236-495.</p>
+        </details>
+        <details>
+          <summary>Atende em apartamento? <span class="mais" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Sim. Entre as avaliações do Google há serviço feito em casa e em apartamento, como o ajuste na parte elétrica de um apto.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento? <span class="mais" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Pelo WhatsApp ou por ligação no (12) 99771-2820. Conte o que precisa e, se puder, mande uma foto do local.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="fecho-t">
+    <div class="wrap">
+      <p class="rotulo"><b aria-hidden="true">DJ 08</b> Orçamento</p>
+      <h2 id="fecho-t">Precisa de um eletricista? <em>Chame o Fabio.</em></h2>
+      <p class="tel">WhatsApp e telefone: <a class="link" href="tel:+5512997712820">(12) 99771-2820</a></p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.53-3.93-4.67-4.11-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <a class="marca" href="#conteudo" aria-label="BHF Elétrica, voltar ao início"><i aria-hidden="true"></i><b>BHF</b><span>Elétrica</span></a>
+      <p style="margin-top:14px">Eletricista · R. Maurício Cardoso, 55, Jardim Sul, São José dos Campos, SP · (12) 99771-2820</p>
+      <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barra" aria-label="Contato rápido" role="region">
+  <a class="btn" href="https://wa.me/5512997712820?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20BHF%20El%C3%A9trica%20e%20queria%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.450 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.53-3.93-4.67-4.11-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
+    Chamar no WhatsApp
+  </a>
+  <a class="btn btn--linha" href="tel:+5512997712820" aria-label="Ligar para (12) 99771-2820">Ligar</a>
+</div>
+
+<script>
+(function(){
+  var topo=document.getElementById('topo');
+  var marcar=function(){topo.classList.toggle('rolou',window.scrollY>24)};
+  marcar();window.addEventListener('scroll',marcar,{passive:true});
+
+  var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Avaliação em destaque: cada palavra acende em sequência, uma vez.
+  var c=document.getElementById('citacao');
+  if(c && !calmo && 'IntersectionObserver' in window){
+    var texto=c.textContent;
+    var vis=document.createElement('span');vis.setAttribute('aria-hidden','true');
+    texto.split(' ').forEach(function(p,i){
+      var s=document.createElement('span');s.className='w';s.style.transitionDelay=(i*45)+'ms';s.textContent=p;
+      vis.appendChild(s);vis.appendChild(document.createTextNode(' '));
+    });
+    var leitor=document.createElement('span');leitor.className='sr';leitor.textContent=texto;
+    c.textContent='';c.appendChild(leitor);c.appendChild(vis);
+    new IntersectionObserver(function(e,o){e.forEach(function(x){if(x.isIntersecting){c.classList.add('acesa');o.disconnect()}})},{threshold:.6}).observe(c);
+  }
+  // Foto da galeria: revela do cinza para a cor, uma vez.
+  var r=document.getElementById('revela');
+  if(r){
+    if(calmo || !('IntersectionObserver' in window)){r.classList.add('vista')}
+    else new IntersectionObserver(function(e,o){e.forEach(function(x){if(x.isIntersecting){r.classList.add('vista');o.disconnect()}})},{threshold:.45}).observe(r);
+  }
+})();
+</script>
+</body>
+</html>
