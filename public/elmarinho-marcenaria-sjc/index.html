@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Elmarinho Marcenaria | Móveis planejados em São José dos Campos</title>
+<meta name="description" content="Marcenaria na Vila Rica, em São José dos Campos. Móveis planejados para casa e empresa, em todos os tipos de madeira. Nota 5,0 em 23 avaliações no Google.">
+<meta name="theme-color" content="#362012">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Elmarinho Marcenaria | São José dos Campos">
+<meta property="og:description" content="Móveis planejados para casa e empresa, em todos os tipos de madeira. Nota 5,0 em 23 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/elmarinho-marcenaria-sjc/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/elmarinho-marcenaria-sjc/assets/favicon.png">
+<link rel="apple-touch-icon" href="/elmarinho-marcenaria-sjc/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/elmarinho-marcenaria-sjc/assets/balcao-de-madeira.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Elmarinho Marcenaria",
+  "description": "Móveis planejados e modernos, em todos os tipos de madeira.",
+  "image": "assets/balcao-de-madeira.jpg",
+  "logo": "assets/logo-elmarinho.jpg",
+  "telephone": "+55 12 99704-3642",
+  "email": "elmarinhomarcenaria@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Ipatinga, 180 (Jardim Santa Fe)",
+    "addressLocality": "São José dos Campos",
+    "addressRegion": "SP",
+    "postalCode": "12228-850",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://www.instagram.com/elmarinhomarcenaria",
+    "http://www.facebook.com/elmarinhomarcenaria"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "23"
+  }
+}
+</script>
+<style>
+/*
+  Identidade: logo e paleta tirados da foto de perfil do Instagram (@elmarinhomarcenaria):
+  letreiro ELMARINHO sobre madeira. magick -colors 6 deu #362012 #5D2C15 #9E5C25 #A15929 #D6AB40 #E5D092.
+  A foto de capa (balcão de madeira) deu os mesmos tons (#361E11 #9E5E2B #C89659 #D7BC96).
+*/
+:root{
+  --papel:#F7F1E6; --papel-2:#EFE5D3; --papel-3:#E6D8BF;
+  --tinta:#21150C; --cinza:#5E5045; --linha:rgba(33,21,12,.12);
+  --madeira:#362012; --madeira-2:#4A2B17; --nogueira:#5D2C15;
+  --destaque:#8A4A1B; --destaque-2:#6F3A13;
+  --ouro:#D6AB40; --palha:#E5D092;
+  --mola:cubic-bezier(.32,.72,0,1);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1200px; --gut:clamp(20px,5vw,56px);
+  --r:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.65;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:380;color:var(--tinta);text-wrap:balance}
+h2{font-size:clamp(34px,4.3vw,60px);line-height:1.04;letter-spacing:-.02em;font-variation-settings:"opsz" 120}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.01em;font-variation-settings:"opsz" 48}
+p{margin:0;text-wrap:pretty}
+em{font-style:italic}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.rotulo{font-family:var(--sans);line-height:1.4;display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--destaque)}
+.rotulo::before{content:"";width:28px;height:1px;background:currentColor}
+.secao{padding-block:clamp(88px,11vw,148px)}
+.secao-topo{display:grid;gap:20px;max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.secao-topo p{color:var(--cinza);font-size:18px;max-width:58ch}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.pular{position:absolute;left:16px;top:-80px;z-index:100;background:var(--madeira);color:var(--papel);padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+.pular:focus{top:16px}
+
+/* Botões */
+.btn{--bg:var(--madeira);--fg:#FBF6EC;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--bg);color:var(--fg);font:600 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;transition:transform .35s var(--mola),background-color .25s,box-shadow .35s var(--mola);touch-action:manipulation}
+.btn svg{width:20px;height:20px;flex:none;transition:transform .35s var(--mola)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(54,32,18,.55)}
+.btn:hover svg{transform:translateX(2px)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn-zap{--bg:var(--destaque);--fg:#fff}
+.btn-zap:hover{--bg:var(--destaque-2)}
+.btn-linha{--bg:transparent;--fg:var(--tinta);border-color:rgba(33,21,12,.28)}
+.btn-linha:hover{--bg:var(--papel-2)}
+.link-seta{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:2px;transition:background-size .4s var(--mola)}
+.link-seta:hover{background-size:100% 1px}
+
+/* Topo */
+.topo{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none}
+.topo .wrap{display:flex;justify-content:center}
+.pilula{pointer-events:auto;display:flex;align-items:center;gap:8px;width:100%;max-width:960px;padding:8px 8px 8px 10px;border-radius:999px;background:rgba(247,241,230,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--linha);box-shadow:0 12px 32px -18px rgba(54,32,18,.45)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
+.marca img{width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--papel),0 0 0 3px rgba(54,32,18,.25)}
+.marca b{font-family:var(--serif);font-weight:500;font-size:19px;letter-spacing:-.01em;line-height:1.05}
+.marca small{display:block;font:600 11px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;color:var(--cinza);transition:color .2s,background-color .2s}
+.menu a:hover{color:var(--tinta);background:var(--papel-2)}
+.pilula .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* Abertura */
+.abertura{min-height:100svh;display:flex;align-items:center;padding-top:120px;padding-bottom:clamp(48px,6vw,80px)}
+.abertura .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,88px);align-items:center}
+.abertura h1{font-size:clamp(50px,6.4vw,96px);line-height:.98;letter-spacing:-.03em;font-weight:340;font-variation-settings:"opsz" 144;margin-top:22px}
+.abertura h1 em{display:block;color:var(--destaque);font-weight:300}
+.chamada{margin-top:26px;font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.3;font-weight:400;letter-spacing:-.01em;max-width:24ch}
+.abertura .texto{margin-top:18px;color:var(--cinza);max-width:50ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.selo{display:flex;align-items:center;gap:14px;margin-top:34px;padding-top:24px;border-top:1px solid var(--linha);font-size:15px;color:var(--cinza)}
+.selo strong{font-family:var(--serif);font-size:34px;font-weight:400;color:var(--tinta);line-height:1}
+.estrelas{display:flex;gap:2px;color:var(--ouro)}
+.estrelas svg{width:18px;height:18px}
+.moldura{position:relative;padding:14px;border:1px solid rgba(54,32,18,.22);border-radius:calc(var(--r) + 14px)}
+.moldura .foto{border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.6;background:var(--papel-3)}
+.moldura .foto img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.moldura .etiqueta{position:absolute;left:-18px;bottom:44px;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border-radius:999px;background:var(--madeira);color:var(--papel);font-size:14px;font-weight:600;box-shadow:0 18px 34px -16px rgba(33,21,12,.6)}
+.etiqueta img{width:36px;height:36px;border-radius:50%}
+
+/* Entrada da abertura (uma vez, ao carregar) */
+@media (prefers-reduced-motion:no-preference){
+  [data-entra]{opacity:0;transform:translateY(18px);animation:entra .9s var(--mola) forwards;animation-delay:calc(var(--i,0)*90ms + 80ms)}
+  .moldura[data-entra]{transform:translateY(24px) scale(.985)}
+  @keyframes entra{to{opacity:1;transform:none}}
+}
+
+/* Faixa de prova */
+.faixa{background:var(--madeira);color:var(--palha)}
+.faixa ul{list-style:none;margin:0;padding:clamp(28px,4vw,44px) 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.faixa li{display:grid;gap:6px;padding-left:20px;border-left:1px solid rgba(229,208,146,.22)}
+.faixa b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.05;color:#FBF3DF}
+.faixa span{font-size:14px;color:#D9C9A4}
+
+/* Sobre */
+.sobre .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,110px);align-items:start}
+.sobre .paragrafos{display:grid;gap:20px;font-size:18px;color:#3B2C21}
+.sobre .paragrafos a{font-weight:600;color:var(--destaque);text-underline-offset:3px}
+.sobre aside{position:sticky;top:120px}
+.sobre blockquote{margin:36px 0 0;padding:28px 0 0;border-top:1px solid var(--linha)}
+.sobre blockquote p{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.4vw,30px);line-height:1.3;font-weight:350}
+.sobre cite{display:block;margin-top:14px;font-style:normal;font-size:14px;font-weight:600;color:var(--cinza)}
+
+/* Serviços */
+.servicos{background:var(--papel-2)}
+.lista-servicos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.lista-servicos li{grid-column:span 2;position:relative;display:grid;align-content:start;gap:12px;min-height:220px;padding:30px 28px;background:var(--papel);border:1px solid var(--linha);border-radius:var(--r);transition:transform .4s var(--mola),box-shadow .4s var(--mola),border-color .3s}
+.lista-servicos li:nth-child(4),.lista-servicos li:nth-child(5){grid-column:span 3}
+.lista-servicos li:hover{transform:translateY(-2px);box-shadow:0 20px 40px -28px rgba(54,32,18,.5);border-color:rgba(138,74,27,.35)}
+.lista-servicos .num{font:500 13px/1 var(--sans);letter-spacing:.1em;color:var(--destaque)}
+.lista-servicos p{color:var(--cinza);font-size:16px}
+.lista-servicos .origem{margin-top:auto;font-size:13px;color:#7A6A5C}
+.lista-servicos li .ico{width:34px;height:34px;color:var(--destaque)}
+
+/* Momento: frase que acende com a rolagem */
+.frase{background:var(--madeira);color:#FBF3DF}
+.frase .wrap{min-height:min(100svh,880px);display:grid;align-content:center;gap:36px;padding-block:clamp(88px,10vw,140px)}
+.frase .rotulo{color:var(--ouro)}
+.frase p.grande{font-family:var(--serif);font-weight:340;font-size:clamp(34px,5vw,72px);line-height:1.1;letter-spacing:-.02em;max-width:20ch;font-variation-settings:"opsz" 144}
+.frase .w{opacity:.22;transition:opacity .5s var(--mola)}
+.frase .w.on{opacity:1}
+.frase .w.ouro{color:var(--ouro);font-style:italic}
+
+/* Trabalhos */
+.galeria{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:18px}
+.galeria figure{margin:0;display:grid;gap:12px}
+.galeria .quadro{position:relative;overflow:hidden;border-radius:var(--r);background:var(--papel-3)}
+.galeria .quadro img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--mola)}
+.galeria figure:hover .quadro img{transform:scale(1.03)}
+.galeria .g1{grid-row:span 2}
+.galeria .g1 .quadro{aspect-ratio:3/4;height:100%}
+.galeria .g2 .quadro,.galeria .g3 .quadro{aspect-ratio:16/10}
+.galeria .g2 img{object-position:50% 70%}
+.galeria .g3 img{object-position:50% 40%}
+.galeria figcaption{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--cinza)}
+.galeria figcaption b{color:var(--tinta);font-weight:600}
+/* Momento: a foto revela (sai de uma cópia cinza clara para a cor), uma vez */
+.revela .cinza{position:absolute;inset:0;filter:grayscale(1) contrast(.55) brightness(1.25);opacity:0;pointer-events:none}
+.js .revela .cinza{opacity:1}
+.js .revela.feito .cinza{opacity:0;transition:opacity 1.6s cubic-bezier(.5,0,.2,1)}
+
+/* Avaliações */
+.avaliacoes .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.nota-grande{display:flex;align-items:baseline;gap:14px;margin-top:28px}
+.nota-grande strong{font-family:var(--serif);font-weight:300;font-size:clamp(80px,9vw,128px);line-height:.9;letter-spacing:-.04em;color:var(--destaque)}
+.nota-grande span{color:var(--cinza);font-size:16px}
+.avaliacoes .estrelas svg{width:22px;height:22px}
+.avaliacoes .lado p.peq{margin-top:22px;color:var(--cinza);max-width:40ch}
+.avaliacoes .lado .link-seta{margin-top:22px;color:var(--destaque)}
+.depo{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.depo li{padding:30px 0;border-top:1px solid var(--linha)}
+.depo li:last-child{border-bottom:1px solid var(--linha)}
+.depo blockquote{margin:0}
+.depo p{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);line-height:1.38;font-weight:380;letter-spacing:-.005em}
+.depo footer{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:15px;color:var(--cinza)}
+.depo .ini{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--papel-3);font-weight:700;font-size:14px;color:var(--madeira)}
+.depo .estrelas svg{width:14px;height:14px}
+
+/* Onde fica */
+.onde{background:var(--papel-2)}
+.onde .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:stretch}
+.dados{display:grid;gap:0;margin:32px 0 0;padding:0}
+.dados div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--linha)}
+.dados dt{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);padding-top:3px}
+.dados dd{margin:0;font-size:17px}
+.dados a{color:var(--destaque);font-weight:600;text-underline-offset:3px}
+.onde .acoes{margin-top:28px}
+.mapa{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;border:1px solid var(--linha);background:var(--papel-3)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.25) saturate(.85)}
+
+/* Dúvidas */
+.duvidas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,96px)}
+.duvidas details{border-top:1px solid var(--linha)}
+.duvidas details:last-child{border-bottom:1px solid var(--linha)}
+.duvidas summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:44px;padding:26px 0;cursor:pointer;font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.25;font-weight:400}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary .mais{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid rgba(33,21,12,.25);display:grid;place-items:center;transition:transform .4s var(--mola),background-color .2s}
+.duvidas summary:hover .mais{background:var(--papel-2)}
+.duvidas details[open] .mais{transform:rotate(45deg)}
+.duvidas .resp{padding:0 0 28px;color:var(--cinza);max-width:56ch}
+.duvidas .resp a{color:var(--destaque);font-weight:600;text-underline-offset:3px}
+
+/* Fecho */
+.fecho{background:var(--madeira);color:#FBF3DF;overflow:hidden}
+.fecho .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(88px,10vw,140px)}
+.fecho h2{color:#FBF3DF;font-size:clamp(40px,5.4vw,80px)}
+.fecho h2 em{color:var(--ouro)}
+.fecho p{margin-top:22px;color:#D9C9A4;font-size:18px;max-width:44ch}
+.fecho .acoes{margin-top:36px}
+.fecho .btn-zap{--bg:var(--ouro);--fg:var(--madeira)}
+.fecho .btn-zap:hover{--bg:#E3BC5A}
+.fecho .btn-linha{--fg:#FBF3DF;border-color:rgba(229,208,146,.35)}
+.fecho .btn-linha:hover{--bg:var(--madeira-2)}
+.fecho .logo-grande{justify-self:end;width:min(200px,100%);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px var(--madeira),0 0 0 11px rgba(229,208,146,.3)}
+.fecho .logo-grande img{width:100%;height:100%;object-fit:cover}
+
+/* Rodapé */
+.rodape{background:#24150B;color:#CDBB98;font-size:15px}
+.rodape .wrap{display:grid;gap:28px;padding-block:44px 120px}
+.rodape .linha1{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.rodape .marca b{color:#FBF3DF}
+.rodape .marca small{color:#B8A47F}
+.rodape .marca img{box-shadow:none}
+.rodape nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px}
+.rodape nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:#E5D7B8}
+.rodape nav a:hover{color:var(--ouro);text-decoration:underline;text-underline-offset:4px}
+.rodape .aviso{padding-top:22px;border-top:1px solid rgba(229,208,146,.14);font-size:13px;color:#B8A47F}
+.rodape :focus-visible{outline-color:var(--ouro)}
+
+/* Barra do celular */
+.barra-zap{display:none}
+
+@media (max-width:1020px){
+  .menu{display:none}
+  .abertura .wrap{grid-template-columns:1fr}
+  .abertura{min-height:auto}
+  .moldura{max-width:620px}
+  .faixa ul{grid-template-columns:repeat(2,1fr);row-gap:28px}
+  .sobre .wrap,.avaliacoes .wrap,.duvidas .wrap,.onde .wrap,.fecho .wrap{grid-template-columns:1fr}
+  .sobre aside{position:static}
+  .lista-servicos{grid-template-columns:1fr 1fr}
+  .lista-servicos li,.lista-servicos li:nth-child(4),.lista-servicos li:nth-child(5){grid-column:auto}
+  .lista-servicos li:last-child{grid-column:1/-1}
+  .fecho .logo-grande{justify-self:start;width:180px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .topo{inset:10px 0 auto}
+  .pilula .btn{display:none}
+  .marca b{font-size:17px}
+  .abertura{padding-top:104px}
+  .acoes .btn{width:100%}
+  .moldura{padding:10px;border-radius:calc(var(--r) + 10px)}
+  .moldura .etiqueta{left:10px;bottom:22px}
+  .faixa li{padding-left:14px}
+  .lista-servicos{grid-template-columns:1fr}
+  .lista-servicos li{min-height:0}
+  .galeria{grid-template-columns:1fr}
+  .galeria .g1{grid-row:auto}
+  .galeria .g1 .quadro{aspect-ratio:4/5}
+  .galeria figcaption{flex-direction:column;gap:2px}
+  .dados div{grid-template-columns:1fr;gap:4px}
+  .mapa{min-height:340px}
+  .barra-zap{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:60;gap:8px;padding:8px;border-radius:999px;background:rgba(54,32,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 16px 36px -14px rgba(0,0,0,.55)}
+  .barra-zap .btn{flex:1;min-height:48px}
+  .barra-zap .tel{flex:none;width:48px;padding:0;--bg:var(--madeira-2);--fg:#FBF3DF}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
+  .frase .w{opacity:1}
+  .js .revela .cinza{opacity:0}
+}
+</style>
+</head>
+<body>
+<!--
+  Direção: modelo claro editorial (site-negocio-local, serviço de casa) com a paleta de madeira do logo.
+  Momentos (design-taste-frontend, serviço): word-highlight na frase sobre os trabalhos; picture-develops (film) na foto do closet.
+-->
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <nav class="pilula" aria-label="Principal">
+      <a class="marca" href="#inicio" aria-label="Elmarinho Marcenaria, início">
+        <img src="/elmarinho-marcenaria-sjc/assets/logo-elmarinho.jpg" alt="" width="44" height="44">
+        <span><b>Elmarinho</b><small>Marcenaria</small></span>
+      </a>
+      <ul class="menu">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#trabalhos">Trabalhos</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#onde-fica">Onde fica</a></li>
+      </ul>
+      <a class="btn btn-zap" href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Pedir orçamento
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" id="inicio" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <p class="rotulo" data-entra style="--i:0">Marcenaria · Vila Rica, São José dos Campos</p>
+        <h1 id="titulo" data-entra style="--i:1">Elmarinho <em>Marcenaria</em></h1>
+        <p class="chamada" data-entra style="--i:2">Móveis planejados em todos os tipos de madeira.</p>
+        <p class="texto" data-entra style="--i:3">Na Rua Ipatinga, 180, Vila Rica, em São José dos Campos, a Elmarinho faz móveis planejados e modernos para a sua casa e para a sua empresa. São 23 avaliações no Google, com média 5,0.</p>
+        <div class="acoes" data-entra style="--i:4">
+          <a class="btn btn-zap" href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Pedir orçamento
+          </a>
+          <a class="btn btn-linha" href="#trabalhos">Ver trabalhos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <div class="selo" data-entra style="--i:5">
+          <strong>5,0</strong>
+          <span>
+            <span class="estrelas" role="img" aria-label="5 de 5 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg>
+            </span>
+            23 avaliações no Google
+          </span>
+        </div>
+      </div>
+      <div class="moldura" data-entra style="--i:2">
+        <div class="foto">
+          <img src="/elmarinho-marcenaria-sjc/assets/balcao-de-madeira.jpg" width="1080" height="1189" alt="Balcão com tampo de madeira maciça e banquetas, em um ambiente com parede de tijolo e forro de madeira" fetchpriority="high">
+        </div>
+        <p class="etiqueta"><img src="/elmarinho-marcenaria-sjc/assets/logo-elmarinho.jpg" alt="" width="36" height="36">Móveis planejados e modernos</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" aria-label="Números da ficha do Google">
+    <div class="wrap">
+      <ul>
+        <li><b>5,0</b><span>nota média no Google</span></li>
+        <li><b>23</b><span>avaliações de clientes</span></li>
+        <li><b>Casa e empresa</b><span>apartamento, closet, sala de reunião</span></li>
+        <li><b>Toda madeira</b><span>trabalha com todos os tipos</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap">
+      <aside>
+        <p class="rotulo">A marcenaria</p>
+        <h2 id="t-sobre" style="margin-top:20px">Feito sob medida, <em>do zero</em>.</h2>
+        <blockquote>
+          <p>"Peça feita do zero e parece nova."</p>
+          <cite>Danrlei Itajahy, no Google</cite>
+        </blockquote>
+      </aside>
+      <div class="paragrafos">
+        <p>A Elmarinho Marcenaria fica na Rua Ipatinga, 180, no Jardim Santa Fe, Vila Rica, em São José dos Campos. O atendimento é pelo WhatsApp e pelo telefone, e você fala direto com a marcenaria.</p>
+        <p>São móveis planejados e modernos, em todos os tipos de madeira: closet, área de serviço de apartamento, balcão, mesa de sala de reunião para empresa. Nas avaliações, os clientes falam do atendimento atencioso, da rapidez e de um trabalho entregue antes do prazo combinado. O Elvio aparece pelo nome em mais de uma delas.</p>
+        <p>Para pedir o seu, é só chamar no WhatsApp: <a href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">(12) 99704-3642</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao servicos" id="servicos" aria-labelledby="t-servicos">
+    <div class="wrap">
+      <div class="secao-topo">
+        <p class="rotulo">Serviços</p>
+        <h2 id="t-servicos">O que sai da <em>marcenaria</em></h2>
+        <p>Tudo o que está aqui aparece nas fotos e nas avaliações da Elmarinho no Google.</p>
+      </div>
+      <ul class="lista-servicos">
+        <li>
+          <span class="num">01</span>
+          <h3>Móveis planejados</h3>
+          <p>Móveis modernos feitos para o espaço da sua casa.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>Closets</h3>
+          <p>Closet com prateleiras, gaveteiro e iluminação embutida.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>Área de serviço</h3>
+          <p>Armários sob a bancada e aéreos, no tamanho do apartamento.</p>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <h3>Móveis para empresa</h3>
+          <p>Mesa de sala de reunião, com passa-cabos embutido no tampo.</p>
+        </li>
+        <li>
+          <span class="num">05</span>
+          <h3>Peças em madeira</h3>
+          <p>Balcões e peças feitas do zero, em todos os tipos de madeira.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="frase" aria-labelledby="t-frase">
+    <div class="wrap">
+      <h2 id="t-frase" class="rotulo">Em São José dos Campos</h2>
+      <p class="grande" data-frase>Do closet do apartamento à mesa da sala de reunião, cada móvel é feito <span class="ouro-trecho">sob medida, em madeira.</span></p>
+    </div>
+  </section>
+
+  <section class="secao trabalhos" id="trabalhos" aria-labelledby="t-trabalhos">
+    <div class="wrap">
+      <div class="secao-topo">
+        <p class="rotulo">Trabalhos</p>
+        <h2 id="t-trabalhos">Trabalhos <em>entregues</em></h2>
+        <p>Fotos publicadas na ficha da Elmarinho no Google.</p>
+      </div>
+      <div class="galeria">
+        <figure class="g1">
+          <div class="quadro revela" data-revela>
+            <img src="/elmarinho-marcenaria-sjc/assets/closet.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Closet branco em corredor, com prateleiras dos dois lados, gaveteiro ao fundo e fita de luz no teto">
+            <img class="cinza" src="/elmarinho-marcenaria-sjc/assets/closet.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          </div>
+          <figcaption><b>Closet</b><span>Prateleiras, gaveteiro e luz embutida</span></figcaption>
+        </figure>
+        <figure class="g2">
+          <div class="quadro">
+            <img src="/elmarinho-marcenaria-sjc/assets/area-de-servico.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Área de serviço com armários claros sob a bancada de granito, máquina de lavar e armário aéreo">
+          </div>
+          <figcaption><b>Área de serviço</b><span>Armários sob a bancada e aéreo</span></figcaption>
+        </figure>
+        <figure class="g3">
+          <div class="quadro">
+            <img src="/elmarinho-marcenaria-sjc/assets/mesa-de-reuniao.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Mesa de reunião comprida em madeira clara, com tomadas embutidas no tampo e cadeiras pretas">
+          </div>
+          <figcaption><b>Sala de reunião</b><span>Mesa com passa-cabos no tampo</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao avaliacoes" id="avaliacoes" aria-labelledby="t-avaliacoes" style="padding-top:0">
+    <div class="wrap">
+      <div class="lado">
+        <p class="rotulo">Avaliações</p>
+        <h2 id="t-avaliacoes" style="margin-top:20px">O que dizem <em>no Google</em></h2>
+        <div class="nota-grande">
+          <strong>5,0</strong>
+          <span>
+            <span class="estrelas" role="img" aria-label="5 de 5 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg>
+            </span>
+            23 avaliações
+          </span>
+        </div>
+        <p class="peq">Todas as avaliações mostradas aqui são de nota 5 e foram copiadas da ficha da Elmarinho no Google.</p>
+        <a class="link-seta" href="https://www.google.com/maps/place/Elmarinho+Marcenaria/data=!4m7!3m6!1s0x94cc4bb05dcdb067:0x27ed3f374ba2e5e3!8m2!3d-23.2472045!4d-45.836796!16s%2Fg%2F11rrs85n3n!19sChIJZ7DNXbBLzJQR4-WiSzc_7Sc?hl=pt-BR" target="_blank" rel="noopener">Ler todas no Google
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+      <ul class="depo">
+        <li>
+          <blockquote>
+            <p>"Trabalho e atendimento excelente, entregue antes do prazo estipulado. Peça feita do zero e parece nova."</p>
+            <footer><span class="ini" aria-hidden="true">D</span>Danrlei Itajahy</footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote>
+            <p>"Ótimo serviço! O Elvio foi muito eficiente e rápido no serviço. Resolveu meus problemas! Recomendo a todos!"</p>
+            <footer><span class="ini" aria-hidden="true">L</span>Lucas Fonseca</footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote>
+            <p>"Muito satisfeita com o serviço! Recomendo!"</p>
+            <footer><span class="ini" aria-hidden="true">J</span>Jeane Silveira</footer>
+          </blockquote>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao onde" id="onde-fica" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div>
+        <p class="rotulo">Onde fica</p>
+        <h2 id="t-onde" style="margin-top:20px">Na Vila Rica, em <em>São José dos Campos</em></h2>
+        <dl class="dados">
+          <div><dt>Endereço</dt><dd>R. Ipatinga, 180 (Jardim Santa Fe), Vila Rica<br>São José dos Campos, SP, 12228-850</dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">(12) 99704-3642</a></dd></div>
+          <div><dt>Telefone</dt><dd><a href="tel:+5512997043642">Ligar para (12) 99704-3642</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:elmarinhomarcenaria@hotmail.com">elmarinhomarcenaria@hotmail.com</a></dd></div>
+        </dl>
+        <div class="acoes">
+          <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Ipatinga%2C%20180%2C%20Vila%20Rica%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012228-850" target="_blank" rel="noopener">Como chegar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa da Elmarinho Marcenaria na R. Ipatinga, 180, Vila Rica, São José dos Campos" src="https://www.google.com/maps?q=R.%20Ipatinga%2C%20180%2C%20Vila%20Rica%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012228-850&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap">
+      <div>
+        <p class="rotulo">Dúvidas</p>
+        <h2 id="t-duvidas" style="margin-top:20px">Antes de <em>chamar</em></h2>
+      </div>
+      <div>
+        <details open>
+          <summary>Onde fica?<span class="mais" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Na R. Ipatinga, 180 (Jardim Santa Fe), Vila Rica, São José dos Campos, SP, CEP 12228-850. <a href="#onde-fica">Ver no mapa</a>.</p>
+        </details>
+        <details>
+          <summary>Atende empresas?<span class="mais" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Sim. Uma das avaliações no Google é de uma empresa que encomendou a mesa da sala de reunião principal. A mesa está na galeria de trabalhos.</p>
+        </details>
+        <details>
+          <summary>Com que madeira trabalha?<span class="mais" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="resp">Com todos os tipos de madeira, como diz o perfil comercial da Elmarinho no WhatsApp. Conte o que você quer no <a href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a> e combine o material.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="t-fecho">
+    <div class="wrap">
+      <div>
+        <h2 id="t-fecho">Tem um canto esperando <em>um móvel?</em></h2>
+        <p>Mande a medida, uma foto do espaço ou uma ideia de referência pelo WhatsApp e peça o seu orçamento.</p>
+        <div class="acoes">
+          <a class="btn btn-zap" href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Pedir orçamento
+          </a>
+          <a class="btn btn-linha" href="tel:+5512997043642">Ligar agora</a>
+        </div>
+      </div>
+      <div class="logo-grande">
+        <img src="/elmarinho-marcenaria-sjc/assets/logo-elmarinho.jpg" width="150" height="150" loading="lazy" alt="Logo da Elmarinho Marcenaria: o nome ELMARINHO sobre madeira">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="linha1">
+      <a class="marca" href="#inicio" aria-label="Elmarinho Marcenaria, voltar ao início">
+        <img src="/elmarinho-marcenaria-sjc/assets/logo-elmarinho.jpg" alt="" width="44" height="44" loading="lazy">
+        <span><b>Elmarinho</b><small>Marcenaria · São José dos Campos</small></span>
+      </a>
+      <nav aria-label="Redes e contato">
+        <ul>
+          <li><a href="https://www.instagram.com/elmarinhomarcenaria" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="http://www.facebook.com/elmarinhomarcenaria" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="tel:+5512997043642">(12) 99704-3642</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<div class="barra-zap">
+  <a class="btn btn-zap" href="https://wa.me/5512997043642?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20da%20Elmarinho%20Marcenaria%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+    Pedir orçamento
+  </a>
+  <a class="btn tel" href="tel:+5512997043642" aria-label="Ligar para (12) 99704-3642">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  var doc=document.documentElement;
+  var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!('IntersectionObserver' in window)||calmo) return;
+  doc.classList.add('js');
+
+  /* Momento 1: a foto do closet revela a cor uma vez, ao entrar na tela */
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('feito'); io.unobserve(e.target); } });
+  },{threshold:.45});
+  document.querySelectorAll('[data-revela]').forEach(function(el){ io.observe(el); });
+
+  /* Momento 2: as palavras da frase acendem conforme a rolagem */
+  var p=document.querySelector('[data-frase]');
+  if(!p) return;
+  var ouro=p.querySelector('.ouro-trecho');
+  var partes=[];
+  Array.prototype.slice.call(p.childNodes).forEach(function(n){
+    var dourado=n===ouro;
+    var txt=n.textContent;
+    txt.split(/(\s+)/).forEach(function(t){
+      if(!t) return;
+      if(/^\s+$/.test(t)){ partes.push(document.createTextNode(t)); return; }
+      var s=document.createElement('span'); s.className='w'+(dourado?' ouro':''); s.textContent=t; partes.push(s);
+    });
+  });
+  var inteiro=p.textContent.replace(/\s+/g,' ').trim();
+  p.textContent='';
+  partes.forEach(function(n){ p.appendChild(n); });
+  var sr=document.createElement('span'); sr.className='sr'; sr.textContent=inteiro; p.appendChild(sr);
+  var ws=p.querySelectorAll('.w');
+  ws.forEach(function(w){ w.setAttribute('aria-hidden','true'); });
+  var pedido=false;
+  function pinta(){
+    pedido=false;
+    var r=p.getBoundingClientRect(), vh=window.innerHeight;
+    var prog=(vh*0.85-r.top)/(r.height+vh*0.35);
+    prog=Math.max(0,Math.min(1,prog));
+    var n=Math.round(prog*ws.length);
+    for(var i=0;i<ws.length;i++) ws[i].classList.toggle('on',i<n);
+  }
+  window.addEventListener('scroll',function(){ if(!pedido){ pedido=true; requestAnimationFrame(pinta); } },{passive:true});
+  window.addEventListener('resize',pinta);
+  pinta();
+})();
+</script>
+</body>
+</html>
