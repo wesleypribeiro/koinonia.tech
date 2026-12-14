@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mundo Volts | Eletricista em Taubaté, Parque Urupes</title>
+<meta name="description" content="Eletricista em Taubaté e região: reparos elétricos, reaperto de quadros, manutenção preventiva, caça vazamento e hidráulica. Nota 4,8 no Google.">
+<meta name="theme-color" content="#0E0D0C">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mundo Volts, eletricista em Taubaté">
+<meta property="og:description" content="Reparos elétricos, reaperto de quadros, manutenção preventiva, caça vazamento e hidráulica. 39 avaliações no Google, média 4,8.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/mundo-volts-eletricista-taubate/assets/og.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="/mundo-volts-eletricista-taubate/assets/favicon.png">
+<link rel="apple-touch-icon" href="/mundo-volts-eletricista-taubate/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/mundo-volts-eletricista-taubate/assets/garagem-led.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Mundo Volts Eletricista Taubaté",
+  "image": "assets/garagem-led.jpg",
+  "telephone": "+55 12 99190-2575",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Itabaiana, 225",
+    "addressLocality": "Taubaté",
+    "addressRegion": "SP",
+    "postalCode": "12071-220",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Taubaté e região",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "39"
+  }
+}
+</script>
+<style>
+/*
+  Mundo Volts. Identidade: logo da foto de perfil do WhatsApp (branco sobre preto),
+  vetorizado com potrace. Cor de destaque: a luz quente dos perfis de LED da foto da garagem.
+*/
+:root{
+  --carvao:#0E0D0C; --placa:#161412; --placa-2:#1F1C19; --branco:#F6F4F0;
+  --cinza:#B3ACA3; --cinza-2:#948C83;
+  --led:#F3C46B; --led-fundo:rgba(243,196,107,.10); --sobre-led:#0E0D0C;
+  --linha:rgba(246,244,240,.10); --linha-forte:rgba(246,244,240,.18);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --sans:"Archivo",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1240px; --borda:clamp(20px,4.5vw,56px);
+  --r:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--carvao);color:var(--branco);font-family:var(--sans);font-size:17px;line-height:1.6;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2*var(--borda));margin:0 auto;padding:0 var(--borda)}
+.pular{position:absolute;left:12px;top:-60px;z-index:100;background:var(--led);color:var(--sobre-led);padding:10px 16px;border-radius:var(--r);font-weight:700;text-decoration:none}
+.pular:focus{top:12px}
+:focus-visible{outline:2px solid var(--led);outline-offset:3px;border-radius:4px}
+
+/* rótulo em mono */
+.rotulo{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+.rotulo b{color:var(--led);font-weight:500}
+
+/* a fita de LED: assinatura da página */
+.fita{display:block;height:2px;width:100%;background:linear-gradient(90deg,var(--led),rgba(243,196,107,.55) 60%,rgba(243,196,107,0));box-shadow:0 0 14px rgba(243,196,107,.55),0 0 2px rgba(243,196,107,.9);transform-origin:left center;border-radius:2px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--r);font-family:var(--sans);font-weight:700;font-size:16px;letter-spacing:.01em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .35s var(--mola),background-color .25s,border-color .25s,box-shadow .35s var(--mola);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-led{background:var(--led);color:var(--sobre-led);box-shadow:0 0 0 rgba(243,196,107,0)}
+.btn-led:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(243,196,107,.55)}
+.btn-linha{border-color:var(--linha-forte);color:var(--branco);background:rgba(14,13,12,.35)}
+.btn-linha:hover{transform:translateY(-2px);border-color:var(--branco)}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* topo */
+.topo{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .3s,border-color .3s;border-bottom:1px solid transparent}
+.topo.rolou{background:rgba(14,13,12,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.marca{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.marca img{width:40px;height:auto}
+.marca span{font-weight:800;font-size:17px;letter-spacing:.16em;text-transform:uppercase;font-variation-settings:"wdth" 112;line-height:1}
+.topo .btn{min-height:44px;padding:0 18px;font-size:15px}
+.topo-acoes{display:flex;align-items:center;gap:22px}
+.topo-acoes .tel{font-family:var(--mono);font-size:14px;color:var(--cinza);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;transition:color .2s}
+.topo-acoes .tel:hover{color:var(--branco)}
+
+/* abertura */
+.abertura{position:relative;min-height:100vh;min-height:100dvh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.abertura-foto{position:absolute;inset:0;z-index:-2}
+.abertura-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.abertura::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(14,13,12,.55) 0%,rgba(14,13,12,0) 22%,rgba(14,13,12,.15) 45%,rgba(14,13,12,.88) 78%,var(--carvao) 100%),
+  linear-gradient(90deg,rgba(14,13,12,.7) 0%,rgba(14,13,12,0) 65%)}
+.abertura .wrap{padding-top:140px;padding-bottom:clamp(40px,7vh,84px)}
+.abertura .rotulo{color:#D9D3CB}
+.abertura h1{margin-top:18px;font-size:clamp(64px,13.2vw,196px);line-height:.84;letter-spacing:-.01em;text-transform:uppercase;font-variation-settings:"wdth" 68;font-weight:850}
+.abertura h1 .linha2{display:block;color:transparent;-webkit-text-stroke:1.5px var(--branco)}
+.abertura .fita{max-width:520px;margin:28px 0 26px}
+.abertura .chamada{font-size:clamp(24px,2.6vw,34px);line-height:1.15;font-weight:600;max-width:20ch;letter-spacing:-.01em}
+.abertura .texto{margin-top:16px;max-width:52ch;color:#D9D3CB;font-size:17px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* entrada da abertura */
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes acende{0%{transform:scaleX(0);opacity:0}8%{opacity:1}100%{transform:scaleX(1);opacity:1}}
+@keyframes foto{from{transform:scale(1.06)}to{transform:scale(1)}}
+.abertura-foto img{animation:foto 2.2s var(--mola) both}
+[data-entra]{animation:sobe .9s var(--mola) both;animation-delay:calc(var(--i,0)*90ms + 150ms)}
+.abertura .fita{animation:acende 1.3s var(--mola) .55s both}
+
+/* placar */
+.placar{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--placa)}
+.placar .wrap{display:grid;grid-template-columns:1.25fr 1fr 1fr;}
+.placar-item{padding:30px 0 30px 28px;border-left:1px solid var(--linha);display:flex;flex-direction:column;justify-content:center;gap:6px}
+.placar-item:first-child{border-left:0;padding-left:0}
+.nota{display:flex;align-items:baseline;gap:14px}
+.nota strong{font-variant-numeric:tabular-nums;font-size:clamp(48px,5vw,64px);line-height:1;font-weight:800;font-variation-settings:"wdth" 75;color:var(--led)}
+.estrelas{display:flex;gap:3px;color:var(--led)}
+.estrelas svg{width:16px;height:16px}
+.placar-item .grande{font-size:21px;font-weight:700;line-height:1.2}
+.placar-item .peq{font-size:15px;color:var(--cinza)}
+
+/* seções */
+.secao{padding:clamp(88px,12vw,150px) 0 clamp(104px,13.5vw,170px)}
+.secao-cab{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.secao-cab .rotulo{grid-column:1 / -1;display:flex;align-items:center;gap:14px}
+.secao-cab .rotulo .fita{width:48px;flex:none}
+h2{font-size:clamp(40px,5.6vw,80px);line-height:.95;letter-spacing:-.01em;text-transform:uppercase;font-variation-settings:"wdth" 72;font-weight:800}
+.secao-cab h2{grid-column:1 / span 8}
+.secao-cab .apoio{grid-column:9 / -1;color:var(--cinza);font-size:17px}
+
+/* sobre */
+.sobre-grade{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.sobre-texto{grid-column:1 / span 6;display:grid;gap:22px;font-size:19px;line-height:1.6;color:#E4DFD8}
+.sobre-texto p:first-child{font-size:clamp(23px,2.2vw,28px);line-height:1.35;color:var(--branco);font-weight:500}
+.sobre-texto a{color:var(--led);text-decoration:none;font-weight:700;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--mola)}
+.sobre-texto a:hover{background-size:100% 1px}
+.sobre-foto{grid-column:8 / -1;margin:0}
+.moldura{position:relative;overflow:hidden;border-radius:var(--r);background:var(--placa-2)}
+.moldura img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--mola)}
+.moldura:hover img{transform:scale(1.03)}
+.sobre-foto .moldura{aspect-ratio:4/5}
+.legenda{margin-top:12px;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--cinza)}
+
+/* serviços */
+.servicos{background:var(--placa)}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.lista li{position:relative;display:grid;grid-template-columns:28px 5fr 6fr;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--linha)}
+.lista li::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--led);box-shadow:0 0 10px rgba(243,196,107,.7);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--mola)}
+.lista li:hover::after{transform:scaleX(1)}
+.ponto{position:relative;top:-3px;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--cinza-2);transition:border-color .3s}
+.ponto::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;background:var(--led);box-shadow:0 0 12px 2px rgba(243,196,107,.75);opacity:0;transition:opacity .35s}
+.lista li:hover .ponto{border-color:var(--led)}
+.lista li:hover .ponto::after{opacity:1}
+.lista h3{font-size:clamp(24px,2.5vw,34px);line-height:1.05;font-weight:750;font-variation-settings:"wdth" 82;letter-spacing:-.005em}
+.lista p{color:var(--cinza);font-size:17px;max-width:46ch}
+.servicos .rodape-lista{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.servicos .rodape-lista p{color:var(--cinza)}
+.servicos .rodape-lista strong{color:var(--branco)}
+
+/* fotos */
+.galeria{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.galeria figure{margin:0}
+.g1{grid-column:1 / span 8}
+.g1 .moldura{aspect-ratio:16/9}
+.g2{grid-column:9 / -1;grid-row:span 2}
+.g3{grid-column:1 / span 8}
+.g3 .moldura{aspect-ratio:16/9}
+.g2{display:flex;flex-direction:column}
+.g2 .moldura{flex:1;min-height:0;aspect-ratio:auto}
+.g2 .moldura img{position:absolute;inset:0}
+
+/* avaliações */
+.destaque{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding-bottom:clamp(48px,6vw,72px);border-bottom:1px solid var(--linha)}
+.destaque blockquote{grid-column:1 / span 10;margin:0}
+.aspas{display:block;font-size:110px;line-height:.6;height:48px;color:var(--led);font-weight:800}
+.destaque blockquote p{font-size:clamp(26px,3.3vw,44px);line-height:1.2;font-weight:500;letter-spacing:-.012em}
+.quem{margin-top:24px;display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.quem .estrelas svg{width:14px;height:14px}
+.outras{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:0}
+.outras blockquote{margin:0;padding:clamp(28px,3.5vw,44px) clamp(20px,2.5vw,36px) 0;border-left:1px solid var(--linha);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.outras blockquote:first-child{border-left:0;padding-left:0}
+.outras p{font-size:19px;line-height:1.5;color:#E4DFD8}
+.fonte{margin-top:clamp(40px,5vw,56px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;color:var(--cinza);font-size:15px}
+
+/* onde fica */
+.onde{background:var(--placa)}
+.onde-grade{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:stretch}
+.onde-info{grid-column:1 / span 5;display:flex;flex-direction:column;gap:28px}
+.endereco{font-size:clamp(30px,3.2vw,44px);line-height:1.08;font-weight:700;font-variation-settings:"wdth" 80;letter-spacing:-.005em;font-style:normal}
+.endereco span{display:block;color:var(--cinza);font-weight:500}
+.dados{display:grid;gap:0;border-top:1px solid var(--linha)}
+.dados div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--linha);font-size:17px}
+.dados dt{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);padding-top:3px}
+.dados dd{margin:0}
+.dados a{text-decoration:none;font-weight:600;transition:color .2s}
+.dados a:hover{color:var(--led)}
+.mapa{grid-column:7 / -1;min-height:440px;border-radius:var(--r);overflow:hidden;border:1px solid var(--linha);background:var(--placa-2)}
+.mapa iframe{display:block;width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.85) invert(.92) contrast(.9) hue-rotate(180deg)}
+
+/* dúvidas */
+.duvidas-grade{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.duvidas-grade h2{grid-column:1 / span 4}
+.faq{grid-column:6 / -1;border-top:1px solid var(--linha)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-size:clamp(21px,2vw,26px);font-weight:700;font-variation-settings:"wdth" 88}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{position:relative;width:20px;height:20px;flex:none}
+.faq summary .mais::before,.faq summary .mais::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--led);transition:transform .4s var(--mola)}
+.faq summary .mais::after{transform:rotate(90deg)}
+.faq details[open] summary .mais::after{transform:rotate(0)}
+.faq summary:hover{color:var(--led)}
+.faq .resp{padding:0 0 28px;color:var(--cinza);font-size:18px;max-width:58ch}
+.faq .resp a{color:var(--branco);font-weight:600}
+
+/* fecho */
+.fecho{position:relative;padding:clamp(96px,13vw,170px) 0;overflow:hidden;border-top:1px solid var(--linha)}
+.fecho .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
+.fecho-logo{grid-column:1 / span 4}
+.fecho-logo img{width:min(300px,100%)}
+.fecho-texto{grid-column:6 / -1}
+.fecho-texto h2{font-size:clamp(44px,6vw,92px)}
+.fecho-texto .fita{margin:28px 0;max-width:420px}
+.fecho-texto p{color:var(--cinza);font-size:19px;max-width:44ch}
+.fecho-texto p a{color:var(--branco);text-decoration:none;font-weight:700;font-family:var(--mono);font-size:18px}
+
+/* rodapé */
+.rodape{border-top:1px solid var(--linha);padding:40px 0 48px;color:var(--cinza);font-size:15px}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:center}
+.rodape .marca img{width:32px}
+.rodape .marca span{font-size:14px;color:var(--branco)}
+.rodape address{font-style:normal}
+.aviso{flex-basis:100%;padding-top:20px;margin-top:4px;border-top:1px solid var(--linha);font-size:13.5px;color:var(--cinza-2)}
+
+/* barra fixa do celular */
+.barra{display:none}
+
+@media (max-width:980px){
+  .secao-cab h2,.secao-cab .apoio{grid-column:1 / -1}
+  .sobre-texto{grid-column:1 / -1}
+  .sobre-foto{grid-column:1 / -1;max-width:560px}
+  .sobre-foto .moldura{aspect-ratio:4/3}
+  .lista li{grid-template-columns:24px 1fr;gap:8px 16px}
+  .lista li p{grid-column:2}
+  .g1,.g3{grid-column:1 / -1}
+  .g2{grid-column:1 / -1;grid-row:auto}
+  .g2 .moldura{flex:none;aspect-ratio:4/5;max-height:720px}
+  .destaque blockquote{grid-column:1 / -1}
+  .outras{grid-template-columns:1fr}
+  .outras blockquote{border-left:0;padding:28px 0;border-bottom:1px solid var(--linha)}
+  .onde-info,.mapa{grid-column:1 / -1}
+  .mapa,.mapa iframe{min-height:340px}
+  .duvidas-grade h2,.faq{grid-column:1 / -1}
+  .fecho-logo{grid-column:1 / -1}
+  .fecho-logo img{width:150px}
+  .fecho-texto{grid-column:1 / -1}
+}
+@media (max-width:720px){
+  body{padding-bottom:76px}
+  .topo-acoes .tel,.topo-acoes .btn{display:none}
+  .placar .wrap{grid-template-columns:1fr 1fr}
+  .placar-item:first-child{grid-column:1 / -1;border-bottom:1px solid var(--linha);padding:26px 0}
+  .placar-item{padding:22px 0 22px 18px}
+  .placar-item:nth-child(2){border-left:0;padding-left:0}
+  .placar-item .grande{font-size:18px}
+  .abertura h1 .linha2{-webkit-text-stroke-width:1.2px}
+  .acoes .btn{flex:1 1 100%}
+  .abertura .wrap{padding-bottom:108px}
+  .abertura h1{font-size:clamp(64px,22vw,110px)}
+  .dados div{grid-template-columns:1fr;gap:4px}
+  .barra{display:grid;grid-template-columns:1fr auto;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(14,13,12,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--linha)}
+  .barra .btn{min-height:50px}
+  .barra .btn-linha{padding:0 18px}
+  .fecho-texto .acoes .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="Mundo Volts, início">
+      <img src="/mundo-volts-eletricista-taubate/assets/logo-m.svg" alt="" width="40" height="37">
+      <span>Mundo Volts</span>
+    </a>
+    <div class="topo-acoes">
+      <a class="tel" href="tel:+5512991902575">(12) 99190-2575</a>
+      <a class="btn btn-led" href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="abertura-foto">
+      <img src="/mundo-volts-eletricista-taubate/assets/garagem-led.jpg" alt="Garagem com perfis de LED no teto, porta de madeira iluminada e um carro branco estacionado" width="1600" height="1200" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <p class="rotulo" data-entra style="--i:0">Eletricista <b>/</b> Parque Urupes, Taubaté</p>
+      <h1 id="titulo" data-entra style="--i:1">Mundo <span class="linha2">Volts</span></h1>
+      <span class="fita" aria-hidden="true"></span>
+      <p class="chamada" data-entra style="--i:3">Responde rápido, chega pontual e resolve.</p>
+      <p class="texto" data-entra style="--i:4">Na R. Itabaiana, 225, no Parque Urupes, em Taubaté. Reparos elétricos, quadros, manutenção preventiva, caça vazamento e hidráulica, em casa ou no comércio. São 39 avaliações no Google, com média 4,8.</p>
+      <div class="acoes" data-entra style="--i:5">
+        <a class="btn btn-led" href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>
+          Pedir orçamento
+        </a>
+        <a class="btn btn-linha" href="tel:+5512991902575">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Ligar agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="placar" aria-label="Avaliações e atendimento">
+    <div class="wrap">
+      <div class="placar-item">
+        <div class="nota">
+          <strong>4,8</strong>
+          <span class="estrelas" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+          </span>
+        </div>
+        <span class="peq">Média de 39 avaliações no Google</span>
+      </div>
+      <div class="placar-item">
+        <span class="rotulo">Atende</span>
+        <span class="grande">Residencial e comercial</span>
+      </div>
+      <div class="placar-item">
+        <span class="rotulo">Onde</span>
+        <span class="grande">Taubaté e região</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="wrap">
+      <div class="secao-cab">
+        <p class="rotulo"><span class="fita" aria-hidden="true"></span>Quem atende</p>
+        <h2 id="sobre-titulo">O eletricista do Parque Urupes</h2>
+      </div>
+      <div class="sobre-grade">
+        <div class="sobre-texto">
+          <p>A Mundo Volts fica na R. Itabaiana, 225, no Parque Urupes, e atende em Taubaté e região, em casa e no comércio.</p>
+          <p>O trabalho vai do reparo elétrico ao reaperto de quadros, passando por manutenção preventiva, caça vazamento e hidráulica. Nas avaliações, os clientes citam Guilherme e Rosana pelo nome: calmos, prestativos e pontuais. Um deles conta que a equipe foi atender em pleno domingo.</p>
+          <p>Para pedir um orçamento, é só chamar no WhatsApp: <a href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">(12) 99190-2575</a>.</p>
+        </div>
+        <figure class="sobre-foto">
+          <div class="moldura">
+            <img src="/mundo-volts-eletricista-taubate/assets/quadro-disjuntores.jpg" alt="Quadro de distribuição com três fileiras de disjuntores vermelhos, organizado e identificado" width="901" height="1600" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="legenda">Quadro de disjuntores montado em três fileiras</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao servicos" id="servicos" aria-labelledby="servicos-titulo">
+    <div class="wrap">
+      <div class="secao-cab">
+        <p class="rotulo"><span class="fita" aria-hidden="true"></span>Serviços</p>
+        <h2 id="servicos-titulo">O que você pode pedir</h2>
+        <p class="apoio">Do quadro de disjuntores ao vazamento escondido, em casa ou no comércio.</p>
+      </div>
+      <ul class="lista">
+        <li>
+          <span class="ponto" aria-hidden="true"></span>
+          <h3>Manutenção e reparos elétricos</h3>
+          <p>Para o que parou de funcionar na parte elétrica da casa ou do comércio.</p>
+        </li>
+        <li>
+          <span class="ponto" aria-hidden="true"></span>
+          <h3>Reaperto de quadros elétricos</h3>
+          <p>As conexões do quadro conferidas e reapertadas, disjuntor por disjuntor.</p>
+        </li>
+        <li>
+          <span class="ponto" aria-hidden="true"></span>
+          <h3>Manutenção preventiva</h3>
+          <p>Residencial e comercial, para cuidar da instalação antes de o problema aparecer.</p>
+        </li>
+        <li>
+          <span class="ponto" aria-hidden="true"></span>
+          <h3>Caça vazamento</h3>
+          <p>Para achar de onde vem a água que está escapando.</p>
+        </li>
+        <li>
+          <span class="ponto" aria-hidden="true"></span>
+          <h3>Hidráulica</h3>
+          <p>A parte hidráulica também entra, no mesmo contato.</p>
+        </li>
+      </ul>
+      <div class="rodape-lista">
+        <p>Atendimento em <strong>Taubaté e região</strong>.</p>
+        <a class="btn btn-led" href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="fotos" aria-labelledby="fotos-titulo">
+    <div class="wrap">
+      <div class="secao-cab">
+        <p class="rotulo"><span class="fita" aria-hidden="true"></span>Fotos</p>
+        <h2 id="fotos-titulo">Instalações em casa e no comércio</h2>
+      </div>
+      <div class="galeria">
+        <figure class="g1">
+          <div class="moldura"><img src="/mundo-volts-eletricista-taubate/assets/galpao-iluminacao.jpg" alt="Cobertura metálica de galpão com luminárias tubulares acesas sob as treliças" width="1600" height="893" loading="lazy" decoding="async"></div>
+          <figcaption class="legenda">Galpão com luminárias tubulares na cobertura</figcaption>
+        </figure>
+        <figure class="g2">
+          <div class="moldura"><img src="/mundo-volts-eletricista-taubate/assets/quadro-aberto.jpg" alt="Quadro elétrico aberto, com disjuntores em fileiras e a fiação organizada por cor" width="474" height="850" loading="lazy" decoding="async"></div>
+          <figcaption class="legenda">Quadro aberto, fiação organizada</figcaption>
+        </figure>
+        <figure class="g3">
+          <div class="moldura"><img src="/mundo-volts-eletricista-taubate/assets/sala-iluminacao.jpg" alt="Salão com parede de tijolo à vista e parede laranja, iluminado por luminárias tubulares no teto" width="1600" height="1200" loading="lazy" decoding="async"></div>
+          <figcaption class="legenda">Salão com luminárias tubulares no teto</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="avaliacoes" aria-labelledby="avaliacoes-titulo" style="padding-top:0">
+    <div class="wrap">
+      <div class="secao-cab">
+        <p class="rotulo"><span class="fita" aria-hidden="true"></span>Avaliações no Google</p>
+        <h2 id="avaliacoes-titulo">O que dizem de quem chamou</h2>
+      </div>
+      <div class="destaque">
+        <blockquote>
+          <span class="aspas" aria-hidden="true">"</span>
+          <p>Guilherme e Rosana muito calmos e prestativos. Vieram fazer meu serviço em pleno domingo. Com certeza será meu eletricista para as próximas necessidades.</p>
+          <footer class="quem">
+            <span class="estrelas" role="img" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>
+            </span>
+            Filipe Martins
+          </footer>
+        </blockquote>
+      </div>
+      <div class="outras">
+        <blockquote>
+          <p>"O Guilherme avaliou minha solicitação e juntamente com a equipe realizou a melhor solução. Foram pontuais e prestativos!"</p>
+          <footer class="quem">Pedro Fraga</footer>
+        </blockquote>
+        <blockquote>
+          <p>"Me atendeu muito bem e foi rápido para solucionar nosso problema. Estão de parabéns!"</p>
+          <footer class="quem">Priscila Andrade</footer>
+        </blockquote>
+        <blockquote>
+          <p>"Excelente profissional! Responde rápido e muito atencioso, pode chamar sem medo."</p>
+          <footer class="quem">Alan Augusto</footer>
+        </blockquote>
+      </div>
+      <div class="fonte">
+        <span>Nota 4,8 em 39 avaliações no Google.</span>
+        <a class="btn btn-linha" href="https://www.google.com/maps/place/Mundo+Volts+Eletricista+Taubat%C3%A9/data=!4m7!3m6!1s0x598a1e39baac48d:0x4a96252fc1aa9498!8m2!3d-23.0042146!4d-45.537209!16s%2Fg%2F11m_38lc98!19sChIJjcSqm-OhmAURmJSqwS8llko?hl=pt-BR" target="_blank" rel="noopener">Ver no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao onde" id="onde" aria-labelledby="onde-titulo">
+    <div class="wrap">
+      <div class="secao-cab">
+        <p class="rotulo"><span class="fita" aria-hidden="true"></span>Onde fica</p>
+        <h2 id="onde-titulo">Base no Parque Urupes</h2>
+      </div>
+      <div class="onde-grade">
+        <div class="onde-info">
+          <address class="endereco">R. Itabaiana, 225<span>Parque Urupes, Taubaté (SP)</span></address>
+          <dl class="dados">
+            <div><dt>CEP</dt><dd>12071-220</dd></div>
+            <div><dt>Telefone</dt><dd><a href="tel:+5512991902575">(12) 99190-2575</a></dd></div>
+            <div><dt>Atendimento</dt><dd>Taubaté e região</dd></div>
+          </dl>
+          <div class="acoes" style="margin-top:0">
+            <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Itabaiana%2C%20225%20-%20Parque%20Urupes%2C%20Taubat%C3%A9%20-%20SP%2C%2012071-220" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Como chegar
+            </a>
+          </div>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa: R. Itabaiana, 225, Parque Urupes, Taubaté" src="https://www.google.com/maps?q=R.%20Itabaiana%2C%20225%20-%20Parque%20Urupes%2C%20Taubat%C3%A9%20-%20SP%2C%2012071-220&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas" aria-labelledby="duvidas-titulo">
+    <div class="wrap duvidas-grade">
+      <h2 id="duvidas-titulo">Dúvidas</h2>
+      <div class="faq">
+        <details open>
+          <summary>Onde fica?<span class="mais" aria-hidden="true"></span></summary>
+          <p class="resp">Na R. Itabaiana, 225, no Parque Urupes, em Taubaté (SP), CEP 12071-220.</p>
+        </details>
+        <details>
+          <summary>Atende em quais cidades?<span class="mais" aria-hidden="true"></span></summary>
+          <p class="resp">Em Taubaté e região, em casa e no comércio.</p>
+        </details>
+        <details>
+          <summary>Como peço um orçamento?<span class="mais" aria-hidden="true"></span></summary>
+          <p class="resp">Pelo WhatsApp ou por telefone, no <a href="tel:+5512991902575">(12) 99190-2575</a>. Conte o que está acontecendo na instalação.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="fecho-titulo">
+    <div class="wrap">
+      <div class="fecho-logo">
+        <img src="/mundo-volts-eletricista-taubate/assets/logo.svg" alt="Logo da Mundo Volts" width="792" height="970" loading="lazy">
+      </div>
+      <div class="fecho-texto">
+        <h2 id="fecho-titulo">Problema na elétrica? Chame a Mundo Volts.</h2>
+        <span class="fita" aria-hidden="true"></span>
+        <p>Atendimento em Taubaté e região. WhatsApp e telefone: <a href="tel:+5512991902575">(12) 99190-2575</a></p>
+        <div class="acoes">
+          <a class="btn btn-led" href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Mundo Volts, voltar ao topo">
+      <img src="/mundo-volts-eletricista-taubate/assets/logo-m.svg" alt="" width="32" height="30" loading="lazy">
+      <span>Mundo Volts</span>
+    </a>
+    <address>R. Itabaiana, 225, Parque Urupes, Taubaté (SP), 12071-220 · <a href="tel:+5512991902575">(12) 99190-2575</a></address>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contato rápido">
+  <a class="btn btn-led" href="https://wa.me/5512991902575?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20da%20Mundo%20Volts%20e%20queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>
+    Chamar no WhatsApp
+  </a>
+  <a class="btn btn-linha" href="tel:+5512991902575" aria-label="Ligar para (12) 99190-2575">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+    Ligar
+  </a>
+</nav>
+
+<script>
+  (function(){
+    var t=document.getElementById('topo');
+    function f(){t.classList.toggle('rolou',window.scrollY>40)}
+    f();window.addEventListener('scroll',f,{passive:true});
+  })();
+</script>
+</body>
+</html>
