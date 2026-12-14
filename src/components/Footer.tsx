@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { criacaoSitesPath } from "@/lib/services";
+import { automacaoWhatsappPath, criacaoSitesPath } from "@/lib/services";
 import { navItems, siteConfig } from "@/lib/site";
 import WhatsAppIcon from "./icons/WhatsAppIcon";
 import { InstagramIcon, LinkedinIcon } from "./icons/SocialIcons";
@@ -24,6 +24,11 @@ export default function Footer() {
             <li>
               <Link href={criacaoSitesPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
                 Criação de sites
+              </Link>
+            </li>
+            <li>
+              <Link href={automacaoWhatsappPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
+                Automação de WhatsApp com IA
               </Link>
             </li>
             {navItems.map((item) => (

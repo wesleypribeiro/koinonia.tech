@@ -3,6 +3,7 @@ import { Code2, Globe, ShoppingCart, Bot, type LucideIcon } from "lucide-react";
 export type Service = {
   slug: string;
   href?: string;
+  linkLabel?: string;
   title: string;
   short: string;
   description: string;
@@ -11,6 +12,8 @@ export type Service = {
 };
 
 export const criacaoSitesPath = "/servicos/criacao-de-sites";
+
+export const automacaoWhatsappPath = "/servicos/automacao-whatsapp";
 
 export const services: Service[] = [
   {
@@ -29,6 +32,7 @@ export const services: Service[] = [
   {
     slug: "sites-institucionais",
     href: criacaoSitesPath,
+    linkLabel: "Conheça a criação de sites",
     title: "Sites institucionais & Landing pages",
     short: "Presença digital profissional, rápida e otimizada para conversão.",
     description:
@@ -55,6 +59,8 @@ export const services: Service[] = [
   },
   {
     slug: "automacao",
+    href: automacaoWhatsappPath,
+    linkLabel: "Conheça a automação de WhatsApp com IA",
     title: "Automação & IA",
     short: "Fluxos inteligentes com IA, WhatsApp e n8n para automatizar o seu dia a dia.",
     description:

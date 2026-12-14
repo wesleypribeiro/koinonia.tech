@@ -1,0 +1,72 @@
+.chat {
+  background: #0d222a;
+  color: #f9fcfc;
+  border: 1px solid #416068;
+  border-radius: 1.6rem;
+  overflow: hidden;
+  box-shadow:
+    0 1.8rem 4rem -2rem #0008,
+    0 0 6rem -2rem #10b39a38;
+}
+.chat :focus-visible {
+  outline-color: #75ffe1;
+  outline-offset: -3px;
+}
+.thread {
+  padding: 1.35rem 1.1rem;
+  height: 13.5rem;
+  overflow-y: auto;
+  scrollbar-color: #386569 transparent;
+  background-image: radial-gradient(#99cfca1c 1px, transparent 1px);
+  background-size: 17px 17px;
+}
+.sent,
+.received {
+  padding: 0.8rem 1rem;
+  max-width: 85%;
+  width: fit-content;
+  overflow-wrap: anywhere;
+  font-size: 0.97rem;
+  line-height: 1.5;
+  border-radius: 1rem;
+  margin-bottom: 0.8rem;
+}
+.sent {
+  margin-left: auto;
+  background: #096759;
+  border-top-right-radius: 0.15rem;
+}
+.received {
+  background: #233e49;
+  border-top-left-radius: 0.15rem;
+}
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.88rem;
+  background: #13333a;
+  color: #78efcf;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #397568;
+  min-height: 44px;
+  border-radius: 1.3rem;
+  cursor: pointer;
+}
+.option:hover {
+  background: #21534f;
+}
+@media (max-width: 540px) {
+  .thread {
+    height: 16rem;
+    padding: 1rem 0.8rem;
+  }
+  .sent,
+  .received {
+    max-width: 93%;
+    font-size: 0.9rem;
+  }
+  .option {
+    padding-inline: 0.7rem;
+  }
+}
