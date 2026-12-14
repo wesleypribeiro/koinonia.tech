@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { criacaoSitesPath } from "@/lib/services";
 import { navItems, siteConfig } from "@/lib/site";
 import WhatsAppIcon from "./icons/WhatsAppIcon";
 import { InstagramIcon, LinkedinIcon } from "./icons/SocialIcons";
@@ -20,6 +21,11 @@ export default function Footer() {
         <nav aria-label="Rodapé">
           <h2 className="text-sm font-semibold uppercase tracking-wide text-foreground">Navegação</h2>
           <ul className="mt-2">
+            <li>
+              <Link href={criacaoSitesPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
+                Criação de sites
+              </Link>
+            </li>
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="inline-flex min-h-11 items-center text-sm transition-colors hover:text-primary">

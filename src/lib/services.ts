@@ -2,12 +2,15 @@ import { Code2, Globe, ShoppingCart, Bot, type LucideIcon } from "lucide-react";
 
 export type Service = {
   slug: string;
+  href?: string;
   title: string;
   short: string;
   description: string;
   icon: LucideIcon;
   bullets: string[];
 };
+
+export const criacaoSitesPath = "/servicos/criacao-de-sites";
 
 export const services: Service[] = [
   {
@@ -25,6 +28,7 @@ export const services: Service[] = [
   },
   {
     slug: "sites-institucionais",
+    href: criacaoSitesPath,
     title: "Sites institucionais & Landing pages",
     short: "Presença digital profissional, rápida e otimizada para conversão.",
     description:

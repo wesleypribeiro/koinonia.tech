@@ -1,15 +1,11 @@
 import type { MetadataRoute } from "next";
+import { services } from "@/lib/services";
 import { siteConfig } from "@/lib/site";
-export const dynamic = 'force-static';
 
-// Só páginas de verdade. Âncoras (/#servicos) o Google ignora, e /bio é noindex.
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: `${siteConfig.url}/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-  ];
+  // Somente serviços publicados. A data do build não representa uma edição.
+  const paths = services.flatMap(({ href }) => (href ? [href] : []));
+  return ["/", ...paths].map((path) => ({ url: new URL(path, siteConfig.url).href }));
 }

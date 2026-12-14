@@ -1,0 +1,131 @@
+.stage {
+  position: relative;
+  aspect-ratio: 1.54;
+  perspective: 1100px;
+  container-type: inline-size;
+  background: radial-gradient(
+    ellipse closest-side,
+    color-mix(in srgb, var(--primary) 32%, transparent),
+    transparent
+  );
+}
+.laptop,
+.phone {
+  position: absolute;
+  background: #10161c;
+  box-shadow:
+    inset 0 0 0 1px #9ba6ae,
+    0 1.5cqw 2.5cqw #0004;
+}
+.laptop {
+  width: 84%;
+  top: 3%;
+  left: 5%;
+  padding: 1.35% 1.25% 2.3%;
+  border-radius: 2.2cqw 2.2cqw 0 0;
+  transform: rotateY(10deg) rotateX(4deg) rotateZ(-2deg);
+}
+.laptop img {
+  border-radius: 1cqw;
+}
+.laptop::after {
+  content: "";
+  position: absolute;
+  top: 99%;
+  left: -5%;
+  width: 110%;
+  height: 4%;
+  background: linear-gradient(
+    90deg,
+    #707d89,
+    #dce3e7 5%,
+    #949fa7 40%,
+    #586574 41% 58%,
+    #a0acb6 59%,
+    #dce3e7 95%,
+    #758490
+  );
+  border-radius: 0 0 4cqw 4cqw;
+  border-bottom: 0.7cqw solid #687782;
+}
+.phone {
+  right: 3%;
+  bottom: 7%;
+  width: 20%;
+  aspect-ratio: 0.5;
+  border-radius: 3.4cqw;
+  border: 0.6cqw solid #171d24;
+  overflow: hidden;
+  transform: rotateY(-14deg) rotateZ(5deg);
+}
+.screen {
+  --tint: #64d7ff;
+  position: absolute;
+  inset: 3%;
+  border-radius: 2.4cqw;
+  background: radial-gradient(ellipse at top, color-mix(in srgb, var(--tint) 36%, #10161c), #0a1018 75%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10% 6% 4%;
+  text-align: center;
+  font-size: 1.45cqw;
+}
+.phone[data-project="1"] .screen {
+  --tint: #ff667d;
+}
+.phone[data-project="2"] .screen {
+  --tint: #f4c573;
+}
+.screen svg {
+  width: 6cqw;
+  height: 6cqw;
+  color: var(--tint);
+}
+.screen strong {
+  font-size: 2.2cqw;
+  line-height: 1.1;
+}
+.screen span {
+  background: var(--tint);
+  color: #10161c;
+  width: 96%;
+  font-weight: 700;
+  padding: 6% 0;
+  border-radius: 2cqw;
+}
+.phone::after {
+  content: "";
+  position: absolute;
+  width: 32%;
+  height: 4%;
+  top: 5%;
+  left: 34%;
+  background: #050608;
+  border-radius: 2cqw;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .laptop,
+    .phone {
+      animation: settle linear both;
+      animation-timeline: view();
+      animation-range: contain 15% exit 85%;
+    }
+    .phone {
+      animation-name: lift;
+    }
+  }
+}
+@keyframes settle {
+  to {
+    transform: rotateY(-5deg) rotateX(2deg);
+  }
+}
+@keyframes lift {
+  to {
+    transform: translateY(-12%) rotateZ(-3deg);
+  }
+}

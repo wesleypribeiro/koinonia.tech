@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Service } from "@/lib/services";
 
 type ServiceCardProps = {
@@ -29,6 +30,11 @@ export default function ServiceCard({ service, detailed = false, className = "" 
             </li>
           ))}
         </ul>
+      )}
+      {service.href && (
+        <Link href={service.href} className="mt-6 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">
+          Conheça a criação de sites
+        </Link>
       )}
     </div>
   );
