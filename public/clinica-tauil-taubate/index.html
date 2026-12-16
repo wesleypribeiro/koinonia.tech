@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Clínica Tauil | Cardiologia no Centro de Taubaté</title>
+<meta name="description" content="Clínica Tauil, cardiologia e ultrassonografia na R. Vicente Costa Braga, 58, Centro de Taubaté. Nota 4,7 no Google. Marque pelo WhatsApp.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#5A1424">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Clínica Tauil | Cardiologia no Centro de Taubaté">
+<meta property="og:description" content="Atendimento atencioso, da recepção à consulta. Nota 4,7 em 53 avaliações no Google.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/clinica-tauil-taubate/assets/fachada-clinica-tauil.jpg">
+<meta property="og:image:alt" content="Fachada da Clínica Tauil Cardiologia, no Centro de Taubaté">
+<link rel="icon" type="image/svg+xml" href="/clinica-tauil-taubate/assets/marca-tauil.svg">
+<link rel="apple-touch-icon" href="/clinica-tauil-taubate/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/clinica-tauil-taubate/assets/fachada-clinica-tauil.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Clínica Tauil",
+  "medicalSpecialty": "Cardiovascular",
+  "image": "assets/fachada-clinica-tauil.jpg",
+  "telephone": "+55 12 99154-7393",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Vicente Costa Braga, 58",
+    "addressLocality": "Taubaté",
+    "addressRegion": "SP",
+    "postalCode": "12030-150",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "53",
+    "bestRating": "5"
+  }
+}
+</script>
+<style>
+/*
+  Identidade: logo e vinho tirados da foto de perfil do WhatsApp da clínica
+  (fundo #31060F a #4A111E, logo em branco). Grafite, madeira e cinza da
+  fachada (foto da ficha). Tipografia: Cormorant Garamond conversa com a serifa
+  clássica do logo; Figtree no texto corrido.
+*/
+:root{
+  --papel:#F8F4F1;
+  --papel-2:#F0E8E4;
+  --tinta:#1E1416;
+  --cinza:#64585A;
+  --vinho:#5A1424;
+  --vinho-2:#73202F;
+  --vinho-noite:#31060F;
+  --vinho-noite-2:#4A111E;
+  --rosa:#C9B3B6;
+  --rosa-2:#B59FA2;
+  --madeira:#8C7756;
+  --grafite:#232524;
+  --linha:rgba(30,20,22,.12);
+  --linha-clara:rgba(248,243,243,.16);
+  --mola:cubic-bezier(.32,.72,0,1);
+  --serif:"Cormorant Garamond","Cormorant",Garamond,Georgia,serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --borda:clamp(20px,5vw,64px);
+  --max:1240px;
+  --raio:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+::selection{background:var(--vinho);color:#fff}
+:focus-visible{outline:2px solid var(--vinho);outline-offset:3px;border-radius:4px}
+.escuro :focus-visible,.rodape :focus-visible{outline-color:#F8F3F3}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--borda));margin-inline:auto;padding-inline:var(--borda)}
+.pular{position:fixed;left:16px;top:16px;z-index:100;background:var(--vinho);color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600;transform:translateY(-160%);transition:transform .25s var(--mola)}
+.pular:focus{transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Rótulo */
+.rotulo{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--vinho)}
+.rotulo::before{content:"";width:28px;height:1px;background:currentColor}
+.escuro .rotulo{color:var(--rosa)}
+
+/* Botões */
+.btn{--fundo:var(--vinho);--cor:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--fundo);color:var(--cor);font:600 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;transition:transform .35s var(--mola),background-color .25s,box-shadow .35s var(--mola);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 8px 20px -10px rgba(49,6,15,.55);touch-action:manipulation}
+.btn:hover{background:var(--vinho-2);transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 14px 28px -12px rgba(49,6,15,.6)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.1s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-linha{--fundo:transparent;--cor:var(--vinho);border-color:rgba(90,20,36,.35);box-shadow:none}
+.btn-linha:hover{background:rgba(90,20,36,.06);border-color:var(--vinho);box-shadow:none}
+.escuro .btn{--fundo:#F8F3F3;--cor:var(--vinho-noite);box-shadow:none}
+.escuro .btn:hover{background:#fff}
+.escuro .btn-linha{--fundo:transparent;--cor:#F8F3F3;border-color:var(--linha-clara)}
+.escuro .btn-linha:hover{background:rgba(248,243,243,.08);border-color:#F8F3F3}
+
+/* Link sublinhado que desenha */
+.sub{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--mola);padding-bottom:2px}
+.sub:hover{background-size:100% 1px}
+
+/* Topo em pílula */
+.topo{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none}
+.topo .wrap{display:flex;justify-content:center}
+.pilula{pointer-events:auto;display:flex;align-items:center;gap:8px;width:100%;max-width:var(--max);padding:8px 8px 8px 22px;background:rgba(248,244,241,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--linha);border-radius:999px;box-shadow:0 10px 30px -18px rgba(49,6,15,.35)}
+.marca{display:flex;align-items:center;color:var(--vinho);text-decoration:none;min-height:44px}
+.marca svg{height:34px;width:auto}
+.menu{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:500;color:var(--tinta);text-decoration:none;transition:background-color .2s,color .2s}
+.menu a:hover{background:rgba(90,20,36,.07);color:var(--vinho)}
+.pilula .btn{min-height:46px;padding:0 20px;font-size:15px;margin-left:8px}
+
+/* Abertura */
+.abertura{min-height:100svh;display:flex;align-items:center;padding:128px 0 64px;position:relative;overflow:hidden}
+.abertura::before{content:"";position:absolute;inset:0 0 auto auto;width:46%;height:100%;background:var(--papel-2);z-index:-1}
+.abertura-grade{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.abertura h1{font-size:clamp(46px,6.4vw,96px);line-height:.98;letter-spacing:-.015em;font-weight:500;margin-top:22px;color:var(--tinta)}
+.abertura h1 em{font-style:italic;color:var(--vinho)}
+.abertura h1 .linha{display:block}
+.abertura .lead{margin-top:28px;max-width:34em;font-size:clamp(17px,1.35vw,19px);color:var(--cinza)}
+.abertura .lead strong{color:var(--tinta);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.prova{display:flex;align-items:center;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid var(--linha);max-width:30em}
+.prova-nota{font-family:var(--serif);font-size:52px;line-height:1;font-weight:600;color:var(--vinho)}
+.prova-txt{font-size:15px;line-height:1.45;color:var(--cinza)}
+.prova-txt b{display:block;color:var(--tinta);font-weight:600}
+.estrelas{display:inline-flex;gap:2px;color:var(--vinho);margin-bottom:4px}
+.estrelas svg{width:16px;height:16px}
+
+.quadro{position:relative;margin:0;padding:14px}
+.quadro::before{content:"";position:absolute;inset:0;border:1px solid rgba(90,20,36,.28);border-radius:calc(var(--raio) + 10px);pointer-events:none}
+.quadro-foto{position:relative;overflow:hidden;border-radius:var(--raio);aspect-ratio:1/1;background:var(--grafite)}
+.quadro-foto img{width:100%;height:100%;object-fit:cover;object-position:4% 50%;transition:transform 1.2s var(--mola)}
+.quadro:hover .quadro-foto img{transform:scale(1.025)}
+.quadro-selo{position:absolute;left:-18px;bottom:44px;display:flex;align-items:center;gap:12px;padding:14px 18px 14px 14px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;box-shadow:0 18px 40px -22px rgba(49,6,15,.45);font-size:14px;line-height:1.35;color:var(--cinza)}
+.quadro-selo b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.quadro-selo img{width:34px;height:auto}
+
+/* Entrada da abertura (uma vez, no carregamento) */
+@media (prefers-reduced-motion:no-preference){
+  .entra{opacity:0;transform:translateY(18px);animation:entra .9s var(--mola) forwards;animation-delay:calc(var(--i,0) * 90ms + 120ms)}
+  .revela .quadro-foto{clip-path:inset(100% 0 0 0 round var(--raio));animation:revela 1.25s var(--mola) .25s forwards}
+  .revela .quadro-foto img{transform:scale(1.12);animation:assenta 1.6s var(--mola) .25s forwards}
+  .revela .quadro::before{opacity:0;animation:aparece .8s ease .9s forwards}
+  .revela .quadro-selo{opacity:0;transform:translateY(12px);animation:entra .8s var(--mola) 1.05s forwards}
+}
+@keyframes entra{to{opacity:1;transform:none}}
+@keyframes revela{to{clip-path:inset(0 0 0 0 round var(--raio))}}
+@keyframes assenta{to{transform:scale(1)}}
+@keyframes aparece{to{opacity:1}}
+
+/* Seções */
+section{position:relative}
+.secao{padding:clamp(88px,11vw,152px) 0 clamp(96px,12vw,168px)}
+.titulo-secao{font-size:clamp(38px,4.6vw,66px);line-height:1.02;letter-spacing:-.012em;margin-top:18px}
+.titulo-secao em{font-style:italic;color:var(--vinho)}
+.escuro .titulo-secao em{color:var(--rosa)}
+
+/* Fatos rápidos */
+.fatos{border-block:1px solid var(--linha);background:var(--papel)}
+.fatos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fatos li{display:flex;gap:16px;align-items:flex-start;padding:32px 28px 32px 0}
+.fatos li+li{padding-left:28px;border-left:1px solid var(--linha)}
+.fatos svg{width:26px;height:26px;flex:none;color:var(--vinho);margin-top:2px}
+.fatos b{display:block;font-weight:600;font-size:16px}
+.fatos span{font-size:15px;color:var(--cinza);line-height:1.5}
+
+/* Sobre */
+.sobre-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,7vw,112px);align-items:start}
+.sobre-texto{display:grid;gap:22px;font-size:18px;color:var(--cinza);padding-top:12px}
+.sobre-texto p:first-child{color:var(--tinta);font-size:clamp(20px,1.7vw,23px);line-height:1.5}
+.sobre-texto a{color:var(--vinho);font-weight:600}
+
+/* Atendimento (serviços) */
+.atend{background:var(--papel-2)}
+.atend-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,7vw,112px);align-items:end}
+.atend-topo p{color:var(--cinza);max-width:30em}
+.lista{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;border-top:1px solid var(--linha)}
+.lista li{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:baseline;padding:34px 0;border-bottom:1px solid var(--linha);transition:background-color .3s}
+.lista .num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--vinho)}
+.lista h3{font-size:clamp(30px,3vw,42px);line-height:1.05;transition:transform .45s var(--mola);transform-origin:left}
+.lista p{color:var(--cinza);max-width:34em}
+.lista li:hover h3{transform:translateX(6px)}
+
+/* Banda escura: avaliações */
+.escuro{background:var(--vinho-noite);color:#F8F3F3;overflow:hidden;isolation:isolate}
+.escuro::after{content:"";position:absolute;right:-6%;top:50%;width:min(52vw,640px);aspect-ratio:542/747;transform:translateY(-50%);background:url("/clinica-tauil-taubate/assets/marca-tauil.svg") center/contain no-repeat;opacity:.07;filter:brightness(0) invert(1);z-index:-1;pointer-events:none}
+.aval-grade{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,7vw,112px);align-items:start}
+.placar{margin-top:40px}
+.placar-num{font-family:var(--serif);font-weight:500;font-size:clamp(120px,15vw,210px);line-height:.82;letter-spacing:-.03em;color:#F8F3F3}
+.placar .estrelas{color:var(--rosa);margin:18px 0 8px}
+.placar .estrelas svg{width:20px;height:20px}
+.placar p{color:var(--rosa);font-size:16px}
+.citacoes{display:grid;gap:0}
+.citacao{margin:0;padding:36px 0;border-top:1px solid var(--linha-clara)}
+.citacao:last-child{border-bottom:1px solid var(--linha-clara)}
+.citacao blockquote{margin:0;font-family:var(--serif);font-size:clamp(24px,2.3vw,32px);line-height:1.28;font-weight:500;color:#F8F3F3}
+.citacao.destaque blockquote{font-size:clamp(28px,2.9vw,40px);line-height:1.2}
+.citacao figcaption{margin-top:18px;font-size:14px;letter-spacing:.06em;color:var(--rosa)}
+.citacao figcaption b{color:#F8F3F3;font-weight:600;letter-spacing:0;font-size:15px;margin-right:6px}
+.aval-rodape{margin-top:32px}
+
+/* Como marcar */
+.passos{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);counter-reset:p}
+.passo{position:relative;padding:32px 0 0;border-top:2px solid var(--vinho)}
+.passo::before{counter-increment:p;content:"0" counter(p);display:block;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--vinho);margin-bottom:22px}
+.passo h3{font-size:clamp(26px,2.4vw,34px);line-height:1.1}
+.passo p{margin-top:12px;color:var(--cinza)}
+.passo a{color:var(--vinho);font-weight:600}
+
+/* Onde fica */
+.local{background:var(--papel-2)}
+.local-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:stretch}
+.endereco-grande{font-family:var(--serif);font-size:clamp(40px,4.8vw,68px);line-height:1.02;letter-spacing:-.012em;margin-top:22px;font-style:normal}
+.endereco-grande span{display:block;font-style:italic;color:var(--vinho)}
+.local-info{margin-top:28px;display:grid;gap:6px;color:var(--cinza)}
+.local-info a{color:var(--tinta);font-weight:600}
+.local .acoes{margin-top:36px}
+.mapa{position:relative;min-height:440px;border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);background:var(--papel)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.02)}
+
+/* Dúvidas */
+.duvidas-grade{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,7vw,112px);align-items:start}
+.faq{border-top:1px solid var(--linha)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:44px;padding:28px 0;cursor:pointer;list-style:none;font-family:var(--serif);font-size:clamp(24px,2.2vw,30px);line-height:1.15;font-weight:500;transition:color .2s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--vinho)}
+.faq summary .mais{position:relative;width:36px;height:36px;flex:none;border:1px solid var(--linha);border-radius:50%;transition:transform .45s var(--mola),background-color .2s,border-color .2s}
+.faq summary .mais::before,.faq summary .mais::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--vinho);transform:translate(-50%,-50%)}
+.faq summary .mais::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .45s var(--mola)}
+.faq summary:hover .mais{border-color:var(--vinho)}
+.faq details[open] .mais{background:var(--vinho);border-color:var(--vinho)}
+.faq details[open] .mais::before,.faq details[open] .mais::after{background:#fff}
+.faq details[open] .mais::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq .resposta{padding:0 56px 30px 0;color:var(--cinza);max-width:38em}
+.faq .resposta a{color:var(--vinho);font-weight:600}
+
+/* Fecho */
+.fecho{background:var(--vinho);color:#F8F3F3;text-align:left;overflow:hidden;isolation:isolate}
+.fecho .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:40px;align-items:end}
+.fecho h2{font-size:clamp(44px,6vw,88px);line-height:.98;letter-spacing:-.015em}
+.fecho h2 em{font-style:italic;color:var(--rosa)}
+.fecho p{margin-top:22px;color:var(--rosa);font-size:18px}
+.fecho p a{color:#F8F3F3;font-weight:600}
+.fecho .btn{--fundo:#F8F3F3;--cor:var(--vinho-noite);box-shadow:none;min-height:58px;padding:0 30px;font-size:17px}
+.fecho .btn:hover{background:#fff}
+.fecho :focus-visible{outline-color:#F8F3F3}
+
+/* Rodapé */
+.rodape{background:var(--vinho-noite);color:var(--rosa);padding:72px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
+.rodape-grade{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:40px;padding-bottom:48px;border-bottom:1px solid var(--linha-clara)}
+.rodape .marca{color:#F8F3F3}
+.rodape .marca svg{height:54px}
+.rodape h2{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#F8F3F3;margin-bottom:14px}
+.rodape address{font-style:normal;line-height:1.7}
+.rodape a{color:#F8F3F3;text-decoration:none}
+.rodape ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.rodape ul a{display:inline-flex;align-items:center;min-height:44px}
+.aviso{padding-top:28px;font-size:13.5px;line-height:1.6;color:var(--rosa-2)}
+
+/* Barra fixa no celular */
+.barra{display:none}
+
+@media (max-width:1024px){
+  .menu{display:none}
+  .pilula .btn{margin-left:auto}
+  .abertura::before{width:40%}
+  .lista li{grid-template-columns:64px minmax(0,1fr);row-gap:10px}
+  .lista p{grid-column:2}
+}
+@media (max-width:860px){
+  .abertura{min-height:auto;padding:112px 0 56px}
+  .abertura::before{width:100%;height:42%;inset:auto 0 0 0}
+  .abertura-grade,.sobre-grade,.atend-topo,.aval-grade,.local-grade,.duvidas-grade,.fecho .wrap{grid-template-columns:minmax(0,1fr)}
+  .quadro{max-width:560px}
+  .quadro-foto{aspect-ratio:4/3}
+  .quadro-selo{left:8px;bottom:-14px}
+  .fatos ul{grid-template-columns:minmax(0,1fr)}
+  .fatos li,.fatos li+li{padding:22px 0;border-left:0}
+  .fatos li+li{border-top:1px solid var(--linha)}
+  .passos{grid-template-columns:minmax(0,1fr);gap:36px}
+  .mapa{min-height:340px}
+  .placar{margin-top:28px}
+  .rodape-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .rodape-grade>div:first-child{grid-column:1/-1}
+  .escuro::after{width:90vw;right:-30%;opacity:.05}
+}
+@media (max-width:640px){
+  body{font-size:16.5px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .topo{inset:10px 0 auto}
+  .pilula{padding:6px 6px 6px 16px}
+  .marca svg{height:30px}
+  .pilula .btn{min-height:44px;padding:0 16px;font-size:14px}
+  .pilula .btn svg{display:none}
+  .abertura h1{font-size:clamp(42px,11.5vw,56px)}
+  .acoes{flex-direction:column;align-items:stretch}
+  .acoes .btn{width:100%}
+  .prova-nota{font-size:44px}
+  .lista li{grid-template-columns:minmax(0,1fr);padding:28px 0}
+  .lista p{grid-column:auto}
+  .faq .resposta{padding-right:0}
+  .rodape-grade{grid-template-columns:minmax(0,1fr)}
+  .barra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px var(--borda) calc(10px + env(safe-area-inset-bottom));background:rgba(248,244,241,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--linha)}
+  .barra .btn{min-height:52px;padding:0 14px;font-size:15px;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<!--
+  Página de demonstração · Clínica Tauil (Taubaté)
+  Tipo: serviço (clínica). Modelo claro editorial com banda vinho.
+  Logo: vetorizado da foto de perfil do WhatsApp. Cores: vinho do perfil, grafite e madeira da fachada.
+-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="logo" viewBox="0 0 1920 800">
+      <g transform="translate(0,800) scale(0.1,-0.1)" fill="currentColor">
+<path d="M2570 7629 c-80 -11 -190 -54 -190 -74 0 -21 28 -27 170 -35 74 -5 171 -13 215 -19 44 -6 123 -15 175 -21 125 -13 466 -107 592 -163 118 -52 307 -143 328 -157 14 -9 52 -31 84 -49 86 -48 285 -192 400 -291 181 -155 331 -318 461 -504 98 -140 247 -401 268 -472 8 -27 24 -69 35 -94 11 -25 28 -90 37 -145 9 -55 27 -147 40 -205 30 -133 65 -334 66 -380 1 -46 13 -78 23 -62 15 25 10 363 -6 437 -9 39 -28 124 -42 190 -73 344 -257 712 -517 1035 -84 105 -305 324 -414 411 -97 78 -275 205 -365 261 -109 68 -315 172 -399 202 -40 14 -81 30 -91 36 -22 12 -220 67 -310 87 -81 18 -456 26 -560 12z"/>
+<path d="M8720 7135 c-51 -38 -94 -104 -84 -130 10 -25 62 -14 142 32 54 32 68 44 70 67 4 35 -23 66 -57 66 -14 0 -46 -16 -71 -35z"/>
+<path d="M6915 6890 c-78 -7 -77 -11 5 -14 137 -6 153 -12 227 -91 37 -40 76 -83 85 -96 15 -23 17 -23 34 -7 23 22 31 117 14 158 -21 50 -54 60 -182 58 -62 -1 -144 -4 -183 -8z"/>
+<path d="M8553 6889 c-50 -14 -56 -37 -31 -105 22 -57 23 -72 23 -414 0 -314 -2 -359 -17 -386 -9 -17 -24 -36 -32 -43 -24 -20 -19 -39 17 -58 55 -31 282 -16 303 19 4 5 -9 31 -27 56 -34 47 -34 47 -37 400 -3 335 -2 357 17 415 27 80 27 86 -11 101 -44 18 -165 26 -205 15z"/>
+<path d="M11365 6891 c-55 -10 -29 -18 76 -25 118 -7 144 -20 219 -110 34 -42 68 -76 75 -76 26 0 40 33 40 96 0 56 -3 67 -28 91 -27 28 -27 28 -185 29 -86 1 -175 -1 -197 -5z"/>
+<path d="M7655 6880 c-44 -3 -86 -9 -92 -13 -19 -12 -16 -38 9 -93 21 -47 21 -60 20 -406 -1 -378 -1 -378 -50 -431 -25 -26 -25 -28 -9 -45 16 -15 50 -18 305 -22 158 -3 304 -2 326 1 54 9 85 45 107 125 38 138 18 148 -85 40 -85 -89 -119 -101 -241 -92 -72 5 -83 8 -107 35 -16 18 -29 47 -33 73 -4 24 -5 187 -3 363 4 283 7 326 23 373 14 40 16 57 9 70 -14 21 -74 29 -179 22z"/>
+<path d="M9112 6874 c-29 -20 -28 -44 8 -107 32 -57 46 -134 43 -242 -1 -66 -1 -138 0 -200 2 -80 -25 -291 -43 -332 -10 -23 -28 -46 -39 -52 -29 -16 -26 -45 4 -59 14 -7 57 -12 94 -12 132 0 164 19 119 68 -52 56 -57 73 -68 218 -13 179 -3 358 20 387 16 19 20 19 49 8 18 -8 52 -40 79 -76 26 -34 103 -136 171 -226 68 -90 146 -191 173 -224 27 -33 63 -77 80 -99 58 -72 121 -79 168 -19 21 28 22 31 15 238 -4 132 -3 271 5 375 11 157 19 195 61 297 12 29 11 35 -4 50 -14 14 -32 17 -93 15 -76 -2 -114 -13 -114 -34 0 -6 14 -39 31 -74 39 -78 53 -192 46 -349 -8 -157 -31 -205 -85 -176 -18 10 -120 134 -369 448 -56 71 -111 137 -120 146 -22 19 -123 47 -173 47 -19 0 -46 -7 -58 -16z"/>
+<path d="M10365 6881 c-34 -5 -40 -10 -43 -33 -2 -15 6 -56 18 -91 21 -61 21 -78 18 -403 -3 -339 -3 -339 -37 -397 -25 -45 -31 -61 -22 -70 17 -17 254 -22 292 -7 34 14 36 28 10 78 -31 62 -34 95 -33 429 1 261 4 331 16 374 19 64 20 93 4 106 -16 13 -170 23 -223 14z"/>
+<path d="M11194 6861 c-83 -24 -139 -59 -202 -125 -92 -97 -132 -210 -132 -373 0 -233 117 -406 328 -486 52 -20 74 -22 243 -20 169 1 191 4 228 23 62 31 130 145 103 172 -8 8 -24 0 -56 -30 -46 -43 -96 -71 -160 -92 -48 -15 -170 2 -230 32 -179 91 -267 350 -206 606 26 109 45 142 130 235 69 74 71 77 43 76 -15 0 -55 -8 -89 -18z"/>
+<path d="M12390 6858 c-39 -27 -82 -122 -106 -233 -8 -38 -23 -83 -33 -100 -24 -39 -85 -191 -112 -280 -32 -105 -95 -224 -150 -282 -27 -28 -49 -57 -49 -63 0 -19 49 -30 130 -30 130 0 154 20 104 86 -24 30 -26 41 -21 88 7 71 38 130 89 166 38 28 48 30 124 30 78 0 85 -2 126 -33 50 -38 67 -69 84 -150 11 -50 10 -65 -4 -103 -15 -40 -15 -45 0 -60 23 -23 88 -33 182 -27 166 9 177 17 115 89 -52 60 -69 95 -123 250 -24 71 -68 194 -96 274 -28 80 -62 177 -75 217 -32 99 -62 149 -101 168 -41 19 -45 19 -84 -7z m-3 -296 c22 -14 63 -117 63 -158 0 -81 -92 -110 -153 -49 -34 34 -15 147 32 194 22 22 38 26 58 13z"/>
+<path d="M6678 6852 c-104 -37 -215 -150 -263 -269 -24 -57 -29 -87 -33 -184 -5 -129 6 -183 59 -292 36 -76 64 -106 154 -167 111 -75 151 -85 350 -85 192 0 238 11 292 68 39 40 59 105 39 125 -12 12 -22 6 -69 -36 -42 -38 -73 -56 -126 -73 -70 -23 -71 -23 -148 -5 -182 43 -267 141 -307 356 -21 107 -20 148 4 264 24 118 33 136 115 230 36 41 65 77 65 80 0 12 -87 4 -132 -12z"/>
+<path d="M1853 6720 c26 -10 70 -33 97 -50 54 -34 84 -36 88 -5 4 34 -13 46 -72 51 -32 3 -69 9 -82 15 -14 5 -37 9 -52 9 -22 -1 -19 -4 21 -20z"/>
+<path d="M2090 6509 c0 -43 56 -99 99 -99 61 0 111 40 111 90 0 27 -20 34 -65 21 -28 -8 -47 -7 -79 4 -59 21 -66 19 -66 -16z"/>
+<path d="M2645 6494 c-11 -2 -43 -9 -72 -15 -28 -5 -56 -16 -62 -22 -22 -27 7 -39 125 -52 314 -35 515 -81 722 -166 108 -45 329 -153 352 -174 8 -7 60 -43 115 -80 121 -82 171 -124 295 -248 129 -128 186 -196 253 -299 86 -131 195 -323 203 -355 4 -15 15 -42 25 -59 11 -17 24 -55 29 -84 6 -29 21 -76 35 -104 l25 -51 -6 82 c-3 54 -14 104 -30 143 -13 33 -24 66 -24 75 0 53 -165 372 -246 475 -182 231 -330 386 -465 486 -14 10 -51 38 -81 60 -70 54 -283 187 -339 213 -123 56 -252 106 -319 123 -41 11 -100 26 -130 34 -54 14 -363 28 -405 18z"/>
+<path d="M1820 6153 c-146 -22 -270 -105 -414 -277 -27 -32 -60 -63 -73 -69 -23 -10 -24 -14 -18 -61 8 -60 22 -79 37 -53 16 30 145 149 211 195 141 99 246 135 393 135 66 0 91 -5 138 -26 78 -36 145 -94 206 -178 28 -38 57 -69 65 -69 24 0 28 45 10 100 -38 114 -191 260 -308 295 -47 14 -182 18 -247 8z"/>
+<path d="M6306 5206 c-33 -32 -46 -80 -127 -466 -27 -126 -16 -183 32 -159 9 4 40 47 69 95 66 107 116 159 184 190 107 49 162 54 636 65 245 5 469 7 499 4 38 -5 61 -14 78 -31 24 -24 24 -24 20 -1726 -3 -1701 -3 -1703 -25 -1817 -30 -161 -46 -204 -92 -245 -36 -32 -91 -56 -131 -56 -9 0 -27 -8 -39 -18 -21 -17 -21 -19 -5 -35 9 -9 28 -17 43 -18 15 0 227 -2 472 -3 521 -4 655 1 676 22 23 23 0 40 -64 47 -146 16 -212 43 -266 108 -48 59 -53 77 -72 245 -15 129 -18 340 -23 1757 -3 886 -4 1636 -1 1668 7 68 22 86 82 97 24 5 222 5 439 0 418 -9 441 -12 624 -67 80 -24 96 -33 141 -79 51 -52 77 -103 88 -175 13 -77 57 -89 76 -20 14 52 31 477 21 529 -17 86 -61 99 -217 65 -73 -17 -176 -18 -1349 -18 -1339 0 -1437 3 -1604 46 -100 26 -136 25 -165 -5z"/>
+<path d="M795 5082 c-49 -13 -97 -29 -106 -36 -9 -6 -58 -56 -108 -111 -87 -93 -150 -186 -194 -280 -32 -69 -77 -212 -86 -277 -5 -35 -15 -97 -21 -138 -17 -106 -7 -363 24 -600 15 -107 30 -213 35 -235 5 -22 19 -83 30 -135 21 -95 38 -151 127 -415 112 -334 296 -712 490 -1005 369 -558 815 -967 1266 -1158 53 -23 159 -58 235 -78 121 -32 157 -37 291 -41 98 -4 180 -1 230 7 133 21 388 110 495 173 79 47 235 163 330 247 57 50 321 359 376 439 25 38 68 102 95 142 27 41 57 86 67 100 60 89 245 445 295 569 62 153 77 201 67 211 -13 13 -48 -31 -98 -126 -20 -38 -54 -97 -75 -130 -20 -33 -68 -109 -105 -170 -128 -208 -155 -250 -204 -320 -28 -38 -84 -117 -125 -175 -133 -187 -362 -429 -503 -529 -121 -88 -285 -164 -435 -204 -117 -30 -132 -32 -303 -32 -172 1 -185 2 -297 33 -65 18 -171 54 -235 80 -117 47 -345 168 -414 220 -341 255 -646 661 -956 1272 -180 355 -269 597 -374 1015 -13 50 -35 215 -54 403 -32 315 35 699 158 902 153 252 343 320 532 190 53 -36 69 -38 60 -7 -12 39 -56 100 -118 162 l-60 59 -121 2 c-101 1 -136 -3 -211 -24z"/>
+<path d="M2305 4834 c-22 -22 -19 -70 10 -155 30 -88 54 -126 127 -199 74 -75 309 -220 358 -220 46 0 11 48 -67 92 -57 33 -167 129 -238 211 -61 69 -95 125 -115 187 -31 95 -46 112 -75 84z"/>
+<path d="M2170 4786 c-21 -57 -33 -160 -32 -286 1 -199 15 -291 67 -433 48 -129 179 -398 247 -507 126 -200 236 -356 310 -437 21 -24 38 -47 38 -53 0 -5 14 -16 30 -25 26 -13 30 -14 30 -1 0 35 -110 250 -175 341 -49 68 -208 360 -273 500 -93 199 -130 301 -147 396 -8 43 -21 101 -29 130 -11 36 -16 95 -16 188 0 176 -22 259 -50 187z"/>
+<path d="M10690 4350 c-40 -40 -94 -169 -174 -415 -13 -38 -47 -133 -75 -210 -29 -77 -61 -165 -71 -195 -10 -30 -30 -84 -43 -120 -33 -87 -130 -355 -205 -565 -34 -93 -82 -226 -108 -295 -71 -192 -101 -272 -159 -435 -29 -82 -73 -206 -98 -275 -24 -69 -64 -179 -87 -245 -23 -66 -72 -183 -110 -260 -81 -167 -117 -207 -245 -270 -88 -43 -88 -43 -50 -59 31 -13 85 -16 319 -16 281 0 356 7 356 35 0 7 -19 26 -42 42 -55 37 -68 64 -68 141 0 81 26 178 140 517 185 553 177 534 249 556 24 7 188 9 471 7 484 -3 474 -2 505 -71 22 -50 63 -154 100 -252 102 -275 126 -340 164 -445 23 -63 58 -154 77 -202 41 -105 53 -160 46 -228 -5 -59 12 -86 62 -95 33 -6 521 -27 622 -28 64 0 110 17 128 46 9 14 7 21 -8 33 -11 8 -31 14 -44 14 -13 0 -62 12 -109 26 -95 29 -168 81 -218 154 -81 121 -138 245 -271 588 -25 64 -52 133 -61 152 -15 33 -32 79 -108 285 -18 50 -54 144 -80 210 -26 66 -62 159 -81 207 -19 49 -34 94 -34 101 0 7 -15 44 -33 82 -19 39 -39 88 -46 110 -7 22 -25 72 -41 110 -70 170 -83 205 -110 285 -61 181 -81 234 -104 289 -14 31 -48 117 -76 191 -29 74 -70 180 -92 235 -21 55 -49 127 -60 160 -33 97 -90 143 -128 105z m-12 -702 c22 -25 61 -104 62 -127 0 -7 11 -39 24 -70 13 -31 50 -135 81 -231 32 -96 61 -179 65 -185 4 -5 22 -55 39 -110 18 -55 52 -155 77 -222 52 -145 56 -192 18 -222 -26 -20 -38 -21 -390 -21 -351 0 -365 1 -384 20 -29 29 -25 75 14 182 30 85 147 440 217 663 113 360 107 345 138 345 10 0 27 -10 39 -22z"/>
+<path d="M14410 4348 c-40 -15 -53 -51 -23 -66 10 -5 60 -20 111 -32 52 -13 105 -32 118 -43 56 -43 55 -33 59 -630 3 -304 10 -626 16 -717 14 -196 6 -592 -16 -789 -27 -238 -107 -486 -198 -614 -71 -99 -226 -233 -317 -274 -94 -43 -243 -86 -295 -86 -161 -1 -375 16 -440 35 -178 51 -356 189 -446 343 -23 39 -59 98 -80 132 -43 70 -68 147 -100 308 -21 109 -22 117 -20 1150 1 710 5 1051 13 1075 16 53 54 87 130 116 38 14 68 32 68 39 0 30 -77 36 -440 33 -224 -2 -363 -7 -369 -13 -14 -14 -6 -24 65 -78 71 -54 92 -91 106 -191 7 -46 9 -389 5 -991 -5 -873 -4 -926 14 -1035 43 -261 72 -359 154 -519 84 -165 323 -379 513 -458 118 -50 247 -85 412 -114 228 -38 246 -39 355 -18 304 58 430 100 585 196 151 94 166 106 233 185 134 158 213 292 258 433 26 83 70 306 79 407 6 62 13 390 15 728 2 338 9 656 15 705 5 50 10 132 10 182 0 138 19 343 36 388 21 55 48 81 122 118 77 38 81 58 16 83 -41 15 -57 16 -128 7 -76 -11 -369 -4 -541 12 -37 3 -73 0 -95 -7z"/>
+<path d="M15648 4349 c-54 -20 -42 -72 20 -88 20 -5 54 -13 75 -17 49 -8 103 -61 116 -111 16 -66 23 -546 23 -1608 0 -1165 -4 -1272 -53 -1372 -25 -53 -38 -66 -81 -90 -99 -54 -58 -72 162 -74 91 0 233 -5 315 -11 247 -17 304 -12 357 31 22 19 22 21 6 37 -12 12 -41 19 -101 24 -97 8 -123 22 -161 91 -52 94 -56 202 -56 1544 0 752 4 1251 10 1318 13 132 31 171 100 221 93 67 46 104 -115 91 -42 -4 -117 0 -185 9 -127 17 -390 20 -432 5z"/>
+<path d="M17107 4327 c-21 -5 -37 -15 -37 -23 0 -7 26 -27 58 -43 66 -33 109 -73 128 -117 32 -76 35 -238 31 -1444 -3 -657 -9 -1256 -15 -1330 -14 -201 -53 -282 -155 -324 -88 -36 -2 -56 243 -56 321 0 1058 -20 1165 -31 195 -21 201 -22 258 -5 139 40 185 140 203 443 6 95 5 110 -10 123 -28 22 -46 3 -103 -110 -62 -123 -105 -170 -199 -216 -90 -45 -153 -53 -409 -54 -336 0 -482 43 -530 157 -30 70 -47 204 -41 309 5 72 2 128 -9 193 -14 79 -16 236 -18 1154 -2 1062 -2 1062 21 1142 13 44 30 90 38 103 8 13 55 41 104 64 49 22 87 44 85 48 -3 4 -24 11 -47 15 -60 11 -716 12 -761 2z"/>
+<path d="M1951 4253 c-6 -16 -15 -59 -21 -98 -18 -116 -97 -243 -264 -423 -47 -50 -86 -96 -86 -101 0 -44 102 25 240 161 80 79 115 121 145 178 37 71 39 79 39 162 -1 80 -16 148 -34 148 -4 0 -13 -12 -19 -27z"/>
+<path d="M2853 2725 c-3 -9 0 -58 7 -110 11 -76 11 -108 1 -167 -15 -87 -73 -265 -106 -328 -93 -175 -126 -249 -123 -271 3 -24 3 -24 31 6 85 90 195 277 252 430 68 180 70 265 9 384 -35 69 -58 87 -71 56z"/>
+      </g>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.6 2.87 6.08 6.63.8-4.9 4.56 1.27 6.58L12 17.37l-5.87 3.25 1.27-6.58-4.9-4.56 6.63-.8L12 2.6Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <nav class="pilula" aria-label="Principal">
+      <a class="marca" href="#inicio" aria-label="Clínica Tauil, voltar ao início">
+        <svg viewBox="0 0 1920 800" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      </a>
+      <ul class="menu">
+        <li><a href="#atendimento">Atendimento</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#onde-fica">Onde fica</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+      <a class="btn" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Marcar consulta
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura revela" id="inicio" aria-labelledby="titulo-abertura">
+    <div class="wrap abertura-grade">
+      <div>
+        <p class="rotulo entra" style="--i:0">Cardiologia · Centro, Taubaté</p>
+        <h1 id="titulo-abertura">
+          <span class="sr">Clínica Tauil, cardiologia em Taubaté. </span>
+          <span class="linha entra" style="--i:1">Atendimento</span>
+          <span class="linha entra" style="--i:2"><em>atencioso,</em> da</span>
+          <span class="linha entra" style="--i:3">recepção à consulta.</span>
+        </h1>
+        <p class="lead entra" style="--i:4">A <strong>Clínica Tauil</strong> fica na R. Vicente Costa Braga, 58, no Centro de Taubaté. Consultas de cardiologia e ultrassonografia, marcadas pelo WhatsApp. São 53 avaliações no Google, com média 4,7.</p>
+        <div class="acoes entra" style="--i:5">
+          <a class="btn" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp
+          </a>
+          <a class="btn btn-linha" href="#onde-fica">Ver endereço e mapa</a>
+        </div>
+      </div>
+      <figure class="quadro">
+        <div class="quadro-foto">
+          <img src="/clinica-tauil-taubate/assets/fachada-clinica-tauil.jpg" width="847" height="478" alt="Fachada da Clínica Tauil Cardiologia: parede grafite com o logo do coração em vinho, porta de ripas de madeira e muro de tijolinho cinza com o número 58" fetchpriority="high">
+        </div>
+        <div class="quadro-selo">
+          <img src="/clinica-tauil-taubate/assets/marca-tauil.svg" alt="" width="34" height="47">
+          <div><b>4,7 no Google</b>53 avaliações</div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="fatos" aria-label="Resumo">
+    <div class="wrap">
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9L12 3.5Z" stroke-linejoin="round"/></svg>
+          <div><b>Nota 4,7 no Google</b><span>53 avaliações de pacientes</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 20.5 11.6Z" stroke-linejoin="round"/></svg>
+          <div><b>Marcação pelo WhatsApp</b><span>(12) 99154-7393</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3"/></svg>
+          <div><b>Centro, Taubaté</b><span>R. Vicente Costa Braga, 58</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
+    <div class="wrap sobre-grade">
+      <div>
+        <p class="rotulo">A clínica</p>
+        <h2 class="titulo-secao" id="titulo-sobre">Cardiologia no <em>Centro</em> de Taubaté.</h2>
+      </div>
+      <div class="sobre-texto">
+        <p>A Clínica Tauil atende na R. Vicente Costa Braga, 58, no Centro de Taubaté. Você marca a consulta pelo WhatsApp e é recebido pela equipe da recepção.</p>
+        <p>A clínica reúne cardiologia e ultrassonografia, com mais de um médico na equipe. Nas avaliações, os pacientes citam pelo nome a Dra. Heloísa, o Dr. Paulo e a Dra. Natália, e elogiam a atenção da equipe desde a recepção.</p>
+        <p>Para marcar ou tirar uma dúvida, é só chamar no WhatsApp: <a class="sub" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">(12) 99154-7393</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao atend" id="atendimento" aria-labelledby="titulo-atend">
+    <div class="wrap">
+      <div class="atend-topo">
+        <div>
+          <p class="rotulo">Atendimento</p>
+          <h2 class="titulo-secao" id="titulo-atend">O que você <em>encontra</em> na clínica.</h2>
+        </div>
+        <p>Consulta e exame no mesmo endereço, no Centro. Pergunte pelo WhatsApp qual médico atende o que você precisa.</p>
+      </div>
+      <ul class="lista">
+        <li>
+          <span class="num">01</span>
+          <h3>Cardiologia</h3>
+          <p>Consulta de cardiologia com a equipe médica da clínica, no Centro de Taubaté.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>Ultrassonografia</h3>
+          <p>O exame é feito na própria clínica, por médica da equipe.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>Acompanhamento</h3>
+          <p>Há pacientes que se tratam com o mesmo médico da clínica há muitos anos.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao escuro" id="avaliacoes" aria-labelledby="titulo-aval">
+    <div class="wrap aval-grade">
+      <div>
+        <p class="rotulo">Avaliações no Google</p>
+        <h2 class="titulo-secao" id="titulo-aval">Quem passa pela clínica <em>volta.</em></h2>
+        <p class="sr">Nota 4,7 de 5, média de 53 avaliações no Google.</p>
+        <div class="placar">
+          <div class="placar-num" aria-hidden="true">4,7</div>
+          <div class="estrelas" aria-hidden="true">
+            <svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg>
+          </div>
+          <p aria-hidden="true">média de 53 avaliações</p>
+        </div>
+      </div>
+      <div>
+        <div class="citacoes">
+          <figure class="citacao destaque">
+            <blockquote><p>"Dr. Paulo cuida da minha mãe há muitos anos, sempre muito atencioso e cuidadoso. Equipe da clínica muito educada e atenciosa."</p></blockquote>
+            <figcaption><b>Daniel Tavares</b>5 estrelas no Google</figcaption>
+          </figure>
+          <figure class="citacao">
+            <blockquote><p>"Atendimento excepcional! Desde a recepção até a consulta, Dra. Heloísa é uma ótima profissional, muito atenciosa e paciente conosco."</p></blockquote>
+            <figcaption><b>Camilla Carvalho</b>5 estrelas no Google</figcaption>
+          </figure>
+          <figure class="citacao">
+            <blockquote><p>"Atendimento como sempre com excelência. (...) Ele também elogiou desde a recepção, como a Dra. Natália e a Dra. que fez a ultrassonografia. Parabéns à equipe Tauil."</p></blockquote>
+            <figcaption><b>Sandra Regina dos Santos Gomes</b>5 estrelas no Google</figcaption>
+          </figure>
+        </div>
+        <div class="aval-rodape">
+          <a class="btn btn-linha" href="https://www.google.com/maps/place/Clinica+Tauil/data=!4m7!3m6!1s0x94ccf8feaf9b58f7:0xbf31f45df1b70875!8m2!3d-23.0278641!4d-45.5664616!16s%2Fg%2F12cp73tf_!19sChIJ91ibr_74zJQRdQi38V30Mb8?hl=pt-BR" target="_blank" rel="noopener">Ler avaliações no Google</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-marcar" aria-labelledby="titulo-passos">
+    <div class="wrap">
+      <p class="rotulo">Como marcar</p>
+      <h2 class="titulo-secao" id="titulo-passos">Sua consulta em <em>três</em> passos.</h2>
+      <ol class="passos">
+        <li class="passo">
+          <h3>Chame no WhatsApp</h3>
+          <p>Mande uma mensagem para <a class="sub" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">(12) 99154-7393</a> dizendo que quer marcar.</p>
+        </li>
+        <li class="passo">
+          <h3>Informe o convênio</h3>
+          <p>Diga o nome e o plano do seu convênio antes de fechar o horário.</p>
+        </li>
+        <li class="passo">
+          <h3>Venha à clínica</h3>
+          <p>R. Vicente Costa Braga, 58, no Centro de Taubaté. A fachada é grafite, com o logo do coração.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao local" id="onde-fica" aria-labelledby="titulo-local">
+    <div class="wrap local-grade">
+      <div>
+        <p class="rotulo">Onde fica</p>
+        <h2 class="sr" id="titulo-local">Endereço da Clínica Tauil</h2>
+        <address class="endereco-grande">R. Vicente Costa Braga, 58 <span>Centro, Taubaté</span></address>
+        <div class="local-info">
+          <p>Taubaté, SP · CEP 12030-150</p>
+          <p>WhatsApp e telefone: <a class="sub" href="tel:+5512991547393">(12) 99154-7393</a></p>
+        </div>
+        <div class="acoes">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Clinica%20Tauil%2C%20R.%20Vicente%20Costa%20Braga%2C%2058%20-%20Centro%2C%20Taubat%C3%A9%20-%20SP%2C%2012030-150" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-linha" href="tel:+5512991547393">Ligar para a clínica</a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Clinica%20Tauil%2C%20R.%20Vicente%20Costa%20Braga%2C%2058%20-%20Centro%2C%20Taubat%C3%A9%20-%20SP%2C%2012030-150&amp;output=embed" title="Mapa com a localização da Clínica Tauil na R. Vicente Costa Braga, 58, Centro de Taubaté" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas" aria-labelledby="titulo-duvidas">
+    <div class="wrap duvidas-grade">
+      <div>
+        <p class="rotulo">Dúvidas</p>
+        <h2 class="titulo-secao" id="titulo-duvidas">Antes de <em>marcar.</em></h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Onde fica? <span class="mais" aria-hidden="true"></span></summary>
+          <p class="resposta">Na R. Vicente Costa Braga, 58, Centro, Taubaté, SP, CEP 12030-150. <a class="sub" href="https://www.google.com/maps/dir/?api=1&amp;destination=Clinica%20Tauil%2C%20R.%20Vicente%20Costa%20Braga%2C%2058%20-%20Centro%2C%20Taubat%C3%A9%20-%20SP%2C%2012030-150" target="_blank" rel="noopener">Abrir a rota no mapa</a>.</p>
+        </details>
+        <details>
+          <summary>Como marco uma consulta? <span class="mais" aria-hidden="true"></span></summary>
+          <p class="resposta">Pelo WhatsApp <a class="sub" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">(12) 99154-7393</a>. O mesmo número atende ligação.</p>
+        </details>
+        <details>
+          <summary>A clínica atende o meu convênio? <span class="mais" aria-hidden="true"></span></summary>
+          <p class="resposta">Pergunte pelo WhatsApp antes de marcar, informando o nome e o plano do seu convênio na mensagem.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao fecho" aria-labelledby="titulo-fecho">
+    <div class="wrap">
+      <div>
+        <h2 id="titulo-fecho">Marque sua consulta <em>pelo WhatsApp.</em></h2>
+        <p>Clínica Tauil · R. Vicente Costa Braga, 58, Centro · <a class="sub" href="tel:+5512991547393">(12) 99154-7393</a></p>
+      </div>
+      <a class="btn" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-grade">
+      <div>
+        <a class="marca" href="#inicio" aria-label="Clínica Tauil, voltar ao início">
+          <svg viewBox="0 0 1920 800" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+        </a>
+      </div>
+      <div>
+        <h2>Endereço</h2>
+        <address>R. Vicente Costa Braga, 58<br>Centro, Taubaté, SP<br>CEP 12030-150</address>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li><a class="sub" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">WhatsApp (12) 99154-7393</a></li>
+          <li><a class="sub" href="tel:+5512991547393">Ligar (12) 99154-7393</a></li>
+          <li><a class="sub" href="#onde-fica">Ver no mapa</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="aviso">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contato rápido">
+  <a class="btn btn-linha" href="tel:+5512991547393">Ligar</a>
+  <a class="btn" href="https://wa.me/5512991547393?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Cl%C3%ADnica%20Tauil%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp
+  </a>
+</nav>
+</body>
+</html>
