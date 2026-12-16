@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>XPhone | Assistência técnica de celular no Centro de São José dos Campos</title>
+<meta name="description" content="Manutenção de smartphones, compra, venda e troca de celulares e acessórios na Rua Vilaça, Centro de São José dos Campos. Nota 4,9 no Google.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="/xphone-assistencia-tecnica-celulares-sjc/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="XPhone Assistência Técnica de Celulares, São José dos Campos">
+<meta property="og:description" content="Manutenção de smartphones das principais marcas, compra, venda e troca de aparelhos e acessórios. Rua Vilaça, Centro de SJC.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/xphone-assistencia-tecnica-celulares-sjc/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/xphone-assistencia-tecnica-celulares-sjc/assets/loja-balcao.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobilePhoneStore",
+  "name": "XPhone Assistência Técnica de Celulares",
+  "image": "assets/loja-balcao.jpg",
+  "telephone": "+55 12 98154-4798",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Vilaça, 359",
+    "addressLocality": "São José dos Campos",
+    "addressRegion": "SP",
+    "postalCode": "12210-000",
+    "addressCountry": "BR"
+  },
+  "sameAs": ["https://instagram.com/xphonesjc"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "466",
+    "bestRating": "5"
+  }
+}
+</script>
+<style>
+/* Sistema de cor tirado do logo do WhatsApp (#F6B20D sobre preto) e da madeira do balcão (#9C663F). */
+:root{
+  --bg:#0b0a09;
+  --bg-2:#13110e;
+  --surface:#1a1713;
+  --line:rgba(237,234,224,.12);
+  --line-strong:rgba(237,234,224,.22);
+  --ink:#edeae0;
+  --muted:#aaa497;
+  --gold:#f6b20d;
+  --gold-soft:#ffc93d;
+  --gold-ink:#141006;
+  --wood:#9c663f;
+  --radius:10px;
+  --radius-lg:18px;
+  --wrap:1200px;
+  --pad:clamp(20px,5vw,48px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --f-head:"Outfit",system-ui,sans-serif;
+  --f-body:"Manrope",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark;scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:88px;scroll-padding-bottom:96px;-webkit-tap-highlight-color:rgba(246,178,13,.18)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--f-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--gold);color:var(--gold-ink);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Botões */
+.btn{--y:0;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 1rem/1 var(--f-body);text-decoration:none;border:1px solid transparent;cursor:pointer;transform:translateY(var(--y));transition:transform .2s var(--ease),background-color .2s,border-color .2s,box-shadow .2s;touch-action:manipulation}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{--y:-2px}
+.btn:active{--y:1px;transition-duration:.06s}
+.btn-gold{background:var(--gold);color:var(--gold-ink);box-shadow:0 8px 28px -12px rgba(246,178,13,.7)}
+.btn-gold:hover{background:var(--gold-soft);box-shadow:0 14px 34px -14px rgba(246,178,13,.85)}
+.btn-ghost{border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+.score,.facts dd,.rating-big .n,.big-address .gold{font-variant-numeric:tabular-nums lining-nums}
+.link{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:none;font-weight:700;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 10px)/0 1px no-repeat;transition:background-size .3s var(--ease)}
+.link:hover{background-size:100% 1px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 .8125rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+
+/* Topo */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.top.is-solid{background:rgba(11,10,9,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.brand{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.brand img{height:34px;width:auto}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a.navlink{font-weight:600;font-size:.9375rem;color:var(--muted);text-decoration:none;transition:color .2s;padding:12px 0}
+.nav a.navlink:hover{color:var(--ink)}
+.top .btn{min-height:44px;padding:0 18px;font-size:.9375rem}
+
+/* Abertura */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 72px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 55% at 78% 40%,rgba(156,102,63,.22),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(246,178,13,.07),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,88px);align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:800;margin:22px 0 22px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:clamp(1.0625rem,1.4vw,1.1875rem);color:var(--muted);max-width:34em}
+.lead strong{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.proof{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line);max-width:460px}
+.proof .score{font:800 2.5rem/1 var(--f-head);letter-spacing:-.03em}
+.stars{display:flex;gap:3px;color:var(--gold)}
+.stars svg{width:16px;height:16px}
+.proof small{display:block;color:var(--muted);font-size:.875rem;margin-top:4px}
+
+.hero-photo{position:relative;justify-self:end;width:100%;max-width:500px}
+.ring{position:absolute;z-index:-1;width:118%;aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;border-radius:50%;border:2px solid var(--gold);opacity:.55;mask:conic-gradient(from 20deg,#000 0 300deg,transparent 300deg 360deg);-webkit-mask:conic-gradient(from 20deg,#000 0 300deg,transparent 300deg 360deg)}
+.frame{border-radius:var(--radius-lg);overflow:hidden;background:var(--surface);box-shadow:0 40px 80px -40px rgba(0,0,0,.9),0 0 0 1px var(--line)}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.frame:hover img{transform:scale(1.025)}
+.hero-photo .frame{aspect-ratio:4/5}
+.tag{position:absolute;left:-28px;bottom:36px;display:flex;align-items:center;gap:12px;background:rgba(19,17,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line-strong);border-radius:14px;padding:14px 18px;font-size:.9375rem;line-height:1.3}
+.tag b{display:block;font-family:var(--f-head);font-size:1.0625rem}
+.tag span{color:var(--muted);font-size:.8125rem}
+.tag .dot{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--gold-ink);display:grid;place-items:center;flex:none}
+.tag .dot svg{width:20px;height:20px}
+
+/* Entrada da abertura */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes draw{from{opacity:0;rotate:-40deg}to{opacity:.55;rotate:0deg}}
+.enter{animation:rise .8s var(--ease) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.32s}.d5{animation-delay:.4s}
+.ring{animation:draw 1.4s var(--ease) .3s both}
+
+/* Faixa de marcas */
+.brands{border-block:1px solid var(--line);background:var(--bg-2)}
+.brands .wrap{display:flex;align-items:center;gap:clamp(20px,4vw,48px);padding-block:26px;flex-wrap:wrap;justify-content:space-between}
+.brands p{font-size:.875rem;color:var(--muted);max-width:15em;line-height:1.4}
+.brands ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 36px}
+.brands li{font:700 clamp(1rem,1.6vw,1.25rem)/1 var(--f-head);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:.82}
+
+/* Seções */
+section{position:relative}
+.sec{padding-top:clamp(80px,11vw,140px);padding-bottom:clamp(92px,12.5vw,160px)}
+.sec-head{display:grid;gap:18px;max-width:720px;margin-bottom:clamp(40px,6vw,64px)}
+.sec-head h2{font-size:clamp(2rem,4vw,3.25rem);font-weight:700}
+.sec-head p{color:var(--muted);font-size:1.125rem}
+
+/* Sobre */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.about-text{display:grid;gap:20px;color:var(--muted);font-size:1.125rem}
+.about-text p:first-child{color:var(--ink);font-size:1.3125rem;line-height:1.5;font-family:var(--f-head);font-weight:500;letter-spacing:-.01em}
+.about-text a[href^="tel"]{color:var(--gold);font-weight:700;text-decoration:none;white-space:nowrap}
+.facts{margin:0;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;background:var(--line);gap:1px}
+.facts div{background:var(--bg);padding:clamp(24px,3.5vw,40px);display:flex;flex-direction:column-reverse;gap:10px;transition:background-color .3s}
+.facts div:hover{background:var(--surface)}
+.facts dt{color:var(--muted);font-size:.9375rem}
+.facts dd{margin:0;font:800 clamp(2.4rem,5vw,4rem)/1 var(--f-head);letter-spacing:-.03em;color:var(--ink)}
+.facts div:first-child dd{color:var(--gold)}
+.svc .ico{transition:transform .3s var(--ease)}
+.svc:hover .ico{transform:scale(1.06)}
+
+/* Serviços */
+.services{background:var(--bg-2);border-block:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.svc{grid-column:span 2;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px 28px 32px;display:flex;flex-direction:column;gap:14px;transition:transform .25s var(--ease),border-color .25s}
+.svc:hover{transform:translateY(-2px);border-color:rgba(246,178,13,.45)}
+.svc:nth-child(4),.svc:nth-child(5){grid-column:span 3}
+.svc .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(246,178,13,.1);color:var(--gold);margin-bottom:6px}
+.svc .ico svg{width:24px;height:24px}
+.svc h3{font-size:1.375rem;font-weight:700;letter-spacing:-.01em}
+.svc p{color:var(--muted);font-size:1rem}
+.svc .num{position:absolute;top:26px;right:28px;font:600 .8125rem/1 var(--f-head);color:var(--muted);letter-spacing:.08em}
+
+/* Momento tipográfico: endereço */
+.address-moment{padding-block:clamp(80px,12vw,150px);overflow:hidden;text-align:left}
+.address-moment .eyebrow{margin-bottom:28px}
+.big-address{font:800 clamp(3.2rem,11.5vw,10.5rem)/.9 var(--f-head);letter-spacing:-.045em;margin:0}
+.big-address .out{color:transparent;-webkit-text-stroke:1.5px rgba(237,234,224,.55)}
+.big-address .gold{color:var(--gold)}
+.address-moment .sub{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;margin-top:40px;padding-top:28px;border-top:1px solid var(--line);color:var(--muted)}
+
+/* Loja */
+.store-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.store-grid .frame{aspect-ratio:auto}
+.store-grid .f1{aspect-ratio:13/16}
+.store-side{display:grid;grid-template-rows:auto 1fr;gap:16px}
+.store-side .f2{aspect-ratio:5/6}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;display:grid;gap:12px;align-content:center}
+.note h3{font-size:1.25rem}
+.note p{color:var(--muted);font-size:1rem}
+
+/* Avaliações */
+.reviews-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px);align-items:start}
+.rating-big{position:sticky;top:120px;display:grid;gap:14px}
+.rating-big .n{font:800 clamp(5rem,12vw,8.5rem)/.85 var(--f-head);letter-spacing:-.05em;color:var(--gold)}
+.rating-big .stars svg{width:22px;height:22px}
+.rating-big p{color:var(--muted)}
+.quotes{display:grid;gap:16px}
+.quote{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(26px,3.5vw,40px)}
+.quote blockquote{margin:0 0 22px;font-size:1.125rem;line-height:1.65;color:var(--ink)}
+.quote blockquote::before{content:"\201C";display:block;font:800 3.5rem/.6 var(--f-head);color:var(--gold);margin-bottom:12px}
+.quote figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9375rem}
+.quote figcaption b{color:var(--ink);font-weight:700}
+.quote .stars svg{width:14px;height:14px}
+.more{margin-top:28px}
+
+/* Passos */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--line-strong);padding-top:28px;display:grid;gap:12px;transition:border-color .3s}
+.steps li:hover{border-color:var(--gold)}
+.steps li::before{content:"0" counter(s);font:700 .875rem/1 var(--f-head);color:var(--gold);letter-spacing:.1em}
+.steps h3{font-size:1.375rem;font-weight:700}
+.steps p{color:var(--muted)}
+
+/* Onde fica */
+.visit{background:var(--bg-2);border-block:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,64px);align-items:stretch}
+.visit-info{display:grid;gap:28px;align-content:start}
+.visit-info dl{margin:0;display:grid;gap:22px}
+.visit-info dt{font:600 .8125rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.visit-info dd{margin:0;font-size:1.1875rem;font-weight:600}
+.visit-info dd a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.visit-info dd a:hover{color:var(--gold)}
+.visit-info .hint{color:var(--muted);font-size:.9375rem;font-weight:400;margin-top:6px}
+.map{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--surface)}
+.map iframe{display:block;width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+
+/* Dúvidas */
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font:600 clamp(1.125rem,2vw,1.375rem)/1.3 var(--f-head);min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:14px;height:14px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);rotate:45deg;translate:0 -4px;transition:rotate .3s var(--ease),translate .3s var(--ease)}
+.faq details[open] summary::after{rotate:225deg;translate:0 4px}
+.faq summary:hover{color:var(--gold)}
+.faq .ans{padding:0 0 28px;color:var(--muted);max-width:40em}
+
+/* Fecho */
+.close{text-align:center;padding-block:clamp(96px,13vw,170px);overflow:hidden;isolation:isolate}
+.close::before{content:"";position:absolute;z-index:-1;width:min(900px,140vw);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;border-radius:50%;border:2px solid rgba(246,178,13,.35);mask:conic-gradient(from 200deg,#000 0 300deg,transparent 300deg);-webkit-mask:conic-gradient(from 200deg,#000 0 300deg,transparent 300deg)}
+.close h2{font-size:clamp(2.4rem,6vw,5rem);font-weight:800;max-width:14ch;margin:0 auto 22px}
+.close p{color:var(--muted);font-size:1.1875rem;margin-bottom:36px}
+.close .actions{justify-content:center;margin-top:0}
+
+/* Rodapé */
+footer{border-top:1px solid var(--line);padding:48px 0 40px;font-size:.9375rem;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
+.foot img{height:30px;width:auto;margin-bottom:14px}
+.foot address{font-style:normal;line-height:1.7}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot nav a:hover{color:var(--gold)}
+.demo{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:.8125rem;color:#8d887c}
+
+/* Menu do celular */
+.menu-btn{display:none;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;color:var(--ink);font:700 .9375rem/1 var(--f-body);cursor:pointer;touch-action:manipulation;transition:border-color .2s,transform .2s var(--ease)}
+.menu-btn:hover{border-color:var(--gold)}
+.menu-btn:active{transform:translateY(1px)}
+.menu-btn i{position:relative;width:16px;height:2px;background:currentColor;border-radius:2px;transition:background-color .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease)}
+.menu-btn i::before{transform:translateY(-5px)}
+.menu-btn i::after{transform:translateY(5px)}
+.menu-btn[aria-expanded="true"] i{background:transparent}
+.menu-btn[aria-expanded="true"] i::before{transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] i::after{transform:rotate(-45deg)}
+.sheet{position:fixed;inset:76px 0 0;z-index:49;background:var(--bg);padding:24px var(--pad) 40px;display:flex;flex-direction:column;gap:4px;overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .3s var(--ease),visibility 0s .3s}
+.sheet.is-open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s var(--ease),visibility 0s}
+.sheet a.navlink{display:flex;align-items:center;min-height:60px;border-bottom:1px solid var(--line);font:700 1.75rem/1 var(--f-head);letter-spacing:-.02em;text-decoration:none}
+.sheet a.navlink:hover{color:var(--gold)}
+.sheet .btn{margin-top:28px}
+body.menu-open{overflow:hidden}
+
+/* Barra fixa no celular */
+.bar{display:none}
+
+@media (max-width:960px){
+  .nav a.navlink{display:none}
+  .menu-btn{display:inline-flex}
+  .top{background:rgba(11,10,9,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+  .hero-grid,.about-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr}
+  .hero{padding-top:108px;min-height:auto}
+  .hero-photo{justify-self:start;max-width:560px}
+  .tag{left:16px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:span 1}
+  .svc:nth-child(5){grid-column:1/-1}
+  .rating-big{position:static}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{padding-bottom:84px}
+  .top .btn{display:none}
+  .brand img{height:30px}
+  .hero h1{font-size:clamp(2.3rem,10.5vw,3rem)}
+  .actions .btn{width:100%}
+  .hero-photo .frame{aspect-ratio:4/4.4}
+  .tag{left:12px;right:12px;bottom:12px}
+  .ring{width:130%}
+  .brands .wrap{flex-direction:column;align-items:flex-start}
+  .brands ul{gap:10px 22px}
+  .svc-grid{grid-template-columns:1fr}
+  .svc:nth-child(5){grid-column:auto}
+  .store-grid{grid-template-columns:1fr}
+  .store-side .f2{aspect-ratio:4/3}
+  .big-address{font-size:clamp(2.5rem,13vw,3.6rem)}
+  .big-address .out{-webkit-text-stroke-width:1px}
+  .facts div{padding:22px 18px}
+  .facts dd{font-size:clamp(1.75rem,8vw,2.2rem)}
+  body.menu-open .bar{display:none}
+  .map,.map iframe{min-height:320px}
+  .close .actions .btn{width:100%}
+  .bar{display:flex;position:fixed;inset:auto 0 0;z-index:60;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,10,9,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .bar .btn{flex:1;min-height:52px;padding:0 14px}
+  .bar .btn-ghost{flex:0 0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top" id="topo">
+  <div class="wrap">
+    <a class="brand" href="#conteudo" aria-label="XPhone, início">
+      <img src="/xphone-assistencia-tecnica-celulares-sjc/assets/logo-xphone.svg" alt="XPhone" width="107" height="34">
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a class="navlink" href="#servicos">Serviços</a>
+      <a class="navlink" href="#loja">A loja</a>
+      <a class="navlink" href="#avaliacoes">Avaliações</a>
+      <a class="navlink" href="#onde-fica">Onde fica</a>
+      <a class="btn btn-gold" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone%20e%20queria%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
+    </nav>
+  </div>
+</header>
+<nav class="sheet" id="menu" aria-label="Menu">
+  <a class="navlink" href="#servicos">Serviços</a>
+  <a class="navlink" href="#loja">A loja</a>
+  <a class="navlink" href="#avaliacoes">Avaliações</a>
+  <a class="navlink" href="#onde-fica">Onde fica</a>
+  <a class="navlink" href="#duvidas">Dúvidas</a>
+  <a class="btn btn-gold" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone%20e%20queria%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</nav>
+
+<main id="conteudo">
+
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow enter">Rua Vilaça, Centro de São José dos Campos</span>
+        <h1 id="titulo" class="enter d1">Conserto de celular <em>no Centro de SJC</em></h1>
+        <p class="lead enter d2">A XPhone faz a <strong>manutenção de smartphones</strong> Samsung, Xiaomi, Motorola, Asus, LG e iPhone. Também <strong>compra, vende e troca</strong> aparelhos novos e seminovos, e tem acessórios em geral.</p>
+        <div class="actions enter d3">
+          <a class="btn btn-gold" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone%20e%20queria%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Pedir orçamento no WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#onde-fica">Ver onde fica</a>
+        </div>
+        <div class="proof enter d4">
+          <span class="score">4,9</span>
+          <div>
+            <div class="stars" role="img" aria-label="Nota 4,9 de 5">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg>
+            </div>
+            <small>466 avaliações no Google</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo enter d2">
+        <span class="ring" aria-hidden="true"></span>
+        <div class="frame">
+          <img src="/xphone-assistencia-tecnica-celulares-sjc/assets/loja-balcao.jpg" alt="Interior da loja XPhone: balcão de madeira com o nome XPhone, parede de capinhas coloridas à esquerda e vitrine de acessórios ao fundo" width="996" height="1300" fetchpriority="high">
+        </div>
+        <div class="tag enter d5">
+          <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><b>Rua Vilaça, 359</b><span>Centro, São José dos Campos</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="brands" aria-label="Marcas atendidas">
+    <div class="wrap">
+      <p>Marcas que estão na fachada da loja</p>
+      <ul>
+        <li>Samsung</li><li>Xiaomi</li><li>Motorola</li><li>Asus</li><li>LG</li><li>Redmi</li><li>Poco</li><li>iPhone</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="sec" id="sobre" aria-labelledby="sobre-t">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-head">
+          <span class="eyebrow">A XPhone</span>
+          <h2 id="sobre-t">Uma loja de rua para o seu celular</h2>
+        </div>
+        <div class="about-text">
+          <p>A XPhone fica na Rua Vilaça, 359, no Centro de São José dos Campos. Você leva o aparelho até a loja e explica o defeito no balcão.</p>
+          <p>A loja cuida da manutenção de smartphones das principais marcas, troca bateria e faz reparo na placa. Quem avalia no Google fala de atendimento atencioso, honestidade e trabalho competente.</p>
+          <p>Quer saber se o seu caso tem conserto? Mande uma mensagem no WhatsApp <a href="tel:+5512981544798">(12) 98154-4798</a> com o modelo e o defeito.</p>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Nota no Google</dt><dd>4,9</dd></div>
+        <div><dt>Avaliações</dt><dd>466</dd></div>
+        <div><dt>Seguidores no Instagram</dt><dd>42 mil</dd></div>
+        <div><dt>Bairro</dt><dd>Centro</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec services" id="servicos" aria-labelledby="servicos-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Serviços</span>
+        <h2 id="servicos-t">Do conserto à troca de aparelho</h2>
+        <p>Tudo o que a XPhone faz está aqui, do jeito que a própria loja descreve.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="num">01</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
+          <h3>Manutenção de smartphones</h3>
+          <p>Assistência técnica nas principais marcas e modelos, de Samsung e Motorola a Xiaomi e iPhone.</p>
+        </article>
+        <article class="svc">
+          <span class="num">02</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
+          <h3>Reparo na placa</h3>
+          <p>Trabalho minucioso como o reballing, para o aparelho que parou de carregar ou não liga mais.</p>
+        </article>
+        <article class="svc">
+          <span class="num">03</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M7 10v4M11 10v4"/></svg></span>
+          <h3>Troca de bateria</h3>
+          <p>Para o celular que já não segura a carga como antes.</p>
+        </article>
+        <article class="svc">
+          <span class="num">04</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span>
+          <h3>Compra, venda e troca</h3>
+          <p>Smartphones novos e seminovos. Dá para levar o seu aparelho e conversar sobre uma troca.</p>
+        </article>
+        <article class="svc">
+          <span class="num">05</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0V7ZM12 16v6"/></svg></span>
+          <h3>Acessórios em geral</h3>
+          <p>Uma parede inteira de capinhas, em todas as cores, e outros acessórios na loja.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="address-moment" aria-labelledby="endereco-t">
+    <div class="wrap">
+      <span class="eyebrow">Endereço</span>
+      <h2 id="endereco-t" class="big-address"><span class="out">Rua</span> Vilaça,<br><span class="gold">359</span></h2>
+      <div class="sub">
+        <span>Centro, São José dos Campos, SP</span>
+        <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Vila%C3%A7a%2C%20359%20-%20Centro%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012210-000" target="_blank" rel="noopener">Traçar rota no Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="loja" aria-labelledby="loja-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">A loja</span>
+        <h2 id="loja-t">Letreiro dourado e parede cheia de capinhas</h2>
+      </div>
+      <div class="store-grid">
+        <div class="frame f1"><img src="/xphone-assistencia-tecnica-celulares-sjc/assets/fachada-rua-vilaca.jpg" alt="Fachada da XPhone na Rua Vilaça, número 359, com o letreiro dourado XPhone sobre fundo preto e a faixa Manutenção de Smartphones" width="978" height="1200" loading="lazy"></div>
+        <div class="store-side">
+          <div class="frame f2"><img src="/xphone-assistencia-tecnica-celulares-sjc/assets/parede-acessorios.jpg" alt="Parede da loja com dezenas de capinhas e acessórios de celular pendurados por cor" width="500" height="620" loading="lazy"></div>
+          <div class="note">
+            <h3>Acessório na hora</h3>
+            <p>Enquanto conversa sobre o conserto, você já escolhe a capinha nova do aparelho.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec services" id="avaliacoes" aria-labelledby="avaliacoes-t">
+    <div class="wrap reviews-grid">
+      <div class="rating-big">
+        <span class="eyebrow">Avaliações no Google</span>
+        <h2 id="avaliacoes-t" class="sr-only">Avaliações dos clientes</h2>
+        <span class="n">4,9</span>
+        <div class="stars" role="img" aria-label="Nota 4,9 de 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg>
+        </div>
+        <p>Média de 466 avaliações de clientes no Google.</p>
+        <a class="link more" href="https://www.google.com/maps/place/XPhone+Assist%C3%AAncia+T%C3%A9cnica+de+Celulares/data=!4m7!3m6!1s0x94cc4a3d448f7305:0x1d4b7ef0c542b10b!8m2!3d-23.1832694!4d-45.8842304!16s%2Fg%2F11g020z4m5!19sChIJBXOPRD1KzJQRC7FCxfB-Sx0?hl=pt-BR" target="_blank" rel="noopener">Ler todas no Google</a>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>Uma indicação da minha amiga confiei e fui, a melhor indicação pois meu IPhone tinha parado de carregar, não ligava mais e com certeza o melhor trabalho foi realizado. Foi detectado um problema onde fui pesquisar que não é em qualquer lugar que faz esse trabalho… Rebailing na placa, um trabalho minucioso e delicado. Então meu aparelho voltou a funcionar e agradeço muito pela atenção e honestidade em tudo.</blockquote>
+          <figcaption><b>Vilma Barbosa</b><span class="stars" role="img" aria-label="Nota 5 de 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg></span></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Empresa seria, profissionais extremamente competentes e responsáveis! Serviço de primeira! Pontuais, preço justo com qualidade! Recomendo 100%</blockquote>
+          <figcaption><b>Marcelo Marcondes</b><span class="stars" role="img" aria-label="Nota 5 de 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></svg></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="como-funciona" aria-labelledby="passos-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Como funciona</span>
+        <h2 id="passos-t">Três passos até o celular voltar</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Mande uma mensagem</h3><p>Conte no WhatsApp o modelo do aparelho e o que está acontecendo com ele.</p></li>
+        <li><h3>Leve à loja</h3><p>Passe na Rua Vilaça, 359, no Centro, para a equipe avaliar o aparelho.</p></li>
+        <li><h3>Receba o orçamento</h3><p>A fachada da loja avisa: o orçamento é gratuito.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec visit" id="onde-fica" aria-labelledby="onde-t">
+    <div class="wrap visit-grid">
+      <div class="visit-info">
+        <div class="sec-head" style="margin-bottom:0">
+          <span class="eyebrow">Onde fica</span>
+          <h2 id="onde-t">No Centro, na Rua Vilaça</h2>
+        </div>
+        <dl>
+          <div>
+            <dt>Endereço</dt>
+            <dd>R. Vilaça, 359, Centro<br>São José dos Campos, SP, 12210-000</dd>
+          </div>
+          <div>
+            <dt>WhatsApp e telefone</dt>
+            <dd><a href="tel:+5512981544798">(12) 98154-4798</a><p class="hint">Confirme o horário de atendimento pelo WhatsApp antes de sair.</p></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="https://instagram.com/xphonesjc" target="_blank" rel="noopener">@xphonesjc</a></dd>
+          </div>
+        </dl>
+        <div class="actions" style="margin-top:0">
+          <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Vila%C3%A7a%2C%20359%20-%20Centro%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012210-000" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-ghost" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone.%20Qual%20o%20hor%C3%A1rio%20de%20atendimento%20da%20loja%3F" target="_blank" rel="noopener">Perguntar o horário</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Mapa da XPhone na Rua Vilaça, 359, Centro de São José dos Campos" src="https://www.google.com/maps?q=R.%20Vila%C3%A7a%2C%20359%20-%20Centro%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012210-000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="duvidas" aria-labelledby="duvidas-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Dúvidas</span>
+        <h2 id="duvidas-t">Perguntas antes de ir à loja</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Onde fica?</summary>
+          <p class="ans">Na Rua Vilaça, 359, no Centro de São José dos Campos, CEP 12210-000. A fachada tem o letreiro dourado da XPhone sobre fundo preto.</p>
+        </details>
+        <details>
+          <summary>Quais marcas vocês atendem?</summary>
+          <p class="ans">A fachada da loja lista Samsung, Xiaomi, Motorola, Asus, LG, Pocophone, Redmi e iPhone. Se o seu modelo é de outra marca, pergunte pelo WhatsApp.</p>
+        </details>
+        <details>
+          <summary>Dá para vender ou trocar meu celular?</summary>
+          <p class="ans">A XPhone trabalha com compra, venda e troca de smartphones novos e seminovos. Mande o modelo pelo WhatsApp para conversar.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="fecho-t">
+    <div class="wrap">
+      <h2 id="fecho-t">Seu celular deu problema?</h2>
+      <p>Mande o modelo e o defeito para a XPhone pelo WhatsApp.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone%20e%20queria%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+5512981544798">Ligar (12) 98154-4798</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="/xphone-assistencia-tecnica-celulares-sjc/assets/logo-xphone.svg" alt="XPhone" width="94" height="30" loading="lazy">
+        <address>XPhone Assistência Técnica de Celulares<br>R. Vilaça, 359, Centro, São José dos Campos, SP<br><a href="tel:+5512981544798">(12) 98154-4798</a></address>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#servicos">Serviços</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#onde-fica">Onde fica</a>
+        <a href="https://instagram.com/xphonesjc" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="demo">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<div class="bar" role="region" aria-label="Contato rápido">
+  <a class="btn btn-gold" href="https://wa.me/5512981544798?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20XPhone%20e%20queria%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    WhatsApp
+  </a>
+  <a class="btn btn-ghost" href="tel:+5512981544798" aria-label="Ligar para (12) 98154-4798">Ligar</a>
+</div>
+
+<script>
+(function(){
+  var top=document.getElementById('topo');
+  function onScroll(){top.classList.toggle('is-solid',window.scrollY>24)}
+  onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var btn=document.querySelector('.menu-btn'),sheet=document.getElementById('menu'),label=btn.querySelector('span');
+  function setMenu(open){
+    btn.setAttribute('aria-expanded',open);
+    label.textContent=open?'Fechar':'Menu';
+    sheet.classList.toggle('is-open',open);
+    document.body.classList.toggle('menu-open',open);
+    if(open){sheet.querySelector('a').focus()}
+  }
+  sheet.inert=true;
+  btn.addEventListener('click',function(){var o=btn.getAttribute('aria-expanded')!=='true';sheet.inert=!o;setMenu(o)});
+  sheet.addEventListener('click',function(e){if(e.target.closest('a')){setMenu(false);sheet.inert=true}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){setMenu(false);sheet.inert=true;btn.focus()}});
+  window.matchMedia('(min-width:961px)').addEventListener('change',function(m){if(m.matches){setMenu(false);sheet.inert=true}});
+})();
+</script>
+</body>
+</html>
