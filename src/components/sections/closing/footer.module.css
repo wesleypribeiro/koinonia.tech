@@ -1,0 +1,279 @@
+.footer {
+  --line: color-mix(in srgb, var(--brand-primary) 62%, transparent);
+  --accent: #39e0c3;
+  color: var(--brand-light);
+  background:
+    radial-gradient(ellipse at 50% 0%, #00756445, transparent 56%), #02141b;
+  font:
+    400 clamp(1rem, 1.37vw, 1.38rem)/1.36 var(--font-inter),
+    sans-serif;
+  letter-spacing: -0.018em;
+}
+.container {
+  width: min(94%, 1440px);
+  margin-inline: auto;
+  border-top: 1px solid var(--line);
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 0.8fr auto;
+  gap: 2.5%;
+  padding: clamp(36px, 3vw, 52px) 2% clamp(30px, 2.2vw, 42px);
+}
+.footer h2 {
+  font:
+    800 1.22em/1.24 var(--font-jakarta),
+    sans-serif;
+  color: var(--brand-white);
+  text-transform: none;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.46em;
+  text-wrap: initial;
+}
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.63em;
+  transition: color 0.25s;
+}
+.footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+:global(body:not([data-home-touch])) .footer a:hover {
+  color: var(--accent);
+}
+.identity a {
+  font:
+    770 clamp(1.65rem, 2.35vw, 2.5rem)/1.05 var(--font-jakarta),
+    sans-serif;
+  letter-spacing: -0.025em;
+  gap: 0.6em;
+  color: var(--brand-white);
+}
+.identity svg {
+  width: 2.14em;
+  height: 2.14em;
+}
+.identity p {
+  margin-top: 0.9em;
+}
+.contacts a {
+  display: flex;
+  width: fit-content;
+  gap: 0.68em;
+  min-height: 2.3em;
+}
+.contacts svg {
+  width: 1.36em;
+  height: 1.36em;
+  stroke-width: 1.8;
+}
+.contacts svg:last-child {
+  margin-left: -0.45em;
+  width: 1em;
+  height: 1em;
+}
+.contacts p {
+  font-size: max(0.875rem, 0.8em);
+  margin-top: 0.8em;
+  color: #b9ced0;
+  max-width: 16em;
+}
+.social div {
+  display: flex;
+  gap: 1em;
+  margin-left: -0.25em;
+}
+.social a {
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+.social svg {
+  width: 1.72em;
+  height: 1.72em;
+}
+.footer .top {
+  /* No celular a seta ocupa a mesma linha da identidade, inclusive durante o foco. */
+  z-index: 1;
+  align-self: start;
+  justify-content: center;
+  margin-top: 2em;
+  width: clamp(48px, 3.45vw, 56px);
+  aspect-ratio: 1;
+  border: 1.5px solid #ffffffad;
+  border-radius: 50%;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    color 0.3s;
+}
+.top svg {
+  width: 55%;
+  height: 55%;
+  stroke-width: 1.65;
+}
+:global(body:not([data-home-touch])) .top:hover {
+  background: #10b39a25;
+  border-color: var(--accent);
+}
+.bottom {
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25em;
+  font-size: 0.88em;
+  padding: 1.25em 2% 1.6em;
+}
+.bottom small {
+  font-size: inherit;
+}
+.bottom nav {
+  display: flex;
+  gap: 2em;
+}
+.footer li a,
+.bottom a {
+  background: linear-gradient(currentColor, currentColor) bottom left/0 1px
+    no-repeat;
+  transition:
+    color 0.28s,
+    background-size 0.3s;
+}
+:global(body:not([data-home-touch])) .footer li a:hover,
+:global(body:not([data-home-touch])) .bottom a:hover,
+.footer li a[data-hold],
+.bottom a[data-hold] {
+  background-size: 100% 1px;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .top svg,
+  .social a {
+    transition:
+      transform 0.3s,
+      color 0.3s;
+  }
+  .top:hover svg {
+    transform: translateY(-3px);
+  }
+  .social a:hover {
+    transform: translateY(-2px) scale(1.055);
+  }
+}
+@media (max-width: 1000px) {
+  .columns {
+    grid-template-columns: 1.35fr 1fr 1fr auto;
+    gap: 22px;
+  }
+  .identity {
+    grid-area: 1 / 1 / 2 / 2;
+  }
+  .social {
+    grid-area: 2 / 1;
+  }
+  .columns > nav:first-of-type,
+  .contacts {
+    grid-row: span 2;
+  }
+  .footer .top {
+    margin-top: 0;
+  }
+  .bottom {
+    flex-direction: column-reverse;
+    gap: 1em;
+  }
+}
+@media (pointer: coarse), (max-width: 1000px) {
+  .footer a {
+    min-height: 44px;
+  }
+}
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+  }
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 26px 12px;
+    padding-inline: 0;
+  }
+  .identity {
+    grid-column: 1 / -1;
+  }
+  .columns > nav:first-of-type {
+    grid-area: 2 / 1 / 4 / 2;
+  }
+  .contacts {
+    grid-area: 2 / 2;
+  }
+  .social {
+    grid-area: 3 / 2;
+  }
+  .footer .top {
+    grid-area: 1 / 2;
+    justify-self: end;
+  }
+  .bottom {
+    align-items: start;
+    padding: 16px 0 28px;
+  }
+  .bottom nav {
+    flex-wrap: wrap;
+    gap: 0 1.5em;
+  }
+  .contacts p {
+    font-size: 0.86em;
+  }
+  .footer h2 {
+    font-size: 1.1em;
+  }
+  .footer li a {
+    line-height: 1.22;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer a,
+  .footer li a,
+  .footer .top {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .columns > * {
+    opacity: calc(0.16 + 0.84 * var(--column, 1));
+    translate: 0 calc((1 - var(--column, 1)) * 15px);
+  }
+  .columns > *:focus-within {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 961px) {
+  .footer {
+    font-size: clamp(0.9375rem, 1.15vw, 1rem);
+  }
+  .container {
+    width: var(--home-width);
+  }
+  .columns {
+    padding-block: clamp(1.625rem, 3.5svh, 2.5rem) clamp(1.375rem, 3svh, 2rem);
+  }
+  .footer h2 {
+    font-size: var(--home-body);
+  }
+  .identity a {
+    font-size: clamp(1.375rem, 1.8vw, 1.75rem);
+  }
+  .contacts p,
+  .identity p,
+  .bottom {
+    font-size: 0.875rem;
+  }
+  .bottom {
+    padding-block: 1em 1.25em;
+  }
+}

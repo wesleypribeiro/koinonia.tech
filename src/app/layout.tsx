@@ -1,5 +1,7 @@
+import ConversionTracking from "@/components/ConversionTracking";
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
+import { brand, brandProperties } from "@/lib/brand";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,20 +9,9 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import { Analytics } from "@vercel/analytics/next";
 import { siteConfig } from "@/lib/site";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space",
-  subsets: ["latin"],
-});
+const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim();
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
+const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
 const homeTitle = `Criação de Sites, Sistemas e Automação com IA | ${siteConfig.name}`;
 const homeDescription =
@@ -73,7 +64,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1F2933",
+  themeColor: brand.graphite,
 };
 
 // Dados estruturados para o Google (só com informação que já está no site).
@@ -118,7 +109,8 @@ export default function RootLayout({
     <html
       lang="pt-BR"
       suppressHydrationWarning
-      className={`${spaceGrotesk.variable} ${geistSans.variable} ${geistMono.variable}`}
+      style={brandProperties as React.CSSProperties}
+      className={`${jakarta.variable} ${inter.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
@@ -140,7 +132,8 @@ export default function RootLayout({
         </main>
         <Footer />
         <WhatsAppFloat />
-        <Analytics />
+        {gtmId && <ConversionTracking gtmId={gtmId} />}
+        {process.env.VERCEL && <Analytics />}
       </body>
     </html>
   );

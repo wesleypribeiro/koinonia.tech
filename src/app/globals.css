@@ -22,19 +22,16 @@
   --color-accent-fg: var(--accent-fg);
 
   /* Fonts */
-  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  --font-display: var(--font-space), var(--font-geist-sans), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
 }
 
 :root {
-  /* Brand Colors (Nova Identidade) */
-  --brand-primary: #10B39A;
-  --brand-primary-dark: #0A7E6E;
-  --brand-graphite: #1F2933;
-  --brand-background: #F2F4F5;
-  --brand-white: #FFFFFF;
-  --brand-support: #FFB98A;
+  /* Compatibilidade com os nomes já usados nas páginas internas. */
+  --brand-primary-dark: var(--brand-deep);
+  --brand-background: var(--brand-light);
+  --brand-support: var(--brand-peach);
 
   /* Light Mode */
   --background: var(--brand-background);
@@ -280,4 +277,47 @@
 /* Na página com o simulador, o contato real fica no orçamento, fora do chat. */
 body:has(#demonstracao-whatsapp) [data-whatsapp-float] {
   display: none;
+}
+
+/* O diálogo nativo isola o foco. A rolagem fica apenas dentro do menu. */
+html:has(#home-menu[open]) {
+  overflow: hidden;
+}
+body:has(#home-menu[open]) main *,
+body:has(#home-menu[open]) main *::before,
+body:has(#home-menu[open]) main *::after {
+  animation-play-state: paused !important;
+}
+body:has(#home-menu[open]) [data-whatsapp-float] {
+  display: none;
+}
+
+/* O contato já está em destaque na primeira dobra da página inicial. */
+body:not([data-home-touch]):has([data-home-header]:not([data-past])) [data-whatsapp-float] {
+  display: none;
+}
+
+/* Escala da página inicial. O conteúdo responde à altura útil do notebook,
+   enquanto os cenários e as camadas de animação continuam de ponta a ponta. */
+@media (min-width: 961px) {
+  :root {
+    --home-width: min(92vw, clamp(72.5rem, 140svh, 80rem));
+    --home-nav: 4rem;
+    --home-space: clamp(3.75rem, 8svh, 6rem);
+    --home-gap: clamp(1.5rem, 3.6svh, 2.5rem);
+    --home-label: clamp(0.875rem, 1vw, 1rem);
+    --home-heading: clamp(2.75rem, min(4vw, 6.5svh), 3.375rem);
+    --home-display: clamp(2.875rem, min(4.5vw, 7svh), 3.625rem);
+    --home-body: clamp(1rem, min(1.27vw, 2.1svh), 1.125rem);
+    --home-lead: clamp(1.125rem, 1.4vw, 1.25rem);
+    --home-button: clamp(3.125rem, 6.5svh, 3.5rem);
+  }
+}
+@media (min-width: 961px) and (max-height: 810px) {
+  :root {
+    --home-nav: 3.875rem;
+    --home-space: clamp(3rem, 7svh, 3.5rem);
+    --home-gap: 1.25rem;
+    --home-label: 0.875rem;
+  }
 }

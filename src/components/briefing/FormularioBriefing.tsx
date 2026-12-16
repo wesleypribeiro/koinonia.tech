@@ -1,5 +1,6 @@
 "use client";
 
+import { briefingContact, whatsappLink } from "@/lib/whatsapp";
 import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Clock, Copy, ImageUp, Pencil, Save, Send } from "lucide-react";
@@ -147,12 +148,12 @@ function Cabecalho() {
         </a>
         <div className="flex items-center gap-1">
           <a
-            href={siteConfig.whatsapp.href}
+            {...whatsappLink("briefing")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 items-center gap-2 px-3 text-sm font-semibold text-foreground transition-colors hover:text-primary"
           >
-            <WhatsAppIcon className="h-4 w-4 text-[#1DA851] dark:text-[#25D366]" />
+            <WhatsAppIcon className="h-4 w-4 text-primary" />
             <span>Dúvidas?</span>
           </a>
           <ThemeToggle />
@@ -381,7 +382,6 @@ export default function FormularioBriefing({
   /* ───────────── Telas ───────────── */
 
   if (concluido) {
-    const msg = `Oi! Acabei de enviar o briefing${concluido.empresa ? ` da empresa ${concluido.empresa}` : ""}.`;
     return (
       <div className="area-form">
         <Cabecalho />
@@ -407,7 +407,7 @@ export default function FormularioBriefing({
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a
-              href={`https://wa.me/${siteConfig.whatsapp.number}?text=${encodeURIComponent(msg)}`}
+              {...briefingContact(concluido.empresa)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center gap-2 border border-border px-6 text-sm font-bold uppercase tracking-wider text-foreground transition-colors hover:border-primary hover:text-primary"

@@ -1,7 +1,4 @@
-// Configuração central do site — troque os PLACEHOLDERs pelos dados reais.
-
-const whatsappNumber = "5512997152029"; // DDI+DDD+número, só dígitos
-const whatsappMessage = "Olá! Vim pelo site e gostaria de conversar sobre um projeto.";
+import { whatsapp } from "./whatsapp";
 
 export const siteConfig = {
   name: "Koinonia Dev",
@@ -12,11 +9,7 @@ export const siteConfig = {
   // então canonical, sitemap e Open Graph precisam usar o www.
   url: "https://www.koinoniadev.com.br",
   email: "contato@koinoniadev.com.br", // PLACEHOLDER
-  whatsapp: {
-    number: whatsappNumber,
-    display: "(12) 99715-2029",
-    href: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
-  },
+  whatsapp,
   socials: {
     linkedin: "https://www.linkedin.com/company/koinonia.dev",
     instagram: "https://www.instagram.com/koinoniadev/",

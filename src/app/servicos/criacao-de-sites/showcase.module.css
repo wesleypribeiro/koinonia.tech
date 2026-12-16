@@ -59,7 +59,7 @@
   transform: rotateY(-14deg) rotateZ(5deg);
 }
 .screen {
-  --tint: #64d7ff;
+  --tint: var(--brand-primary);
   position: absolute;
   inset: 3%;
   border-radius: 2.4cqw;
@@ -74,10 +74,10 @@
   font-size: 1.45cqw;
 }
 .phone[data-project="1"] .screen {
-  --tint: #ff667d;
+  --tint: var(--brand-peach);
 }
 .phone[data-project="2"] .screen {
-  --tint: #f4c573;
+  --tint: var(--brand-light);
 }
 .screen svg {
   width: 6cqw;

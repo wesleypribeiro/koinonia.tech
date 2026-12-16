@@ -1,3 +1,8 @@
+"use client";
+
+import { whatsappLink } from "@/lib/whatsapp";
+import { usePathname } from "next/navigation";
+import HomeFooter from "./sections/closing/HomeFooter";
 import Link from "next/link";
 import { automacaoWhatsappPath, criacaoSitesPath } from "@/lib/services";
 import { navItems, siteConfig } from "@/lib/site";
@@ -6,6 +11,9 @@ import { InstagramIcon, LinkedinIcon } from "./icons/SocialIcons";
 import Brand from "./Brand";
 
 export default function Footer() {
+  const pathname = usePathname();
+  if (pathname === "/") return <HomeFooter />;
+
   const year = new Date().getFullYear();
 
   return (
@@ -22,12 +30,12 @@ export default function Footer() {
           <h2 className="text-sm font-semibold uppercase tracking-wide text-foreground">Navegação</h2>
           <ul className="mt-2">
             <li>
-              <Link href={criacaoSitesPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
+              <Link prefetch={false} href={criacaoSitesPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
                 Criação de sites
               </Link>
             </li>
             <li>
-              <Link href={automacaoWhatsappPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
+              <Link prefetch={false} href={automacaoWhatsappPath} className="inline-flex min-h-11 items-center text-sm hover:text-primary">
                 Automação de WhatsApp com IA
               </Link>
             </li>
@@ -48,7 +56,7 @@ export default function Footer() {
 
             <li>
               <a
-                href={siteConfig.whatsapp.href}
+                {...whatsappLink("footer")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-11 items-center gap-2 transition-colors hover:text-primary"

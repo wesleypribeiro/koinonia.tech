@@ -208,7 +208,7 @@ function Conversation({ scenario: s, reset }: { scenario: (typeof scenarios)[num
           <div key={i} className={fromUser ? styles.sent : styles.received}>
             <span className="sr-only">{fromUser ? "Você" : "Assistente"}. </span>
             {text}
-            {fromUser && <CheckCheck size={16} className="ml-2 inline text-[#92e3ff]" aria-hidden />}
+            {fromUser && <CheckCheck size={16} className="ml-2 inline text-[var(--brand-light)]" aria-hidden />}
           </div>
         ))}
       </div>

@@ -27,7 +27,7 @@ export default function BioLayout({
             body > [data-whatsapp-float] { display: none !important; }
             body > main { flex: unset !important; }
             body {
-              background: #050510 !important;
+              background: color-mix(in srgb, var(--brand-graphite) 45%, black) !important;
               flex-direction: column !important;
             }
           `,

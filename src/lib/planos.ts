@@ -1,13 +1,5 @@
-import { siteConfig } from "@/lib/site";
-
 /** Endereço público da página de planos. */
 export const planosUrl = "https://planos.koinoniadev.com.br";
-
-/** Link de WhatsApp com mensagem pronta para o plano escolhido. */
-export function waPlano(plano: string) {
-  const msg = `Olá! Vim pela página de planos e tenho interesse no ${plano}.`;
-  return `https://wa.me/${siteConfig.whatsapp.number}?text=${encodeURIComponent(msg)}`;
-}
 
 export const parcelamento =
   "Parcele em até 12x no cartão (com o acréscimo da maquininha).";

@@ -1,0 +1,297 @@
+.air,
+.air > *,
+.ingredients {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+.air {
+  z-index: -1;
+}
+.flame {
+  background:
+    radial-gradient(
+      ellipse 21% 42% at 93% 21%,
+      #ffd18a99,
+      #ff8a2440 48%,
+      transparent
+    ),
+    radial-gradient(
+      ellipse 33% 14% at 86% 85%,
+      #ffb34780,
+      #d95a131c 66%,
+      transparent
+    ),
+    radial-gradient(ellipse 13% 46% at 42% 0%, #ff8a2440, transparent);
+  opacity: 0.47;
+}
+.air canvas[data-region="light"] {
+  inset: 0 auto auto 25%;
+  width: 25%;
+  height: 33%;
+}
+.air canvas[data-region="table"] {
+  inset: auto auto 0 12%;
+  width: 48%;
+  height: 43%;
+}
+.air canvas[data-region="oven"] {
+  inset: 0 0 auto auto;
+  width: 13%;
+  height: 86%;
+}
+.ingredients > div {
+  position: absolute;
+  translate: calc(var(--pan-x, 0) * var(--parallax))
+    calc(var(--pan-y, 0) * var(--parallax));
+  rotate: var(--angle);
+}
+.ingredients img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.meat,
+.cheese {
+  --parallax: 8px;
+  filter: blur(1.45px) drop-shadow(0 7px 5px #190800bb);
+  scale: 1 0.78;
+}
+.meat {
+  left: 15%;
+  bottom: -16.8%;
+  width: 28%;
+  --angle: 5deg;
+  --lag: 155ms;
+  --dy: 47%;
+}
+.cheese {
+  z-index: -1;
+  width: 20%;
+  right: -11%;
+  bottom: 22%;
+  --angle: -9deg;
+  --parallax: 5px;
+  --lag: 85ms;
+  --dx: 45%;
+  filter: blur(0.85px) drop-shadow(0 5px 4px #170400cc);
+}
+.crown {
+  width: 6.1%;
+  top: 3%;
+  left: 26%;
+  --angle: 64deg;
+  --parallax: 12px;
+  --lag: 190ms;
+  --dy: -42%;
+  --drift: 7.7s;
+}
+.sprig {
+  width: 5.4%;
+  left: 32.5%;
+  bottom: 25%;
+  --angle: -18deg;
+  --parallax: 9px;
+  --lag: 240ms;
+  --dy: 55%;
+  --drift: 6.1s;
+  filter: blur(0.65px);
+}
+.edge {
+  width: 9%;
+  top: 79%;
+  left: -5.6%;
+  --angle: 117deg;
+  --parallax: 15px;
+  --lag: 285ms;
+  --dx: -40%;
+  --drift: 5.2s;
+  filter: blur(2px);
+}
+@keyframes drift {
+  0% {
+    transform: perspective(380px) translate3d(-4%, 3%, 0) rotateX(-18deg)
+      rotateY(12deg) rotate(-6deg);
+  }
+  45% {
+    transform: perspective(380px) translate3d(6%, -9%, 5px) rotateX(15deg)
+      rotateY(-12deg) rotate(4deg);
+  }
+  100% {
+    transform: perspective(380px) translate3d(10%, 5%, 0) rotateX(28deg)
+      rotateY(18deg) rotate(12deg);
+  }
+}
+@keyframes heat {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  21% {
+    opacity: 0.56;
+  }
+  40% {
+    opacity: 0.4;
+  }
+  67% {
+    opacity: 0.62;
+  }
+  85% {
+    opacity: 0.46;
+  }
+}
+@keyframes suspend {
+  0% {
+    opacity: 0.48;
+    transform: translate3d(-0.6%, 2%, 0);
+  }
+  56% {
+    opacity: 0.95;
+    transform: translate3d(0.9%, -0.5%, 0);
+  }
+  100% {
+    opacity: 0.62;
+    transform: translate3d(-0.4%, -3%, 0);
+  }
+}
+@keyframes place {
+  from {
+    opacity: 0;
+    transform: translate(var(--dx, 0%), var(--dy, 0%)) rotate(-12deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ingredients > div {
+    transition: translate 0.54s ease-out;
+  }
+  .flame {
+    animation: heat 4.8s ease-in-out infinite;
+  }
+  .air canvas {
+    animation: suspend 7.4s ease-in-out alternate infinite;
+  }
+  .air canvas[data-region="table"] {
+    animation: suspend 5.8s -3s ease-in-out alternate infinite;
+  }
+  .air canvas:last-child {
+    animation: suspend 4.9s -2s ease-in-out alternate-reverse infinite;
+  }
+  :is(.crown, .sprig, .edge) img {
+    animation: drift var(--drift) ease-in-out alternate infinite;
+  }
+  [data-pause-scenery] .flame,
+  [data-pause-scenery] .air canvas,
+  [data-pause-scenery] :is(.crown, .sprig, .edge) img {
+    animation-play-state: paused !important;
+  }
+  .sprig img {
+    animation-delay: -5s;
+    animation-direction: alternate-reverse;
+  }
+  .edge img {
+    animation-delay: -1.8s;
+  }
+  [data-moving="true"] [data-leaving="false"] .ingredients > div {
+    animation: place calc(var(--duration) - var(--lag)) var(--ease) var(--lag)
+      backwards;
+  }
+  [data-moving="true"] [data-leaving="true"] .ingredients > div,
+  [data-moving="true"] [data-leaving="true"] .air {
+    animation: place 0.43s ease-in reverse both;
+  }
+  [data-arriving] .ingredients,
+  [data-arriving] .air {
+    opacity: var(--notebook-in);
+    transform: translateY(calc((1 - var(--notebook-in)) * 20px));
+  }
+  [data-departing] :is(.crown, .sprig, .edge) {
+    opacity: calc(1 - var(--retreat) * 0.45);
+    transform: translateY(calc(-12px * var(--retreat)));
+  }
+}
+@media (max-width: 960px) {
+  .sprig {
+    bottom: 16%;
+    left: 34%;
+  }
+  .meat {
+    bottom: -13%;
+  }
+  .edge {
+    display: none;
+  }
+}
+@media (max-width: 768px),
+  (max-width: 960px) and (max-height: 500px) and (pointer: coarse) {
+  .meat {
+    width: min(61%, 242px);
+    left: -8%;
+    bottom: 3.5%;
+    transform-origin: left bottom;
+  }
+  .cheese {
+    width: 27%;
+    right: -19%;
+    bottom: calc(58px + 16cqw);
+  }
+  .crown {
+    left: auto;
+    right: 4%;
+    width: 12%;
+    top: 2.3%;
+  }
+  .sprig {
+    width: 10%;
+    left: 0.4%;
+    bottom: calc(65px + 68cqw);
+    --angle: 9deg;
+  }
+  .air canvas[data-region="light"] {
+    left: 47%;
+    width: 37%;
+    height: 17%;
+  }
+  .air canvas[data-region="oven"] {
+    left: 0;
+    width: 49%;
+    bottom: calc(64px + 57cqw);
+    top: auto;
+    height: 19%;
+  }
+  .air canvas[data-region="table"] {
+    width: 85%;
+    height: 24%;
+    bottom: 6%;
+  }
+  .flame {
+    background:
+      radial-gradient(ellipse 21% 10% at 96% 32%, #ffbc5c88, transparent),
+      radial-gradient(ellipse 32% 21% at 100% 34%, #ff9d4780, transparent),
+      radial-gradient(ellipse 56% 11% at 66% 83%, #ffb34791, transparent);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ingredients > div {
+      translate: calc(var(--offset) * var(--parallax) * 3) 0;
+      rotate: calc(var(--angle) + var(--offset) * 13deg);
+      transition: none;
+    }
+    .air canvas {
+      translate: calc(20% * var(--offset)) 0;
+    }
+    .air,
+    .ingredients {
+      transition: filter 0.38s;
+    }
+    article:has([data-tour="playing"], [data-tour="paused"])
+      :is(.air, .ingredients) {
+      filter: opacity(0.44);
+    }
+  }
+}

@@ -1,0 +1,606 @@
+.section {
+  --content: min(94vw, 1440px);
+  --floor: 19.6%;
+  --light-period: 16s;
+  --shine-period: 12s;
+  --ease: cubic-bezier(0.2, 0.75, 0.23, 1);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--content) minmax(0, 1fr);
+  align-content: center;
+  min-height: max(min(87svh, 86vw), calc(var(--content) * 0.63));
+  padding-block: clamp(96px, 6.5vw, 140px);
+  overflow-x: clip;
+  clip-path: inset(-200vh 0 0);
+  background: var(--brand-light);
+  color: var(--brand-graphite);
+  font-family: var(--font-inter), sans-serif;
+  scroll-margin-top: 5rem;
+}
+.heading,
+.story {
+  grid-column: 2;
+  width: 46%;
+  margin-left: 1.5%;
+  z-index: 1;
+}
+.label {
+  display: flex;
+  align-items: center;
+  gap: 1.35em;
+  text-transform: uppercase;
+  font-weight: 720;
+  letter-spacing: 0.245em;
+  font-size: clamp(0.875rem, 1.14vw, 1.125rem);
+  color: color-mix(in srgb, var(--brand-deep) 83%, var(--brand-graphite));
+}
+.label span:first-child {
+  width: 3.4em;
+  height: 0.18em;
+  background: var(--brand-deep);
+  transform-origin: left;
+}
+.heading h2 {
+  font:
+    800 clamp(3rem, 6.1vw, 5.85rem)/1.01 var(--font-jakarta),
+    sans-serif;
+  text-transform: none;
+  letter-spacing: -0.049em;
+  word-spacing: 0.095em;
+  margin: 0.36em 0 0.47em -0.025em;
+}
+.heading h2 span {
+  display: block;
+}
+.emphasis {
+  color: var(--brand-deep);
+}
+.story {
+  font-size: clamp(1.03rem, 1.38vw, 1.325rem);
+  letter-spacing: -0.018em;
+  line-height: 1.54;
+  text-wrap: balance;
+}
+.story strong {
+  font-weight: 670;
+}
+.story p + p {
+  margin-top: 1em;
+}
+.action {
+  margin-top: 1.65em;
+  width: fit-content;
+}
+.action a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28em;
+  min-height: 50px;
+  padding: 0.72em 1.48em;
+  border-radius: 999px;
+  font-size: clamp(1.0625rem, 1.68vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.028em;
+  color: var(--brand-white);
+  background: var(--brand-deep);
+  transition:
+    background-color 0.3s,
+    box-shadow 0.3s,
+    translate 0.3s var(--ease);
+}
+.action svg {
+  width: 1.12em;
+  height: 1.12em;
+  pointer-events: none;
+  transition: transform 0.3s var(--ease);
+}
+.action a:focus-visible {
+  outline: 3px solid var(--brand-graphite);
+  outline-offset: 5px;
+}
+.action:focus-within {
+  opacity: 1 !important;
+  transform: none !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .action a:hover {
+    background: color-mix(
+      in srgb,
+      var(--brand-deep) 84%,
+      var(--brand-graphite)
+    );
+    box-shadow: 0 9px 20px -8px rgb(10 126 110 / 0.42);
+    translate: 0 -2px;
+  }
+  .action a:hover svg {
+    transform: translate(2px, -2px);
+  }
+}
+.scene {
+  overflow: clip;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  --metal: url("/assets/about/koinonia-metal.webp");
+  /* Base dos discos no PNG original, medida a partir do topo. */
+  --contact: 94.04%;
+}
+.studio,
+.daylight {
+  position: absolute;
+  inset: 0;
+}
+.studio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 74%;
+}
+.sculpture {
+  position: absolute;
+  width: calc(var(--content) * 0.483);
+  aspect-ratio: 1;
+  left: 50%;
+  bottom: var(--floor);
+  translate: 0 calc(100% - var(--contact));
+  perspective: 1350px;
+}
+.sculpture,
+.object {
+  transform-origin: 50% var(--contact);
+}
+.object {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.object picture,
+.object img {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+.shadow {
+  position: absolute;
+  top: var(--contact);
+  left: 0;
+  width: 100%;
+  height: 8%;
+  translate: 0 -50%;
+  background:
+    radial-gradient(
+      ellipse 9% 15% at 38% 50%,
+      rgb(31 41 51 / 0.76),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 8% 14% at 79.2% 50%,
+      rgb(31 41 51 / 0.72),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 43% 22% at 58% 54%,
+      rgb(31 41 51 / 0.16),
+      transparent
+    );
+}
+.shadow::before,
+.shadow::after {
+  content: "";
+  position: absolute;
+  left: 33%;
+  top: 29%;
+  width: 78%;
+  height: 56%;
+  transform-origin: 7% 25%;
+  transform: rotate(5deg);
+  background: radial-gradient(
+    ellipse 78% 45% at 24% 50%,
+    rgb(31 41 51 / 0.41) 10%,
+    rgb(31 41 51 / 0.27) 41%,
+    transparent 90%
+  );
+  mask-image: linear-gradient(90deg, transparent, black 7%);
+}
+.shadow::after {
+  left: 74%;
+  width: 58%;
+  top: 29%;
+}
+.reflection {
+  position: absolute;
+  top: calc(var(--contact) - 1px);
+  width: 100%;
+  height: 25%;
+  overflow: hidden;
+  opacity: 0.22;
+  transform-origin: 50% 0;
+  transform: perspective(900px) rotateX(15deg) skewX(-4deg);
+  mask-image: linear-gradient(black, rgb(0 0 0 / 0.55) 38%, transparent 100%);
+}
+.reflection picture {
+  transform-origin: 50% 0;
+  transform: scaleY(-0.84) translateY(calc(-1 * var(--contact)));
+  filter: blur(3px);
+}
+.highlight {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+@keyframes sun {
+  from {
+    transform: translate(-5%, -2%);
+    opacity: 0.24;
+  }
+  to {
+    transform: translate(5%, 2%);
+    opacity: 0.68;
+  }
+}
+@keyframes shine {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  5%,
+  16% {
+    opacity: 0.84;
+  }
+  22%,
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .section[data-lit] .daylight {
+    background: linear-gradient(
+      35deg,
+      transparent 38%,
+      rgb(255 185 138 / 0.11) 46%,
+      rgb(255 255 255 / 0.34) 54%,
+      transparent 63%
+    );
+    animation: sun var(--light-period) ease-in-out infinite alternate;
+  }
+  @supports (mask-image: linear-gradient(black, transparent)) {
+    .section[data-lit] .highlight {
+      mask: var(--metal) center/contain no-repeat;
+    }
+    .section[data-lit] .highlight::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        116deg,
+        transparent 24%,
+        rgb(255 185 138 / 0.1) 39%,
+        rgb(255 255 255 / 0.37) 48%,
+        rgb(255 255 255 / 0.09) 56%,
+        transparent 68%
+      );
+      animation: shine var(--shine-period) ease-in-out 1s infinite backwards;
+    }
+  }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+  .section {
+    padding-block: 5rem;
+  }
+  .heading,
+  .story {
+    width: 49%;
+  }
+  .heading h2 {
+    font-size: 6.25vw;
+  }
+  .sculpture {
+    left: 51%;
+    width: 46vw;
+  }
+}
+@media (max-width: 800px) {
+  .section {
+    --content: min(90vw, 37rem);
+    overflow-anchor: none;
+    padding: 0 0 4.5rem;
+    min-height: 0;
+    grid-template-rows: auto auto auto;
+  }
+  .heading,
+  .story {
+    width: 100%;
+    margin: 0;
+  }
+  .heading {
+    grid-row: 1;
+    padding-top: clamp(4rem, 9vw, 5rem);
+  }
+  .heading h2 {
+    font-size: clamp(2rem, 12.1vw, 4.8rem);
+    margin: 0.45em 0 0.2em;
+  }
+  .label {
+    font-size: clamp(0.75rem, 2.6vw, 0.94rem);
+    letter-spacing: 0.18em;
+    gap: 1em;
+  }
+  .story {
+    grid-row: 3;
+    font-size: clamp(1rem, 2.7vw, 1.15rem);
+    line-height: 1.58;
+    text-wrap: pretty;
+  }
+  .scene {
+    --metal: url("/assets/about/koinonia-metal-compact.webp");
+    position: relative;
+    grid-area: 1/1/3/-1;
+    display: grid;
+    grid-template-rows: subgrid;
+    overflow: clip;
+  }
+  .studio {
+    height: 105%;
+    mask-image: linear-gradient(black 81%, transparent 95%);
+  }
+  .studio img {
+    object-position: 47% 74%;
+  }
+  .sculpture {
+    grid-row: 2;
+    position: relative;
+    margin: 0 auto min(12vw, 60px);
+    width: min(94vw, 470px);
+    inset: auto;
+    translate: none;
+  }
+  .reflection {
+    height: 18%;
+    opacity: 0.17;
+  }
+  .reflection picture {
+    filter: blur(1.6px);
+  }
+  .section[data-lit] .daylight {
+    animation: none;
+  }
+  .highlight {
+    opacity: 0.67;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .action a,
+  .action a:hover,
+  .action a:hover svg {
+    transition: none;
+    transform: none;
+    translate: none;
+  }
+}
+
+.assembly,
+.haze {
+  position: absolute;
+  pointer-events: none;
+}
+.assembly {
+  visibility: hidden;
+}
+.assembly svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.section[data-assembling] .assembly {
+  visibility: visible;
+}
+.section[data-assembling] .object > picture,
+.section[data-assembling] .highlight {
+  visibility: hidden;
+}
+.section[data-assembling] .object {
+  transform: none !important;
+}
+
+/* A máscara é opaca exatamente na emenda. A luz do estúdio chega primeiro à esquerda. */
+.haze {
+  inset: -116px 0 auto;
+  height: 244px;
+  background:
+    radial-gradient(
+      ellipse 72% 88% at 5% 110%,
+      #fff4eb 36%,
+      #ffe2cc99 61%,
+      transparent 88%
+    ),
+    radial-gradient(ellipse 54% 53% at 66% 33%, #103b38 8%, transparent 84%),
+    linear-gradient(178deg, #101720 14%, #293838 35%, #848784 53%, #e6e5e8 76%);
+  mask-image:
+    linear-gradient(transparent, black 41% 51%, transparent 83%),
+    radial-gradient(ellipse 56% 44% at 84% 50%, black 12%, transparent);
+}
+@media (max-width: 800px) {
+  .haze {
+    inset-block-start: -68px;
+    height: 145px;
+  }
+}
+
+/* A máscara do brilho ambiente acompanha a mesma caixa e o mesmo
+   asset do metal. A varredura de saída só acontece após a montagem. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (mask-image: linear-gradient(black, transparent)) {
+    .section[data-lit]:not([data-assembling]) .highlight::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        170deg,
+        transparent 27%,
+        #62ffce42 38%,
+        #fff5dca6 45%,
+        #ffb98a96 47%,
+        #ffffffd9 48%,
+        #3df9bf75 51%,
+        transparent 69%
+      );
+      opacity: var(--specular, 0);
+      transform: translateY(var(--sweep, -105%));
+    }
+  }
+  .reflection picture {
+    opacity: calc(1 - var(--transfer, 0) * 0.77);
+  }
+}
+
+@media (min-width: 961px) {
+  .section {
+    --content: var(--home-width);
+    min-height: max(min(85svh, 56rem), calc(var(--content) * 0.59));
+    padding-block: var(--home-space);
+    scroll-margin-top: var(--home-nav);
+  }
+  .label {
+    font-size: var(--home-label);
+  }
+  .heading h2 {
+    font-size: var(--home-display);
+    line-height: 1.06;
+  }
+  .story {
+    font-size: var(--home-body);
+    line-height: 1.58;
+  }
+  .action a {
+    font-size: var(--home-lead);
+    min-height: var(--home-button);
+  }
+  .sculpture {
+    width: calc(var(--content) * 0.475);
+  }
+  .haze {
+    inset-block-start: -5rem;
+    height: 10.5rem;
+  }
+}
+
+/* No celular, a máscara do metal recebe uma única passagem de luz no encaixe. */
+@media (max-width: 800px) and (prefers-reduced-motion: no-preference) {
+  .section[data-mobile-assembly] .reflection {
+    opacity: calc(0.17 + 0.12 * var(--assembly-glow, 0));
+  }
+  .section[data-mobile-assembly][data-lit] .highlight::after {
+    animation: none;
+    inset: 0 -50%;
+    background: linear-gradient(
+      129deg,
+      transparent 38%,
+      #ffb98a3b 46%,
+      #fff8eeca 50%,
+      #fff3d942 53%,
+      transparent 62%
+    );
+    transform: translateX(var(--assembly-sweep, -98%));
+    opacity: var(--assembly-glow, 0);
+  }
+}
+
+/* O retrato acompanha o encaixe, sem mover a caixa de referência dos filamentos. */
+.sculpture {
+  z-index: 1;
+  --rise: 0;
+  --depth: 1;
+}
+.portrait {
+  position: absolute;
+  width: 82%;
+  left: 14%;
+  top: 3.5%;
+  transform-origin: center bottom;
+  transform: translateY(calc(28px * var(--rise) - 5px * var(--depth) * var(--transfer, 0)))
+    scale(calc(1 - 0.02 * var(--rise)));
+  mask-image: linear-gradient(black 82%, rgb(0 0 0 / 0.92) 86%, transparent 100%);
+}
+.portrait img {
+  width: 100%;
+  height: auto;
+}
+.portrait::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -6%;
+  background: radial-gradient(ellipse 30% 44% at 69% 55%, #10b39a55, transparent),
+    radial-gradient(ellipse 39% 42% at 41% 56%, #132f3530, transparent);
+}
+/* A textura de vidro é a mesma das etapas de Como trabalhamos. */
+.side,
+.near {
+  position: absolute;
+  aspect-ratio: 1;
+  translate: 0 calc(var(--offset) * var(--depth) * (var(--rise) - var(--transfer, 0)));
+}
+.side::before,
+.near::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    url("/assets/process/glass-sphere.webp") 55% 58% / 116% no-repeat,
+    radial-gradient(circle at 28% 18%, #fff9e0 2%, transparent 14%),
+    radial-gradient(ellipse 48% 26% at 65% 90%, #fff 2%, #53ffe2 32%, transparent),
+    linear-gradient(160deg, #20b9a399, #01423ec2 51%, #10b39a99);
+  box-shadow: inset 0 0 0 1px #ffffff85, 0 5px 12px #0a7e6e40;
+}
+.side {
+  --offset: 10px;
+  width: 9%;
+  top: 85%;
+  left: 6%;
+  filter: blur(1.5px);
+}
+.near {
+  --offset: 22px;
+  width: 17%;
+  right: 2%;
+  top: 94%;
+  filter: blur(3px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .section[data-lit] .side::before {
+    animation: drift 7s ease-in-out -4s infinite alternate;
+  }
+  .section[data-lit] .near::before {
+    animation: drift 5s ease-in-out infinite alternate;
+  }
+}
+@keyframes drift {
+  from { transform: translate(-3%, 5%); }
+  to { transform: translate(4%, -7%); }
+}
+@media (max-width: 800px) {
+  .sculpture { --depth: 0.55; }
+  .portrait {
+    width: 78%;
+    left: 14%;
+    top: 4%;
+  }
+  .side {
+    left: auto;
+    right: 1%;
+    top: 83%;
+    filter: blur(0.7px);
+  }
+  .near {
+    right: auto;
+    left: 1%;
+    top: 85%;
+    filter: blur(2px);
+  }
+}

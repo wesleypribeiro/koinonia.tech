@@ -1,3 +1,4 @@
+import { whatsappLink } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, ChevronDown, ChevronRight } from "lucide-react";
@@ -106,11 +107,6 @@ const faq = [
 
 const action =
   "inline-flex min-h-14 items-center justify-center gap-3 bg-primary px-6 font-semibold text-primary-fg hover:bg-primary-hover";
-const estimate =
-  "https://wa.me/" +
-  siteConfig.whatsapp.number +
-  "?text=" +
-  encodeURIComponent("Olá! Vi os projetos da Koinonia Dev e gostaria de um orçamento para criar um site.");
 
 export default function CriacaoDeSites() {
   return (
@@ -146,7 +142,7 @@ export default function CriacaoDeSites() {
               contato com a sua empresa.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-              <a className={action} href={estimate}>
+              <a className={action} {...whatsappLink("services", { service: "sites" })}>
                 Pedir orçamento <ArrowUpRight size={20} aria-hidden />
               </a>
               <a
@@ -221,7 +217,7 @@ export default function CriacaoDeSites() {
             referência, envie o link também.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-6">
-            <a className={action} href={estimate}>
+            <a className={action} {...whatsappLink("services", { service: "sites" })}>
               Falar no WhatsApp <ArrowUpRight aria-hidden size={20} />
             </a>
             <Link href="/#contato" className="underline underline-offset-4">

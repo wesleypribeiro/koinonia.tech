@@ -1,3 +1,4 @@
+import { planContact, whatsappLink } from "@/lib/whatsapp";
 import Image from "next/image";
 import { ArrowRight, Check, CreditCard, Globe, Server, Wrench } from "lucide-react";
 import Container from "@/components/Container";
@@ -9,7 +10,6 @@ import {
   planosCriacao,
   planosHospedagem,
   planosManutencao,
-  waPlano,
   type Plano,
 } from "@/lib/planos";
 
@@ -67,7 +67,7 @@ function CardPlano({ plano, cols }: { plano: Plano; cols: string }) {
       </ul>
 
       <a
-        href={waPlano(plano.mensagem)}
+        {...planContact(plano.mensagem)}
         target="_blank"
         rel="noopener noreferrer"
         className={`mt-8 inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap px-5 py-3 text-sm font-bold uppercase tracking-wider transition-[background-color,color,transform] active:scale-[0.98] ${
@@ -154,7 +154,7 @@ export default function PlanosPage() {
             </ul>
           </nav>
           <a
-            href={siteConfig.whatsapp.href}
+            {...whatsappLink("plans")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 items-center gap-2 bg-primary px-4 text-sm font-bold uppercase tracking-wider text-primary-fg transition-[background-color,transform] hover:bg-primary-hover active:scale-[0.97]"
@@ -273,7 +273,7 @@ export default function PlanosPage() {
             </p>
           </div>
           <a
-            href={siteConfig.whatsapp.href}
+            {...whatsappLink("plans")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-14 items-center gap-3 bg-primary px-8 text-sm font-bold uppercase tracking-widest text-primary-fg transition-[background-color,transform] hover:bg-primary-hover active:scale-[0.97]"

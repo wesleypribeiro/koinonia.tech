@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { siteConfig } from "@/lib/site";
+import { serviceMessages, whatsappLink } from "@/lib/whatsapp";
 
 const fields = [
   { label: "Conversas por dia", max: 10000, initial: 40 },
@@ -28,7 +28,7 @@ export default function Estimate() {
   const [choices, setChoices] = useState<string[]>([]);
   const [share, setShare] = useState(false);
   const summary = [
-    "Olá! Gostaria de um orçamento para automação de WhatsApp com IA.",
+    serviceMessages.automacao_ia,
     business.trim() && "Segmento: " + business.trim(),
     choices.length > 0 && "Interesses: " + choices.join(", ") + ".",
     share &&
@@ -152,7 +152,7 @@ export default function Estimate() {
             {valid ? "Incluir os dados da calculadora" : "Corrija os valores para incluir a estimativa"}
           </label>
           <a
-            href={"https://wa.me/" + siteConfig.whatsapp.number + "?text=" + encodeURIComponent(summary)}
+            {...whatsappLink("services", { service: "automacao_ia", message: summary })}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-7 inline-flex min-h-14 items-center gap-3 bg-primary px-5 font-semibold text-primary-fg hover:bg-primary-hover"

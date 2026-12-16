@@ -1,0 +1,192 @@
+/* Aplicado apenas enquanto o cabeçalho da home estiver no modo móvel.
+   scale e translate são independentes do transform usado pelas cenas GSAP. */
+body[data-home-touch] {
+  --press: 100ms;
+  --release: 230ms;
+  --shift: 310ms;
+  --settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --response: var(--release) var(--settle);
+  --away: translateY(8px) scale(0.85);
+}
+body[data-home-touch] :is(a, button, summary) {
+  -webkit-tap-highlight-color: transparent;
+}
+body[data-home-touch]
+  :is([data-home-header], #inicio, #portfolio, #sobre, #contato, footer)
+  :is(a, button),
+body[data-home-touch] [data-service] a {
+  transition:
+    scale var(--response),
+    color var(--response),
+    background-color var(--response),
+    border-color var(--response),
+    box-shadow var(--response),
+    filter var(--response);
+}
+body[data-home-touch] #home-menu li a {
+  --compression: 0.98;
+  transition:
+    scale var(--response),
+    translate var(--response),
+    color var(--response);
+}
+body[data-home-touch] :is(a, button) > .lucide {
+  transition: translate var(--response);
+}
+body[data-home-touch] :is(a, button, summary)[data-hold] {
+  filter: brightness(1.065);
+}
+body[data-home-touch]
+  :is(#inicio, #sobre, #contato, #home-menu)
+  a[href^="https://wa.me/"] {
+  position: relative;
+  overflow: hidden;
+  &::before {
+    transform: none;
+  }
+}
+body[data-home-touch]
+  :is(#inicio, #sobre, #contato, #home-menu)
+  a[href^="https://wa.me/"]::before,
+body[data-home-touch] [data-service]::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    ellipse 44% 115% at var(--finger-x, 50%) var(--finger-y, 50%),
+    #ffffff42,
+    transparent
+  );
+  opacity: 0;
+  transition: opacity var(--response);
+}
+
+body[data-home-touch]
+  :is(#inicio, #sobre, #contato, #home-menu)
+  a[data-hold][href^="https://wa.me/"] {
+  box-shadow:
+    0 2px 10px #00b88f33,
+    inset 0 2px 4px #00392c22;
+}
+body[data-home-touch]
+  :is(#inicio, #sobre, #contato, #home-menu)
+  a[data-hold][href^="https://wa.me/"]::before,
+body[data-home-touch] [data-service]:has([data-hold])::after {
+  opacity: 1;
+  transition-duration: var(--press);
+}
+body[data-home-touch] [data-service]::after {
+  background: radial-gradient(
+    115px at var(--finger-x) var(--finger-y),
+    #10b39a24,
+    transparent
+  );
+  z-index: -1;
+}
+body[data-home-touch] [data-service]:has([data-hold]) {
+  border-color: #10b39aaa;
+  box-shadow:
+    0 3px 11px #0a7e6e24,
+    inset 0 0 16px #10b39a0d;
+}
+body[data-home-touch] footer a[data-hold],
+body[data-home-touch] #home-menu a[data-hold]:not([href^="https://wa.me/"]) {
+  color: var(--brand-primary);
+}
+body[data-home-touch] footer a[data-hold]:has(.lucide-arrow-up) {
+  border-color: var(--brand-primary);
+  background-color: #10b39a25;
+}
+body[data-home-touch] [data-whatsapp-float] {
+  scale: 1;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  transition:
+    opacity var(--response),
+    transform var(--shift) var(--settle),
+    scale var(--response),
+    box-shadow var(--response),
+    filter var(--response);
+}
+@media (min-width: 640px) {
+  body[data-home-touch] [data-whatsapp-float] {
+    bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+body[data-home-touch] [data-whatsapp-float][data-hold] {
+  box-shadow: 0 0 16px #10b39a88;
+}
+body[data-home-touch]:has(
+    dialog[open],
+    [aria-modal="true"]:not([hidden], dialog),
+    [data-home-header]:not([data-past]),
+    [data-anchor][data-released],
+    [data-contact-visible]
+  )
+  [data-whatsapp-float],
+body[data-home-touch] [data-whatsapp-float][data-covered] {
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  transform: var(--away);
+  transition:
+    opacity 115ms ease-out,
+    transform 150ms ease-out,
+    visibility 0s 115ms;
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-home-touch]
+    :is([data-home-header], #inicio, #portfolio, #sobre, #contato, footer)
+    :is(a, button)[data-hold],
+  body[data-home-touch] [data-service] a[data-hold] {
+    scale: var(--compression, 0.97);
+    transition-duration: var(--press);
+  }
+  body[data-home-touch]
+    :is(#home-menu, footer)
+    a[data-hold]:has(> svg:only-child):not(:has(.lucide)),
+  body[data-home-touch] [data-whatsapp-float][data-hold] {
+    scale: 0.94;
+    transition-duration: var(--press);
+  }
+  body[data-home-touch] :is(a, button)[data-hold] > .lucide {
+    transition-duration: var(--press);
+  }
+  body[data-home-touch] [data-hold] > .lucide-arrow-up-right {
+    translate: 3px -3px;
+  }
+  body[data-home-touch] [data-hold] > .lucide-arrow-down {
+    translate: 0 3px;
+  }
+  body[data-home-touch] [data-hold] > .lucide-arrow-up {
+    translate: 0 -3px;
+  }
+  body[data-home-touch] [data-hold] > .lucide-arrow-left {
+    translate: -3px 0;
+  }
+  body[data-home-touch] [data-hold] > .lucide-arrow-right {
+    translate: 3px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* O ScrollTrigger pode restaurar o scroll suave inline após um refresh. */
+  html:has(> body[data-home-touch]),
+  body[data-home-touch] {
+    scroll-behavior: auto !important;
+  }
+  body[data-home-touch] {
+    --away: none;
+  }
+  body[data-home-touch]
+    :is([data-home-header], #inicio, #portfolio, #sobre, #contato, footer)
+    :is(a, button),
+  body[data-home-touch] [data-whatsapp-float] {
+    transition: none;
+  }
+  body[data-home-touch] [data-whatsapp-float],
+  body[data-home-touch] button[aria-pressed] {
+    transform: none;
+    scale: none;
+  }
+}

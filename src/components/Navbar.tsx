@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react";
 import { navItems } from "@/lib/site";
 import ThemeToggle from "./ThemeToggle";
 import Brand from "./Brand";
+import HomeHeader from "./sections/hero/HomeHeader";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -29,6 +30,7 @@ export default function Navbar() {
   // Em uma landing page, o conceito de "active" via pathname não funciona bem para hashes sem um scroll spy.
   // Vamos manter simples: não destacaremos o ativo baseado na URL atual.
   const isActive = () => false;
+  if (pathname === "/") return <HomeHeader />;
 
   return (
     <header className="sticky top-0 z-50 border-b border-border glass-nav">
