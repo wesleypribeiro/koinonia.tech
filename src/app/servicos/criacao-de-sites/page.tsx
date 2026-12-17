@@ -125,7 +125,7 @@ export default function CriacaoDeSites() {
                   {name}
                 </span>
               ) : (
-                <Link className="hover:underline" href={item}>
+                <Link prefetch={false} className="hover:underline" href={item}>
                   {name}
                 </Link>
               )}
@@ -220,7 +220,7 @@ export default function CriacaoDeSites() {
             <a className={action} {...whatsappLink("services", { service: "sites" })}>
               Falar no WhatsApp <ArrowUpRight aria-hidden size={20} />
             </a>
-            <Link href="/#contato" className="underline underline-offset-4">
+            <Link prefetch={false} href="/#contato" className="underline underline-offset-4">
               Usar o formulário
             </Link>
           </div>

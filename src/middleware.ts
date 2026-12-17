@@ -27,6 +27,17 @@ export function middleware(req: NextRequest) {
     return NextResponse.redirect(`https://${PLANOS_HOST}/${search}`, 308);
   }
 
+  // No Next 15 o rewrite externo de next.config descarta os headers da rota.
+  // Encaminhar só o documento ao destino final, sem passar pelo redirect de barra.
+  const menu = "/cafe-da-ane-campos-do-jordao/cardapio";
+  if (pathname === menu || pathname === menu + "/") {
+    const destination = new URL(`https://cafe-da-ane-cardapio.vercel.app${menu}/pedir/cafe-da-ane`);
+    destination.search = search;
+    const response = NextResponse.rewrite(destination);
+    response.headers.set("X-Robots-Tag", "noindex");
+    return response;
+  }
+
   return NextResponse.next();
 }
 

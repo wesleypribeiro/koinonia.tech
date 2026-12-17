@@ -1,7 +1,7 @@
 "use client";
 
 import { whatsappLink } from "@/lib/whatsapp";
-import { usePathname } from "next/navigation";
+import { useSelectedLayoutSegment } from "next/navigation";
 import HomeFooter from "./sections/closing/HomeFooter";
 import Link from "next/link";
 import { automacaoWhatsappPath, criacaoSitesPath } from "@/lib/services";
@@ -11,8 +11,9 @@ import { InstagramIcon, LinkedinIcon } from "./icons/SocialIcons";
 import Brand from "./Brand";
 
 export default function Footer() {
-  const pathname = usePathname();
-  if (pathname === "/") return <HomeFooter />;
+  const segment = useSelectedLayoutSegment();
+  if (segment === "planos") return null;
+  if (segment === null) return <HomeFooter />;
 
   const year = new Date().getFullYear();
 
@@ -41,7 +42,7 @@ export default function Footer() {
             </li>
             {navItems.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="inline-flex min-h-11 items-center text-sm transition-colors hover:text-primary">
+                <Link prefetch={false} href={item.href} className="inline-flex min-h-11 items-center text-sm transition-colors hover:text-primary">
                   {item.label}
                 </Link>
               </li>

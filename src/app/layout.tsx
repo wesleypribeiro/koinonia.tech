@@ -5,6 +5,7 @@ import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { planosUrl } from "@/lib/planos";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import { Analytics } from "@vercel/analytics/next";
 import { siteConfig } from "@/lib/site";
@@ -91,7 +92,8 @@ const themeInitScript = `
 (function () {
   try {
     var stored = localStorage.getItem('theme');
-    var claroPorPadrao = location.pathname.indexOf('/briefing') === 0;
+    var claroPorPadrao = location.pathname.indexOf('/briefing') === 0 ||
+      location.hostname === '${new URL(planosUrl).hostname}' || location.pathname === '/planos';
     if (stored === 'dark' || (stored !== 'light' && !claroPorPadrao)) {
       document.documentElement.classList.add('dark');
     }

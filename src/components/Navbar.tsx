@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSelectedLayoutSegment } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { navItems } from "@/lib/site";
@@ -10,13 +10,16 @@ import Brand from "./Brand";
 import HomeHeader from "./sections/hero/HomeHeader";
 
 export default function Navbar() {
+  // O subdomínio de planos exibe "/" após o rewrite. O segmento é o mesmo no SSR e no cliente.
+  const segment = useSelectedLayoutSegment();
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
+  if (segment === "planos") return null;
+  if (segment === null) return <HomeHeader />;
+  return <InternalNavbar key={pathname} />;
+}
 
-  // Fecha o menu ao trocar de rota
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+function InternalNavbar() {
+  const [open, setOpen] = useState(false);
 
   // Fecha o menu ao pressionar ESC
   useEffect(() => {
@@ -30,7 +33,6 @@ export default function Navbar() {
   // Em uma landing page, o conceito de "active" via pathname não funciona bem para hashes sem um scroll spy.
   // Vamos manter simples: não destacaremos o ativo baseado na URL atual.
   const isActive = () => false;
-  if (pathname === "/") return <HomeHeader />;
 
   return (
     <header className="sticky top-0 z-50 border-b border-border glass-nav">
@@ -45,6 +47,7 @@ export default function Navbar() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  prefetch={false}
                   aria-current={active ? "page" : undefined}
                   className={`text-base font-medium transition-colors hover:text-primary ${active ? "text-primary" : "text-foreground"
                     }`}
@@ -87,6 +90,7 @@ export default function Navbar() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  prefetch={false}
                   onClick={() => setOpen(false)}
                   className={`block rounded-md px-3 py-2.5 text-base font-medium transition-colors ${active ? "bg-muted text-primary" : "text-foreground hover:bg-muted"
                     }`}

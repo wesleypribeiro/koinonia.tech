@@ -8,6 +8,7 @@ export default function Brand({ className = "" }: { className?: string }) {
   return (
     <Link
       href="/"
+      prefetch={false}
       aria-label={`${siteConfig.name} — Início`}
       className={`flex items-center gap-2.5 ${className}`}
     >

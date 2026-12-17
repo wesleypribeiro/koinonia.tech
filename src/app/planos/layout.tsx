@@ -14,20 +14,6 @@ export const metadata: Metadata = {
   },
 };
 
-/**
- * Layout de /planos (servido em planos.koinoniadev.com.br).
- * Esconde a Navbar e o Footer do site principal, porque os links deles
- * apontam para âncoras da home. A página tem cabeçalho e rodapé próprios.
- */
 export default function PlanosLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <style
-        dangerouslySetInnerHTML={{
-          __html: `body > header, body > footer { display: none !important; }`,
-        }}
-      />
-      {children}
-    </>
-  );
+  return children;
 }

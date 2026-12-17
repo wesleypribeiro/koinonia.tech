@@ -110,7 +110,7 @@ export default function AutomacaoWhatsapp() {
                   {name}
                 </span>
               ) : (
-                <Link className="hover:underline" href={path}>
+                <Link prefetch={false} className="hover:underline" href={path}>
                   {name}
                 </Link>
               )}
@@ -171,7 +171,7 @@ export default function AutomacaoWhatsapp() {
           ))}
           <p className="mt-8">
             Prefere explicar seu projeto por escrito?{" "}
-            <Link href="/#contato" className="font-semibold text-primary underline underline-offset-4">
+            <Link prefetch={false} href="/#contato" className="font-semibold text-primary underline underline-offset-4">
               Use o formulário de contato
             </Link>
             .

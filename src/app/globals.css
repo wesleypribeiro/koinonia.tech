@@ -274,6 +274,11 @@
   }
 }
 
+[data-protect-controls][data-covered] {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 /* Na página com o simulador, o contato real fica no orçamento, fora do chat. */
 body:has(#demonstracao-whatsapp) [data-whatsapp-float] {
   display: none;
