@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face Doctor | Rejuvenescimento facial e corporal na Vila Adyana, São José dos Campos</title>
+<meta name="description" content="Botox, preenchimento labial e rejuvenescimento facial e corporal na R. São Simão, 55, Vila Adyana, São José dos Campos. Nota 5,0 em 351 avaliações.">
+<meta name="robots" content="noindex">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#FBF6F2">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Face Doctor | Rejuvenescimento facial e corporal na Vila Adyana">
+<meta property="og:description" content="Nota 5,0 no Google em 351 avaliações. R. São Simão, 55, Vila Adyana, São José dos Campos.">
+<meta property="og:image" content="https://www.koinoniadev.com.br/face-doctor-rejuvenecimento-facial-sjc/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/face-doctor-rejuvenecimento-facial-sjc/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/face-doctor-rejuvenecimento-facial-sjc/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/face-doctor-rejuvenecimento-facial-sjc/assets/fachada-face-doctor.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Face Doctor Rejuvenecimento facial e corporal",
+  "image": "assets/fachada-face-doctor.jpg",
+  "telephone": "+55 12 98894-0443",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. São Simão, 55",
+    "addressLocality": "São José dos Campos",
+    "addressRegion": "SP",
+    "postalCode": "12243-810",
+    "addressCountry": "BR"
+  },
+  "sameAs": ["https://www.instagram.com/facedoctor.vilaadyana/"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "351"
+  }
+}
+</script>
+<style>
+/*
+  Face Doctor, Vila Adyana. Página de serviço, modelo claro.
+  Cor: tirada do perfil de WhatsApp (monograma FD sobre rosé) e das letras rosé da fachada.
+  Tipo: Bodoni Moda (alto contraste, conversa com o monograma) + Instrument Sans.
+  Momentos: entrada da abertura (foto se revela, texto sobe) e o endereço em corpo grande em "Onde fica".
+*/
+:root{
+  --bg:#FBF6F2;
+  --surface:#F4E7E1;
+  --surface-2:#EFDCD4;
+  --ink:#2A1E20;
+  --muted:#685658;
+  --line:#E4D2CA;
+  --rose:#9A4F45;        /* 5.5:1 sobre --bg, 4.9:1 sobre --surface, 5.9:1 com texto branco */
+  --rose-deep:#7E3F37;
+  --rose-light:#E6AFA3;  /* só sobre fundo escuro */
+  --night:#2A1E20;
+  --serif:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1200px, 100% - 2*clamp(20px, 5vw, 56px));
+  --r-sm:10px; --r:18px; --r-lg:28px;
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --sec:clamp(88px, 12vw, 160px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:var(--r-sm);text-decoration:none;font-weight:600}
+.skip:focus{top:16px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:6px}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--muted);max-width:34em}
+
+/* Botões */
+.btn{--h:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 26px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;touch-action:manipulation;transition:transform .25s var(--ease),background-color .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease),box-shadow .25s var(--ease);-webkit-tap-highlight-color:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--rose);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 10px 24px -14px rgba(138,70,61,.9)}
+.btn-primary:hover{background:var(--rose-deep);transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 16px 30px -14px rgba(138,70,61,.9)}
+.btn-ghost{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 22%,transparent);background:transparent}
+.btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.08s}
+.link{position:relative;text-decoration:none;font-weight:600;color:var(--rose);background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+
+/* Topo */
+.top{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none}
+.top .bar{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 18px;border-radius:999px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid color-mix(in srgb,var(--line) 80%,transparent);box-shadow:0 10px 30px -18px rgba(42,30,32,.35)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand svg{width:34px;height:32px;color:var(--rose);flex:none}
+.brand b{font:500 19px/1 var(--serif);letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font:500 10.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav{display:flex;gap:4px}
+.nav a{font-size:15px;font-weight:500;text-decoration:none;padding:12px 14px;border-radius:999px;transition:background-color .2s var(--ease)}
+.nav a:hover{background:var(--surface)}
+.top .btn{--h:44px;padding:0 20px;font-size:15px}
+
+/* Abertura */
+.hero{padding:clamp(112px,14vw,150px) 0 clamp(56px,7vw,96px);min-height:min(100svh,980px);display:flex;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,88px);align-items:center}
+.hero h1{font-size:clamp(36px,6.4vw + 12px,92px);margin:22px 0 26px}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero .lead{margin-bottom:34px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.proof-mini{display:flex;align-items:center;gap:14px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.proof-mini strong{font:500 30px/1 var(--serif);color:var(--ink)}
+.stars{display:inline-flex;gap:2px;color:var(--rose)}
+.stars svg{width:16px;height:16px}
+.hero-photo{position:relative;margin:0;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:880/1080;background:var(--surface)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.hero-photo:hover img{transform:scale(1.025)}
+.hero-photo .tag{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:999px;background:rgba(251,246,242,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:500}
+.hero-photo .tag svg{width:18px;height:18px;color:var(--rose)}
+
+/* Entrada (uma vez, ao carregar) */
+@media (prefers-reduced-motion:no-preference){
+  [data-enter] .rise{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards}
+  [data-enter] .rise:nth-child(2){animation-delay:.08s}
+  [data-enter] .rise:nth-child(3){animation-delay:.16s}
+  [data-enter] .rise:nth-child(4){animation-delay:.24s}
+  [data-enter] .rise:nth-child(5){animation-delay:.32s}
+  [data-enter] .hero-photo{clip-path:inset(12% 0 0 0 round var(--r-lg));animation:unveil 1.3s .1s var(--ease) forwards}
+  [data-enter] .hero-photo img{transform:scale(1.12);animation:settle 1.6s .1s var(--ease) forwards}
+  [data-enter] .hero-photo .tag{opacity:0;transform:translateY(10px);animation:rise .7s .9s var(--ease) forwards}
+}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes unveil{to{clip-path:inset(0 0 0 0 round var(--r-lg))}}
+@keyframes settle{to{transform:scale(1)}}
+
+/* Faixa de prova */
+.proof{background:var(--surface);padding:clamp(56px,7vw,88px) 0}
+.proof .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.score{display:flex;align-items:flex-end;gap:22px}
+.score .num{font:400 clamp(96px,12vw,168px)/.8 var(--serif);letter-spacing:-.04em;color:var(--rose)}
+.score .meta{padding-bottom:8px}
+.score .meta p{font-size:15px;color:var(--muted);margin-top:8px}
+.score .stars svg{width:20px;height:20px}
+.proof blockquote{margin:0;font:italic 400 clamp(24px,2.6vw,36px)/1.25 var(--serif);max-width:22em}
+.proof cite{display:block;margin-top:16px;font:500 14px/1.4 var(--sans);font-style:normal;color:var(--muted);letter-spacing:.02em}
+
+/* Seções */
+.sec{padding:var(--sec) 0 calc(var(--sec) + 16px)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:clamp(40px,6vw,72px)}
+.sec-head h2{font-size:clamp(38px,4.6vw,64px);margin-top:16px}
+.sec-head .lead{justify-self:end}
+
+/* Sobre */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,112px);align-items:center}
+.monogram{position:relative;aspect-ratio:1;border-radius:var(--r-lg);background:linear-gradient(150deg,#C98476 0%,#B36A5E 46%,#9C5348 100%);display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.monogram::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 40%,rgba(255,236,228,.28) 50%,transparent 60%);transform:translateX(-30%);transition:transform 1.4s var(--ease);z-index:-1}
+.monogram:hover::after{transform:translateX(30%)}
+.monogram svg{width:48%;height:auto;color:#FBF1EC}
+.about h2{font-size:clamp(38px,4.6vw,64px);margin:16px 0 30px}
+.about .copy p+p{margin-top:18px}
+.about .copy p{color:var(--muted);max-width:33em}
+.about .copy p strong{color:var(--ink);font-weight:600}
+.about .actions{margin-top:34px}
+
+/* Procedimentos */
+.services{background:var(--bg);border-top:1px solid var(--line)}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:72px 1fr 1.1fr 56px;gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative}
+.svc::before{content:"";position:absolute;inset:0 -20px;border-radius:var(--r);background:var(--surface);opacity:0;transition:opacity .3s var(--ease);z-index:-1}
+.svc-list li{position:relative;z-index:0}
+.svc:hover::before{opacity:1}
+.svc .n{font:italic 400 20px/1 var(--serif);color:var(--rose)}
+.svc h3{font-size:clamp(26px,2.6vw,36px)}
+.svc p{color:var(--muted);font-size:16px}
+.svc .go{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--rose);transition:background-color .3s var(--ease),color .3s var(--ease),transform .3s var(--ease),border-color .3s var(--ease)}
+.svc .go svg{width:18px;height:18px}
+.svc:hover .go{background:var(--rose);border-color:var(--rose);color:#fff;transform:translateX(4px)}
+
+/* Avaliações */
+.reviews{background:var(--surface)}
+.rv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.rv{background:var(--bg);border-radius:var(--r);padding:clamp(26px,3vw,38px);display:flex;flex-direction:column;gap:22px;border:1px solid transparent;transition:transform .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.rv:hover{transform:translateY(-2px);border-color:var(--line);box-shadow:0 18px 40px -28px rgba(42,30,32,.4)}
+.rv blockquote{margin:0;font-size:17px;line-height:1.65}
+.rv footer{margin-top:auto;display:flex;align-items:center;gap:14px}
+.rv .av{width:44px;height:44px;border-radius:50%;background:var(--surface-2);color:var(--rose-deep);display:grid;place-items:center;font:500 18px/1 var(--serif);flex:none}
+.rv .who b{display:block;font-weight:600;font-size:15px}
+.rv .who span{font-size:13px;color:var(--muted)}
+.rv-more{margin-top:40px;display:flex;justify-content:center}
+
+/* Onde fica */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:stretch}
+.place-word{font:400 clamp(60px,9.4vw,140px)/.9 var(--serif);letter-spacing:-.035em;margin:18px 0 28px}
+.place-word em{display:block;font-style:italic;color:var(--rose)}
+.place-word .u{background:linear-gradient(var(--rose),var(--rose)) 0 92%/0 2px no-repeat;transition:background-size 1.2s var(--ease)}
+.place-word.is-in .u{background-size:100% 2px}
+.addr{font-size:18px;line-height:1.55;font-style:normal}
+.addr strong{display:block;font-weight:600}
+.contact-list{list-style:none;margin:28px 0 34px;padding:0;border-top:1px solid var(--line)}
+.contact-list li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.contact-list li span{color:var(--muted)}
+.contact-list li{align-items:center}
+.contact-list a,.rv-more .link{display:inline-flex;align-items:center;min-height:44px}
+.visit-media{display:grid;grid-template-rows:1fr auto;gap:16px}
+.visit-photo{margin:0;border-radius:var(--r-lg);overflow:hidden;background:var(--surface);min-height:280px}
+.visit-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform .9s var(--ease)}
+.visit-photo:hover img{transform:scale(1.025)}
+.map{border:0;width:100%;height:260px;border-radius:var(--r);background:var(--surface);filter:saturate(.75) sepia(.08)}
+
+/* Dúvidas */
+.faq{border-top:1px solid var(--line)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
+.faq h2{font-size:clamp(38px,4.6vw,64px);margin-top:16px}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font:400 clamp(22px,2.2vw,28px)/1.2 var(--serif);min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);position:relative;flex:none;transition:transform .35s var(--ease),background-color .3s var(--ease)}
+.qa summary i::before,.qa summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--rose);transform:translate(-50%,-50%)}
+.qa summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .35s var(--ease)}
+.qa details[open] summary i{background:var(--surface)}
+.qa details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.qa summary:hover i{background:var(--surface)}
+.qa details p{color:var(--muted);padding:0 56px 28px 0;max-width:40em}
+
+/* Fecho */
+.close{background:var(--night);color:#F6ECE7;padding:clamp(96px,12vw,168px) 0;position:relative;overflow:hidden;isolation:isolate}
+.close .ghost{position:absolute;right:-6%;top:50%;width:min(56vw,640px);transform:translateY(-50%);color:#3A2A2C;z-index:-1}
+.close .eyebrow{color:var(--rose-light)}
+.close h2{font-size:clamp(44px,6.4vw,96px);margin:20px 0 26px;max-width:12em}
+.close h2 em{font-style:italic;color:var(--rose-light)}
+.close p{color:#CDBDB8;max-width:32em;font-size:18px;margin-bottom:38px}
+.close .btn-ghost{color:#F6ECE7;border-color:rgba(246,236,231,.3)}
+.close .btn-ghost:hover{border-color:#F6ECE7}
+.close .btn-primary{background:#E6AFA3;color:#2A1E20;box-shadow:none}
+.close .btn-primary:hover{background:#F0C3B8}
+
+/* Rodapé */
+.foot{background:var(--night);color:#CDBDB8;border-top:1px solid #3A2A2C;padding:56px 0 40px;font-size:15px}
+.foot .row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+.foot .brand{color:#F6ECE7}
+.foot .brand svg{color:var(--rose-light)}
+.foot .brand small{color:#A8968F}
+.foot h3{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#A8968F;margin-bottom:14px}
+.foot address{font-style:normal;line-height:1.7}
+.foot a{text-decoration:none;color:#F6ECE7;display:inline-flex;min-height:44px;align-items:center;transition:color .2s var(--ease)}
+.foot a:hover{color:var(--rose-light)}
+.demo{margin-top:48px;padding-top:24px;border-top:1px solid #3A2A2C;font-size:13px;color:#A8968F}
+
+/* Barra do celular */
+.mbar{display:none}
+
+/* Responsivo */
+@media (max-width:1024px){
+  .nav{display:none}
+  .svc{grid-template-columns:56px 1fr 48px}
+  .svc p{grid-column:2/3;margin-top:-14px}
+  .svc .go{grid-row:1/3;grid-column:3}
+}
+@media (max-width:860px){
+  body{font-size:16px}
+  .hero{min-height:auto;padding-top:108px}
+  .hero .wrap,.about .wrap,.visit .wrap,.faq .wrap,.proof .wrap,.sec-head{grid-template-columns:1fr}
+  .hero-photo{aspect-ratio:4/4.4;max-height:560px}
+  .sec-head .lead{justify-self:start}
+  .about .monogram{max-width:420px;aspect-ratio:4/3}
+  .about .monogram svg{width:34%}
+  .rv-grid{grid-template-columns:1fr}
+  .visit-photo{aspect-ratio:1}
+  .foot .row{grid-template-columns:1fr}
+  .close .ghost{opacity:.6;right:-30%}
+}
+@media (max-width:640px){
+  .top{inset:10px 0 auto}
+  .top .bar{padding:6px 6px 6px 14px}
+  .brand small{display:none}
+  .brand b{font-size:17px}
+  .top .btn span{display:none}
+  .top .btn{width:44px;padding:0}
+  .actions .btn{width:100%}
+  .proof-mini{flex-wrap:wrap}
+  .score{gap:16px}
+  .svc{grid-template-columns:40px 1fr;padding:24px 0;gap:6px 14px}
+  .svc .go{display:none}
+  .svc p{margin-top:0}
+  .svc::before{inset:0 -12px}
+  .qa details p{padding-right:0}
+  .contact-list li{flex-direction:column;gap:2px}
+  body{padding-bottom:84px}
+  .mbar{display:grid;grid-template-columns:1fr 1.6fr;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;padding:8px;border-radius:999px;background:rgba(42,30,32,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 34px -12px rgba(42,30,32,.6);padding-bottom:calc(8px + env(safe-area-inset-bottom)/2)}
+  .mbar .btn{--h:48px;padding:0 14px;font-size:15px}
+  .mbar .btn-ghost{color:#F6ECE7;border-color:rgba(246,236,231,.28)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .place-word .u{background-size:100% 2px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="fd" viewBox="0 0 1189 1112"><g transform="translate(0,1112) scale(0.1,-0.1)" fill="currentColor"><path d="M2297 9554 c-3 -3 -471 -5 -1040 -4 -961 0 -1113 -4 -1025 -25 13 -3 176 -7 363 -8 370 -2 377 -3 419 -60 30 -41 34 -373 34 -3247 0 -3069 -5 -3491 -35 -3521 -21 -22 -28 -22 -412 -28 -364 -6 -416 -9 -397 -28 4 -5 200 -9 434 -10 235 -1 627 -3 872 -5 356 -2 453 0 483 11 l39 13 -34 28 -33 28 0 1661 c0 1647 0 1661 20 1680 24 24 378 30 815 14 255 -10 255 -10 383 -52 188 -63 367 -168 463 -274 80 -86 210 -311 275 -472 29 -72 89 -398 89 -482 0 -32 4 -43 15 -43 13 0 15 58 16 458 4 1968 0 2365 -25 2252 -10 -48 -35 -226 -41 -300 -19 -211 -85 -368 -248 -587 -148 -199 -437 -369 -707 -417 -150 -27 -387 -41 -695 -41 -300 0 -337 4 -352 34 -11 22 -14 1434 -5 2451 7 798 8 826 27 864 36 72 58 81 208 83 510 8 1157 9 1232 2 503 -48 664 -91 954 -254 173 -97 372 -284 458 -430 134 -227 204 -391 259 -610 50 -198 66 -242 77 -214 18 45 15 1496 -3 1513 -13 12 -220 15 -1447 19 -787 3 -1434 3 -1436 1z"/><path d="M5829 7556 c-3 -3 -315 -8 -695 -11 -379 -3 -699 -8 -711 -11 -23 -4 -23 -4 -23 -2049 0 -1177 -4 -2054 -9 -2067 -6 -15 -38 -38 -88 -64 -44 -23 -135 -81 -204 -130 -68 -48 -163 -114 -210 -146 -85 -56 -352 -311 -444 -421 -158 -192 -344 -513 -376 -652 -7 -27 -16 -58 -21 -68 -38 -75 -70 -267 -75 -454 -8 -285 21 -451 117 -658 108 -235 393 -476 627 -531 35 -8 74 -19 89 -24 77 -30 271 -51 439 -48 94 2 258 1 365 -1 107 -2 341 -4 520 -6 179 -2 492 -6 695 -10 478 -10 1192 24 1380 65 22 5 101 16 175 25 74 9 185 27 245 39 61 13 133 27 162 30 28 4 69 14 90 22 20 9 103 34 183 55 176 48 238 69 355 122 297 133 390 180 577 295 66 40 89 57 214 152 32 24 133 114 223 200 205 195 416 461 527 665 15 28 37 64 50 80 95 125 326 742 363 970 6 33 21 113 35 179 14 65 30 162 36 215 5 53 15 141 21 196 38 330 19 722 -53 1110 -16 88 -33 185 -38 215 -12 78 -55 237 -79 293 -11 26 -36 95 -55 155 -66 205 -233 542 -363 732 -171 249 -350 451 -557 629 -102 86 -91 78 -257 188 -222 146 -263 171 -349 209 -47 21 -116 55 -153 76 -37 20 -116 54 -175 74 -59 20 -143 51 -187 69 -137 55 -512 155 -672 180 -54 8 -134 21 -178 29 -77 14 -256 31 -660 62 -202 15 -846 31 -856 20z m676 -47 c121 -6 254 -15 295 -20 41 -5 110 -14 152 -20 42 -5 112 -19 155 -30 43 -12 128 -31 188 -44 276 -57 766 -274 935 -414 25 -21 67 -52 95 -71 71 -49 320 -302 388 -395 86 -118 174 -258 229 -365 27 -52 54 -100 60 -108 18 -21 58 -110 94 -209 19 -51 50 -137 70 -190 54 -147 124 -419 124 -484 0 -49 -8 -73 -67 -190 -95 -192 -142 -255 -314 -426 -193 -191 -267 -249 -477 -373 -210 -124 -548 -248 -857 -315 -314 -68 -558 -85 -1335 -89 -364 -3 -580 -14 -760 -41 -175 -26 -244 -29 -258 -12 -17 20 -18 3728 -1 3759 21 39 52 43 399 48 400 6 591 4 885 -11z m2845 -2725 c41 -108 76 -1016 50 -1314 -5 -58 -14 -175 -20 -260 -21 -310 -121 -821 -206 -1055 -19 -55 -51 -143 -69 -195 -38 -111 -82 -215 -105 -250 -9 -14 -33 -60 -52 -102 -42 -90 -185 -307 -282 -428 -85 -107 -320 -330 -412 -391 -296 -197 -542 -316 -788 -379 -65 -17 -130 -37 -145 -44 -25 -14 -61 -21 -326 -66 -247 -41 -758 -63 -1312 -55 -395 5 -421 8 -452 36 -21 20 -21 20 -21 1575 0 1687 -3 1602 54 1639 75 50 402 57 1066 24 469 -23 646 -19 1000 21 481 55 1039 277 1371 544 41 33 144 130 229 215 140 140 163 168 220 269 63 108 144 230 164 244 14 9 26 0 36 -28z m-4960 -1543 c10 -20 13 -2706 2 -2765 -13 -73 -37 -81 -230 -81 -132 1 -180 4 -227 19 -344 104 -478 201 -637 462 -121 197 -166 580 -113 959 19 137 128 481 176 556 16 25 29 49 29 52 0 16 120 189 194 280 155 188 413 386 644 493 114 52 144 57 162 25z"/><path d="M1416 1450 c-171 -67 -215 -270 -86 -399 67 -67 107 -84 189 -79 93 5 153 42 195 122 92 177 -13 376 -199 375 -27 0 -72 -9 -99 -19z"/></g></symbol>
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.4 5.9.62-4.42 3.98 1.25 5.8L10 14.44 4.8 17.4l1.25-5.8L1.63 7.62l5.9-.62z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3.5l1.6 4-2.1 1.4a11 11 0 0 0 6.6 6.6l1.4-2.1 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Face Doctor, voltar ao início">
+      <svg viewBox="0 0 1189 1112" aria-hidden="true"><use href="#fd"/></svg>
+      <span><b>Face Doctor</b><small>Vila Adyana · SJC</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções da página">
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#onde-fica">Onde fica</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+      <svg aria-hidden="true"><use href="#wa"/></svg><span>Agendar</span>
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" data-enter>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow rise">Face Doctor · São José dos Campos</p>
+        <h1 class="rise">Rejuvenescimento facial e corporal <em>na Vila Adyana</em></h1>
+        <p class="lead rise">Botox, preenchimento labial e cuidados para o rosto e o corpo, na R. São Simão, 55. Você marca o seu horário pelo WhatsApp.</p>
+        <div class="actions rise">
+          <a class="btn btn-primary" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          <a class="btn btn-ghost" href="#onde-fica">Ver como chegar</a>
+        </div>
+        <div class="proof-mini rise">
+          <strong>5,0</strong>
+          <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <span>351 avaliações no Google</span>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="/face-doctor-rejuvenecimento-facial-sjc/assets/fachada-face-doctor.jpg" width="880" height="1080" alt="Fachada branca da Face Doctor com o nome em letras rosé e a entrada de vidro, na Rua São Simão" fetchpriority="high">
+        <span class="tag"><svg aria-hidden="true"><use href="#pin"/></svg>R. São Simão, 55</span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="proof" aria-labelledby="nota-titulo">
+    <div class="wrap">
+      <div class="score">
+        <span class="num" aria-hidden="true">5,0</span>
+        <div class="meta">
+          <h2 id="nota-titulo" class="eyebrow">Nota no Google</h2>
+          <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <p>Média de 351 avaliações</p>
+        </div>
+      </div>
+      <blockquote>
+        <p>"Ficou super natural e superou minhas expectativas."</p>
+        <cite>Janaina Pimentel, sobre botox e preenchimento labial</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="sec about" aria-labelledby="sobre-titulo">
+    <div class="wrap">
+      <div class="monogram" aria-hidden="true"><svg viewBox="0 0 1189 1112"><use href="#fd"/></svg></div>
+      <div class="copy">
+        <p class="eyebrow">A clínica</p>
+        <h2 id="sobre-titulo">Cuidado com o rosto e o corpo, perto de você</h2>
+        <p>A Face Doctor fica na <strong>R. São Simão, 55, na Vila Adyana</strong>, em São José dos Campos. A fachada branca com o nome em letras rosé é fácil de achar.</p>
+        <p>Quem passa por aqui fala do atendimento atencioso, da recepção às profissionais do procedimento, e de um resultado que fica natural. São <strong>351 avaliações no Google, com nota 5,0</strong>.</p>
+        <p>Para marcar ou tirar uma dúvida, chame no WhatsApp <a class="link" href="tel:+5512988940443">(12) 98894-0443</a>.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Tirar dúvida no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec services" id="procedimentos" aria-labelledby="proc-titulo">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Procedimentos</p>
+          <h2 id="proc-titulo">O que você encontra na Face Doctor</h2>
+        </div>
+        <p class="lead">Toque no procedimento e a mensagem já sai pronta no WhatsApp.</p>
+      </div>
+      <ul class="svc-list">
+        <li><a class="svc" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20saber%20sobre%20botox." target="_blank" rel="noopener">
+          <span class="n">01</span><h3>Botox</h3><p>Clientes contam que fizeram aqui e que o resultado ficou natural.</p><span class="go" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a></li>
+        <li><a class="svc" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20saber%20sobre%20preenchimento%20labial." target="_blank" rel="noopener">
+          <span class="n">02</span><h3>Preenchimento labial</h3><p>Pergunte pelo WhatsApp como funciona antes de marcar.</p><span class="go" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a></li>
+        <li><a class="svc" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20saber%20sobre%20rejuvenescimento%20facial." target="_blank" rel="noopener">
+          <span class="n">03</span><h3>Rejuvenescimento facial</h3><p>Conte o que quer cuidar no rosto e combine uma conversa com a equipe.</p><span class="go" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a></li>
+        <li><a class="svc" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20saber%20sobre%20tratamentos%20corporais." target="_blank" rel="noopener">
+          <span class="n">04</span><h3>Rejuvenescimento corporal</h3><p>Diga o que quer cuidar no corpo e tire as dúvidas pelo WhatsApp.</p><span class="go" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a></li>
+        <li><a class="svc" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20saber%20sobre%20os%20pacotes." target="_blank" rel="noopener">
+          <span class="n">05</span><h3>Pacotes</h3><p>Tem cliente que já volta planejando os próximos. Pergunte quais estão disponíveis.</p><span class="go" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec reviews" id="avaliacoes" aria-labelledby="aval-titulo">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Avaliações no Google</p>
+          <h2 id="aval-titulo">O que contam os clientes da Face Doctor</h2>
+        </div>
+        <p class="lead">Nota 5,0 em 351 avaliações. Abaixo, algumas delas como estão na ficha.</p>
+      </div>
+      <div class="rv-grid">
+        <article class="rv">
+          <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <blockquote><p>"Fiz botox e preenchimento labial na Face Doctor e amei o resultado! Ficou super natural e superou minhas expectativas. Estou muito feliz com a experiência e recomendo de olhos fechados!"</p></blockquote>
+          <footer><span class="av" aria-hidden="true">J</span><span class="who"><b>Janaina Pimentel</b><span>Avaliação no Google</span></span></footer>
+        </article>
+        <article class="rv">
+          <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <blockquote><p>"Clínica maravilhosa! Fui presenteada com procedimento, gostei muito dos cuidados da Dra. Ana Luiza, da atenção da recepção, além do excelente resultado de todos os procedimentos que venho fazendo! Indico de olhos fechados, entrei uma vez e não consigo sair mais, já planejando os próximos pacotes!"</p></blockquote>
+          <footer><span class="av" aria-hidden="true">J</span><span class="who"><b>Jéé Alencar</b><span>Avaliação no Google</span></span></footer>
+        </article>
+        <article class="rv">
+          <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <blockquote><p>"Foi uma experiência incrível. Nunca tinha ido numa clínica assim. Tão acolhedora a Dr Gabriele um amor de pessoa Muito atenciosa Deixa a gente super a vontade Adorei ela as meninas da recepção são uns amores também. Com certeza vai ser o lugar que irei voltar sempre"</p></blockquote>
+          <footer><span class="av" aria-hidden="true">N</span><span class="who"><b>Nilda Oliveira</b><span>Avaliação no Google</span></span></footer>
+        </article>
+        <article class="rv">
+          <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <blockquote><p>"Muito positiva! Estou tendo um atendimento muito profissional e atencioso desde a recepção até as responsáveis pelo procedimento estético. Recomendo!"</p></blockquote>
+          <footer><span class="av" aria-hidden="true">R</span><span class="who"><b>Rodrigo S. Nogueira da Silva</b><span>Avaliação no Google</span></span></footer>
+        </article>
+      </div>
+      <div class="rv-more">
+        <a class="link" href="https://www.google.com/maps/place/Face+Doctor+Rejuvenecimento+facial+e+corporal/data=!4m7!3m6!1s0x94ce433f3a77c007:0x302204fbf13b190f!8m2!3d-23.1939291!4d-45.8942339!16s%2Fg%2F11y6nqfhtb!19sChIJB8B3Oj9DzpQRDxk78fsEIjA?hl=pt-BR" target="_blank" rel="noopener">Ler as 351 avaliações no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="onde-fica" aria-labelledby="onde-titulo">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Onde fica</p>
+        <h2 id="onde-titulo" class="place-word" data-moment><span class="u">Vila</span> <em>Adyana</em></h2>
+        <address class="addr"><strong>R. São Simão, 55</strong>Vila Adyana, São José dos Campos - SP<br>CEP 12243-810</address>
+        <ul class="contact-list">
+          <li><span>WhatsApp e telefone</span><a class="link" href="tel:+5512988940443">(12) 98894-0443</a></li>
+          <li><span>Instagram</span><a class="link" href="https://www.instagram.com/facedoctor.vilaadyana/" target="_blank" rel="noopener">@facedoctor.vilaadyana</a></li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20S%C3%A3o%20Sim%C3%A3o%2C%2055%20-%20Vila%20Adyana%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012243-810" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Como chegar</a>
+          <a class="btn btn-ghost" href="tel:+5512988940443"><svg aria-hidden="true"><use href="#phone"/></svg>Ligar agora</a>
+        </div>
+      </div>
+      <div class="visit-media">
+        <figure class="visit-photo">
+          <img src="/face-doctor-rejuvenecimento-facial-sjc/assets/fachada-rua-sao-simao.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Fachada da Face Doctor vista da calçada da Rua São Simão, com o número 55 ao lado da entrada">
+        </figure>
+        <iframe class="map" title="Mapa da Face Doctor na R. São Simão, 55, Vila Adyana" src="https://www.google.com/maps?q=R.+S%C3%A3o+Sim%C3%A3o,+55+-+Vila+Adyana,+S%C3%A3o+Jos%C3%A9+dos+Campos+-+SP,+12243-810&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq" id="duvidas" aria-labelledby="duvidas-titulo">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Dúvidas</p>
+        <h2 id="duvidas-titulo">Antes de marcar seu horário</h2>
+      </div>
+      <div class="qa">
+        <details open>
+          <summary>Onde fica?<i aria-hidden="true"></i></summary>
+          <p>Na R. São Simão, 55, na Vila Adyana, em São José dos Campos (CEP 12243-810). O botão "Como chegar" abre a rota no Google Maps.</p>
+        </details>
+        <details>
+          <summary>Como marco um horário?<i aria-hidden="true"></i></summary>
+          <p>Pelo WhatsApp (12) 98894-0443. Diga qual procedimento você quer fazer e combine o dia.</p>
+        </details>
+        <details>
+          <summary>Qual o horário de atendimento?<i aria-hidden="true"></i></summary>
+          <p>Confirme pelo WhatsApp antes de ir e pergunte quais horários estão livres para o seu procedimento.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="fecho-titulo">
+    <svg class="ghost" viewBox="0 0 1189 1112" aria-hidden="true"><use href="#fd"/></svg>
+    <div class="wrap">
+      <p class="eyebrow">Face Doctor · Vila Adyana</p>
+      <h2 id="fecho-titulo">Seu próximo horário começa <em>numa mensagem</em></h2>
+      <p>Mande pelo WhatsApp o procedimento que você quer fazer e combine o dia que fica melhor para você.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+5512988940443"><svg aria-hidden="true"><use href="#phone"/></svg>(12) 98894-0443</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Face Doctor, voltar ao início">
+          <svg viewBox="0 0 1189 1112" aria-hidden="true"><use href="#fd"/></svg>
+          <span><b>Face Doctor</b><small>Rejuvenescimento facial e corporal</small></span>
+        </a>
+      </div>
+      <div>
+        <h3>Endereço</h3>
+        <address>R. São Simão, 55<br>Vila Adyana, São José dos Campos - SP<br>12243-810</address>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <a href="tel:+5512988940443">(12) 98894-0443</a><br>
+        <a href="https://www.instagram.com/facedoctor.vilaadyana/" target="_blank" rel="noopener">@facedoctor.vilaadyana</a>
+      </div>
+    </div>
+    <p class="demo">Página de demonstração feita por Koinonia Dev com o conteúdo público da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contato rápido">
+  <a class="btn btn-ghost" href="tel:+5512988940443"><svg aria-hidden="true"><use href="#phone"/></svg>Ligar</a>
+  <a class="btn btn-primary" href="https://wa.me/5512988940443?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Face%20Doctor%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+  // Momento: o sublinhado de "Vila Adyana" se desenha quando a seção entra na tela.
+  (function(){
+    var el=document.querySelector('[data-moment]');
+    if(!el)return;
+    if(!('IntersectionObserver' in window)){el.classList.add('is-in');return;}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){el.classList.add('is-in');io.disconnect();}});},{threshold:.5});
+    io.observe(el);
+  })();
+</script>
+</body>
+</html>
