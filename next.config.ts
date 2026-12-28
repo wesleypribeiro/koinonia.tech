@@ -9,7 +9,13 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    const demo = "/j-cicero-traslado-tour-campos-do-jordao";
+    const noIndex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      { source: demo, headers: noIndex },
+      { source: demo + "/index.html", headers: noIndex },
+    ];
   },
   // Páginas de demonstração de clientes: public/<slug>/index.html abre em /<slug>.
   // Fica em afterFiles, então as rotas do app (/, /bio, /planos) vêm antes.
